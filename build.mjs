@@ -14,12 +14,12 @@ function demo(c) {
   const d = c.demo;
   const panels = [
     '<div class="app-heading"><strong>' + d.area + '</strong><span>' + d.period + '</span></div>'
-    + '<div class="kpis">' + d.kpis.map((label, i) => '<div><span>' + label + '</span><b>' + [3, 12, 28][i] + '</b><i aria-hidden="true"></i></div>').join('') + '</div>'
+    + '<div class="kpis">' + d.kpis.map((label, i) => '<div><span>' + label + '</span><b>' + [24, 6, 8][i] + '</b><i aria-hidden="true"></i></div>').join('') + '</div>'
     + '<div class="app-grid"><div class="app-card"><h3>' + d.priorities + '</h3><div class="record"><i class="risk-dot"></i><div><b>' + d.risk + '</b><span>' + d.impact + '</span></div></div><div class="record"><i></i><div><b>' + d.other + '</b><span>' + d.otherDetail + '</span></div></div></div>'
     + '<div class="app-card"><h3>' + d.trend + '</h3><div class="chart" aria-hidden="true">' + d.weeks.map(week => '<div><i></i><small>' + week + '</small></div>').join('') + '</div></div></div>',
-    '<div class="app-heading"><strong>' + d.task + '</strong><span>PO-1043</span></div><div class="app-card"><h3>' + d.question + '</h3><p>' + d.analysis + '</p><ul class="options">' + d.options.map(s => '<li>' + s + '</li>').join('') + '</ul></div><div class="app-sources"><b>' + d.sources + '</b> · ' + d.sourceNames + '</div>',
+    '<div class="app-heading"><strong>' + d.task + '</strong><span>' + d.caseId + '</span></div><div class="app-card"><h3>' + d.question + '</h3><p>' + d.analysis + '</p><ul class="options">' + d.options.map(s => '<li>' + s + '</li>').join('') + '</ul></div><div class="app-sources"><b>' + d.sources + '</b> · ' + d.sourceNames + '</div>',
     '<div class="app-heading"><strong>' + d.records + '</strong><span>' + d.area + '</span></div><div class="app-card"><table><thead><tr>' + d.cols.map(s => '<th scope="col">' + s + '</th>').join('') + '</tr></thead><tbody>'
-    + d.materials.map((m, i) => '<tr><td>PO-' + (1043 + i) + '</td><td>' + m + '</td><td><span class="' + (i ? 'status ok' : 'status') + '">' + d.statuses[i ? 1 : 0] + '</span></td></tr>').join('') + '</tbody></table></div>'
+    + d.rows.map(([id, subject, status], i) => '<tr><td>' + id + '</td><td>' + subject + '</td><td><span class="' + (i ? 'status neutral' : 'status') + '">' + status + '</span></td></tr>').join('') + '</tbody></table></div>'
     + '<div class="app-sources"><b>' + d.review + '</b><br>' + d.reviewDetail + '</div>',
   ];
   return '<figure class="product-demo"><div class="demo-window"><div class="window-head"><span class="brand">' + mark + 'opesora</span><span class="window-dots" aria-hidden="true">···</span></div>'
@@ -84,17 +84,33 @@ function page(lang, c) {
         </div>
       </div>
     </section>
-    <section id="example" class="section case" aria-labelledby="example-title">
+    <section class="section case" aria-labelledby="case-title">
       <div class="container case-layout">
         <div>
           <p class="eyebrow">${c.caseEyebrow}</p>
-          <h2 id="example-title">${c.caseTitle}</h2>
+          <h2 id="case-title">${c.caseTitle}</h2>
           <p class="section-lead">${c.caseLead}</p>
           <div class="trail"><h3>${c.trailTitle}</h3><ul>${c.trail.map(s => '<li>' + s + '</li>').join('')}</ul></div>
         </div>
         <ol class="case-steps">
           ${c.caseSteps.map(([title, detail], i) => '<li><span aria-hidden="true">0' + (i + 1) + '</span><div><h3>' + title + '</h3><p>' + detail + '</p></div></li>').join('')}
         </ol>
+      </div>
+    </section>
+    <section id="example" class="section" aria-labelledby="examples-title">
+      <div class="container">
+        <h2 id="examples-title">${c.examplesTitle}</h2>
+        <div class="example-grid">
+          ${c.examples.map(([area, title, detail]) => '<article class="view-card"><p>' + escape(area) + '</p><h3>' + title + '</h3><p>' + detail + '</p></article>').join('')}
+        </div>
+      </div>
+    </section>
+    <section class="section case" aria-labelledby="control-title">
+      <div class="container">
+        <h2 id="control-title">${c.controlTitle}</h2>
+        <div class="view-grid">
+          ${c.controls.map(([title, detail]) => '<article class="view-card"><h3>' + title + '</h3><p>' + detail + '</p></article>').join('')}
+        </div>
       </div>
     </section>
     <section id="pilot" class="section pilot" aria-labelledby="pilot-title">

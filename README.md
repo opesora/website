@@ -20,4 +20,4 @@ Use the Workers static-assets configuration in `wrangler.jsonc`. For Git-connect
 
 ## Proposal details
 
-The hero product preview uses fictional procurement data. The pilot section outlines two ways to start and uses an on-page preparation link. Add the approved Opesora contact route and company links when preparing the production release.
+The hero product preview uses fictional cross-team cases. The examples cover finance, IT and software, customer projects, and procurement and operations. The pilot section outlines two ways to start and explains how the scope can grow. Add the approved Opesora contact route and company links when preparing the production release.
