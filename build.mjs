@@ -3,10 +3,14 @@ import { readFileSync } from 'node:fs';
 import { domain, email, release } from './src/site.mjs';
 import de from './src/copy.de.mjs';
 import en from './src/copy.en.mjs';
+import { guide } from './src/guide.mjs';
 
 const root = new URL('./dist/', import.meta.url);
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
 const url = (c, page) => c.base + (paths[page] ?? c.legal[page].path);
+// The guides exist in English only. German pages link to them and say so.
+const guides = Object.fromEntries(['press', 'lite'].map((key) => [key, guide(key, `${url(en, key)}guide/`)]));
+const english = (c) => (c === en ? '' : ' hreflang="en"');
 const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
 const list = (items, cls = '') => `<ul${cls && ` class="${cls}"`}>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
 const rows = (items, cls) => `<dl class="${cls}">${items.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
@@ -45,6 +49,8 @@ function home(c) {
   return `<div class="intro wrap"><h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></div>
     <div class="panels">${panel('press', 'press-editor')}${panel('lite', 'lite-home')}</div>
     <section class="wrap split"><h2>${esc(h.commonTitle)}</h2>${rows(h.common, 'facts')}</section>
+    <section class="wrap split"><div><h2>${esc(h.guidesTitle)}</h2><p class="text">${esc(h.guidesText)}</p></div>
+      <ul class="plain guides">${['press', 'lite'].map((k) => `<li><a href="${guides[k].base}"${english(c)}>${esc(c.ui.guides[k])}</a><p>${esc(h.guides[k])}</p></li>`).join('')}</ul></section>
     <section class="tint"><div class="wrap"><h2>${esc(h.statusTitle)}</h2><p class="text">${esc(h.statusLead)}</p>
       <div class="scroll" tabindex="0" role="region" aria-label="${esc(h.statusTitle)}"><table><thead><tr>${h.statusCols.map((s) => (s ? `<th scope="col">${s}</th>` : '<td></td>')).join('')}</tr></thead>
       <tbody>${h.status.map(([t, ...v]) => `<tr><th scope="row">${t}</th>${v.map((s) => `<td>${esc(s)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
@@ -58,6 +64,31 @@ const hero = (c, key, picture, href) => {
       <div class="wrap stage">${img(shot(c, picture), p.heroAlt, '(min-width: 1240px) 1200px, 95vw', true)}</div></div>`;
 };
 
+// The guide on a product page: what it is, and the first chapters of its first parts.
+const guideTeaser = (c, key, tint) => {
+  const p = c[key];
+  const g = guides[key];
+  const body = `<div><h2>${esc(p.guideTitle)}</h2><p class="text">${esc(p.guideText)}</p><p class="actions"><a class="button" href="${g.base}"${english(c)}>${esc(p.guideCta)}</a></p></div>
+      <ul class="plain guides">${g.pages.filter((page) => p.guidePicks[page.file.slice(6, -3)]).map((page) => `<li><a href="${page.url}"${english(c)}>${esc(p.guidePicks[page.file.slice(6, -3)])}</a></li>`).join('')}</ul>`;
+  return tint ? `<section class="tint" id="guide"><div class="wrap split">${body}</div></section>` : `<section class="wrap split" id="guide">${body}</section>`;
+};
+
+const guideNav = (g, here) => `<nav class="chapters" aria-label="${esc(g.title)}"><a class="up" href="${g.base}"${here ? '' : ' aria-current="page"'}>${esc(g.title)}</a>
+      ${g.parts.map((part) => `<h2>${esc(part.title)}</h2><ul>${part.pages.map((page) => `<li><a href="${page.url}"${page === here ? ' aria-current="page"' : ''}>${esc(page.title)}</a>${page === here && page.headings.length > 1 ? `<ul>${page.headings.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul>`).join('\n      ')}</nav>`;
+function chapter(g, page) {
+  const at = g.pages.indexOf(page);
+  const step = (to, rel, label) => (to ? `<a rel="${rel}" href="${to.url}"><span>${label}</span>${esc(to.title)}</a>` : '<span></span>');
+  return `<div class="wrap guide">${guideNav(g, page)}
+    <article><p class="where"><a href="${g.base}">${esc(g.title)}</a> / ${esc(page.part)}</p>
+      <p class="small">${esc(en[g.product].guideNote)}</p>
+      ${page.html}
+      <nav class="steps-nav" aria-label="${en.ui.chapters}">${step(g.pages[at - 1], 'prev', en.ui.previous)}${step(g.pages[at + 1], 'next', en.ui.next)}</nav></article></div>`;
+}
+const contents = (g) => `<div class="wrap guide">${guideNav(g)}
+    <article><h1>${esc(g.title)}</h1><div class="lead">${g.intro}</div>${g.product === 'press' ? `<p class="notice">${esc(en.press.guideNote)}</p>` : ''}
+      ${g.parts.map((part) => `<h2>${esc(part.title)}</h2><ul class="contents">${part.pages.map((page) => `<li><a href="${page.url}">${esc(page.title)}</a>${page.purpose ? `<p>${esc(page.purpose)}</p>` : ''}</li>`).join('')}</ul>`).join('\n      ')}
+      ${en[g.product].guideMore ? `<p class="small">${esc(en[g.product].guideMore)}</p>` : ''}</article></div>`;
+
 function press(c) {
   const p = c.press;
   return `${hero(c, 'press', 'press-editor', '#start')}
@@ -69,7 +100,8 @@ function press(c) {
     <section class="tint"><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p></div>${rows(p.wp, 'facts')}</div></section>
     <section class="wrap speed"><p class="figure">${p.speedNumber}</p><div><h2>${esc(p.speedTitle)}</h2><p class="text">${esc(p.speedText)}</p></div></section>
     <section class="tint"><div class="wrap"><h2>${esc(p.listTitle)}</h2><div class="columns">${p.list.map(([t, items]) => `<div><h3>${esc(t)}</h3>${list(items)}</div>`).join('')}</div></div></section>
-    <section class="wrap split"><h2>${esc(p.limitsTitle)}</h2>${list(p.limits, 'plain')}</section>`;
+    <section class="wrap split"><h2>${esc(p.limitsTitle)}</h2>${list(p.limits, 'plain')}</section>
+    ${guideTeaser(c, 'press', true)}`;
 }
 
 function lite(c) {
@@ -81,7 +113,8 @@ function lite(c) {
     <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p></div>${rows(p.de, 'facts')}</section>
     <section class="tint"><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p></div></section>
     <section class="wrap split"><h2>${esc(p.aiTitle)}</h2><p class="text large">${esc(p.aiText)}</p></section>
-    <section class="tint"><div class="wrap split"><h2>${esc(p.faqTitle)}</h2><div class="faq">${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>`;
+    <section class="tint"><div class="wrap split"><h2>${esc(p.faqTitle)}</h2><div class="faq">${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
+    ${guideTeaser(c, 'lite', false)}`;
 }
 
 // Legal pages are Markdown with a few basics: headings, lists, tables, bold, code and links.
@@ -112,11 +145,18 @@ function markdown(source) {
 }
 const legalPage = (page) => (c) => `<article class="wrap legal">${markdown(text(c, page))}</article>`;
 
-function layout(c, key, body) {
-  const p = c[key] ?? c.legal[key];
+// `at` is set for a page of a guide: { title, description, url }. Such a page has no German version,
+// so the language link leads to the German product page.
+function layout(c, key, body, at) {
+  const p = at ?? c[key] ?? c.legal[key];
   const o = c === de ? en : de;
-  const here = domain + url(c, key);
-  const links = ['press', 'lite'].map((k) => `<a href="${url(c, k)}"${k === key ? ' aria-current="page"' : ''}>${c.names[k]}</a>`).join('');
+  const here = domain + (at?.url ?? url(c, key));
+  const links = ['press', 'lite'].map((k) => `<a href="${url(c, k)}"${k === key ? ` aria-current="${at ? 'true' : 'page'}"` : ''}>${c.names[k]}</a>`).join('');
+  const manuals = ['press', 'lite'].map((k) => `<a href="${guides[k].base}"${english(c)}${at?.url === guides[k].base ? ' aria-current="page"' : ''}>${esc(c.ui.guides[k])}</a>`).join('');
+  const alternates = at ? '' : `
+  <link rel="alternate" hreflang="de" href="${domain + url(de, key)}">
+  <link rel="alternate" hreflang="en" href="${domain + url(en, key)}">
+  <link rel="alternate" hreflang="x-default" href="${domain + url(en, key)}">`;
   const social = domain + `/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-1600.webp`;
   return `<!doctype html>
 <html lang="${c.lang}">
@@ -131,10 +171,7 @@ function layout(c, key, body) {
   <meta property="og:description" content="${esc(p.description)}">
   <meta property="og:url" content="${here}">
   <meta property="og:image" content="${social}">
-  <link rel="canonical" href="${here}">
-  <link rel="alternate" hreflang="de" href="${domain + url(de, key)}">
-  <link rel="alternate" hreflang="en" href="${domain + url(en, key)}">
-  <link rel="alternate" hreflang="x-default" href="${domain + url(en, key)}">
+  <link rel="canonical" href="${here}">${alternates}
   <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
@@ -149,7 +186,7 @@ function layout(c, key, body) {
     ${body}
   </main>
   <footer><div class="wrap"><div><a class="brand" href="${c.base}" aria-label="${c.ui.home}">${mark}opesora</a><p>${c.ui.tagline}</p></div>
-    <nav aria-label="${c.ui.footer}">${links}<a href="${url(o, key)}" hreflang="${o.lang}" lang="${o.lang}">${c.other.label}</a></nav>
+    <nav aria-label="${c.ui.footer}">${links}${manuals}<a href="${url(o, key)}" hreflang="${o.lang}" lang="${o.lang}">${c.other.label}</a></nav>
     <nav aria-label="${c.ui.contact}"><a href="mailto:${email}">${email}</a>${legal.map((k) => `<a href="${url(c, k)}"${k === key ? ' aria-current="page"' : ''}>${c.legal[k].name}</a>`).join('')}</nav>
     <p class="small">${c.ui.shots}</p></div></footer>
 </body>
@@ -165,6 +202,18 @@ for (const c of [de, en]) {
     const dir = new URL('.' + url(c, key), root);
     await mkdir(dir, { recursive: true });
     await writeFile(new URL('index.html', dir), layout(c, key, render(c)));
+  }
+}
+for (const [key, g] of Object.entries(guides)) {
+  const about = (title) => `${title} | ${en.names[key] === 'Press' ? 'Opesora Press' : 'Opesora Desktop Lite'}`;
+  const short = (s) => (s.length > 160 ? s.slice(0, s.lastIndexOf(' ', 157)).replace(/[,.;:]$/, '') + ' …' : s);
+  for (const page of [null, ...g.pages]) {
+    const at = page
+      ? { title: about(page.title), description: short(page.description), url: page.url }
+      : { title: about('User guide'), description: en[key].guideText, url: g.base };
+    const dir = new URL('.' + at.url, root);
+    await mkdir(dir, { recursive: true });
+    await writeFile(new URL('index.html', dir), layout(en, key, page ? chapter(g, page) : contents(g), at));
   }
 }
 for (const file of ['privacy', 'imprint'].flatMap(open)) console.warn(`${draft ? 'Draft' : 'Left out'}: ${file} still has gaps.`);

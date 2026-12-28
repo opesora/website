@@ -10,6 +10,7 @@ export default {
     home: 'Opesora Startseite',
     download: 'Herunterladen',
     pending: 'Der öffentliche Download ist in Vorbereitung.',
+    guides: { press: 'Press-Handbuch (Englisch)', lite: 'Desktop-Lite-Handbuch (Englisch)' },
     tagline: 'Kostenlose Software, die bei Ihnen läuft.',
     shots: 'Die Bilder zeigen echte Programmansichten mit erfundenen Beispieldaten.',
   },
@@ -43,6 +44,12 @@ export default {
       ['Ihre Daten bleiben bei Ihnen', 'Press speichert eine Website in einer Datenbank auf Ihrem Server. Desktop Lite führt jeden Betrieb in einer eigenen Datenbank auf Ihrem PC. Beide können sichern und exportieren.'],
       ['Über KI entscheiden Sie', 'Press und Desktop Lite arbeiten ohne KI. Wenn Sie einen Assistenten nutzen möchten, verbinden Sie ihn selbst und begrenzen, was er darf.'],
     ],
+    guidesTitle: 'Handbücher',
+    guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Beide Handbücher gibt es bisher nur auf Englisch.',
+    guides: {
+      press: 'Von der Installation bis zum ersten Beitrag, dazu Designs, Newsletter und Sicherungen.',
+      lite: 'Die ersten Kapitel: was der Pilot kann, Installation, Einrichtung, Beispielbetrieb und Sicherungen.',
+    },
     statusTitle: 'Der aktuelle Stand',
     statusLead: 'Beide haben Version 1.0 noch nicht erreicht. Das können Sie heute erwarten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
@@ -110,6 +117,10 @@ export default {
       ['Erweiterung', ['Plugins, abgeschottet in WebAssembly', 'REST-API mit Zugriffstoken', 'Kommandozeile für alle Routineaufgaben', 'MCP-Zugang für KI-Assistenten, begrenzt per Token']],
     ],
 
+    guideTitle: 'Zum Nachlesen: das Handbuch',
+    guideText: 'Schritt für Schritt: Press installieren, die Website schreiben und gestalten und sie in Betrieb halten. Das Handbuch gibt es bisher nur auf Englisch.',
+    guideCta: 'Press-Handbuch öffnen',
+    guidePicks: { install: 'Press installieren und anmelden', 'first-site': 'Ihre erste Website', wordpress: 'Von WordPress umziehen', 'write-a-post': 'Einen Beitrag schreiben und veröffentlichen', themes: 'Designs, Farben und Schriften', backups: 'Sicherungen' },
     limitsTitle: 'Was noch fehlt',
     limits: [
       'Es gibt noch kein Plugin-Verzeichnis. Plugins installieren Sie aus einer ZIP-Datei.',
@@ -161,6 +172,10 @@ export default {
     aiTitle: 'KI ist aus, bis Sie sie einschalten',
     aiText: 'Alle Aufgaben funktionieren ohne sie. Im Demobetrieb können Sie ein lokales Modell über Ollama, einen eigenen API-Schlüssel oder einen MCP-Assistenten verbinden. Er entwirft zum Beispiel ein Angebot, und Sie entscheiden, ob es gespeichert wird. Mit echten Geschäftsdaten bleibt die Verbindung vorerst gesperrt.',
 
+    guideTitle: 'Zum Nachlesen: das Handbuch',
+    guideText: 'Schritt für Schritt: den Piloten installieren, einen Betrieb einrichten, die Beispielwerkstatt ausprobieren und eine Sicherung anlegen. Das Handbuch gibt es bisher nur auf Englisch.',
+    guideCta: 'Desktop-Lite-Handbuch öffnen',
+    guidePicks: { 'what-this-is': 'Was Desktop Lite ist und was nicht', install: 'Installieren und starten', 'create-business': 'Einen Betrieb anlegen', 'example-business': 'Den Beispielbetrieb ausprobieren', 'backup-restore': 'Sichern und wiederherstellen' },
     faqTitle: 'Fragen und Antworten',
     faq: [
       ['Kann ich damit echte Rechnungen schreiben?', 'Noch nicht. Der ganze Ablauf ist vorhanden und lässt sich mit TEST-Nummern üben. Echte Nummern sind gesperrt, bis die Prüfung abgeschlossen ist.'],

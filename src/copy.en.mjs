@@ -10,6 +10,10 @@ export default {
     home: 'Opesora home',
     download: 'Download',
     pending: 'The public download is being prepared.',
+    guides: { press: 'Press guide', lite: 'Desktop Lite guide' },
+    chapters: 'Previous and next page',
+    previous: 'Previous',
+    next: 'Next',
     tagline: 'Free software that runs on your own machine.',
     shots: 'Screenshots show real program screens with invented sample data.',
   },
@@ -43,6 +47,12 @@ export default {
       ['Your data stays in your hands', 'Press keeps a site in a database on your server. Desktop Lite keeps each business in its own database on your PC. Both can back up and export.'],
       ['AI is your decision', 'Press and Desktop Lite do their work without AI. If you want an assistant, you connect it yourself and limit what it may do.'],
     ],
+    guidesTitle: 'User guides',
+    guidesText: 'Step by step, with pictures of the real screens. You do not need to know how to program.',
+    guides: {
+      press: 'From installing Press to your first post, themes, newsletter and backups.',
+      lite: 'The first chapters: what the pilot can do, installation, setup, the example business and backups.',
+    },
     statusTitle: 'Where each one stands',
     statusLead: 'Neither has reached version 1.0. This is what you can expect from each today.',
     statusCols: ['', 'Press', 'Desktop Lite'],
@@ -110,6 +120,11 @@ export default {
       ['Extension', ['Plugins that run in a WebAssembly sandbox', 'REST API with access tokens', 'Command line for every routine task', 'MCP access for AI assistants, limited by token']],
     ],
 
+    guideTitle: 'Read the user guide',
+    guideText: 'How to install Press, write and design your site, and keep it running, step by step.',
+    guideCta: 'Open the Press guide',
+    guideNote: 'This guide describes version 0.11, which is still in development.',
+    guidePicks: { install: 'Install Press and sign in', 'first-site': 'Your first site', wordpress: 'Coming from WordPress', 'write-a-post': 'Write and publish a post', themes: 'Themes, colours and fonts', backups: 'Backups' },
     limitsTitle: 'What is still missing',
     limits: [
       'There is no plugin directory yet. You install plugins from a ZIP file.',
@@ -161,6 +176,12 @@ export default {
     aiTitle: 'AI is off until you turn it on',
     aiText: 'Every task works without it. In the demo business you can connect a local model through Ollama, your own API key or an MCP assistant. It drafts a quote, for example, and you decide whether to save it. With real business data the connection stays blocked for now.',
 
+    guideTitle: 'Read the user guide',
+    guideText: 'How to install the pilot, set up a business, try the example workshop and make a backup, step by step.',
+    guideCta: 'Open the Desktop Lite guide',
+    guideNote: 'Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed it.',
+    guideMore: 'More chapters are being written.',
+    guidePicks: { 'what-this-is': 'What Desktop Lite is and what it is not', install: 'Install and start the app', 'create-business': 'Create your business', 'example-business': 'Try the example business', 'backup-restore': 'Back up and restore' },
     faqTitle: 'Questions',
     faq: [
       ['Can I send real invoices with it?', 'Not yet. The complete flow is there and you can practise it with TEST numbers. Real numbers are locked until the review is finished.'],

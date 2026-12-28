@@ -7,6 +7,8 @@ Landing pages for the two free Opesora programs. German is the default at `/`, E
 | Home | `/` | `/en/` |
 | Opesora Press | `/press/` | `/en/press/` |
 | Opesora Desktop Lite | `/desktop-lite/` | `/en/desktop-lite/` |
+| Press user guide | English only | `/en/press/guide/` |
+| Desktop Lite user guide | English only | `/en/desktop-lite/guide/` |
 | Privacy | `/datenschutz/` | `/en/privacy/` |
 | Legal notice | `/impressum/` | `/en/legal-notice/` |
 
@@ -18,6 +20,20 @@ py -m http.server 8766 --directory dist
 ```
 
 Open [German](http://127.0.0.1:8766/) or [English](http://127.0.0.1:8766/en/). The text is in `src/copy.de.mjs` and `src/copy.en.mjs`, the layout in `build.mjs`, styles and pictures in `public/assets`.
+
+## User guides
+
+The guides are written in the repositories of Press and Desktop Lite. `src/guides` holds a copy, so that the website builds on its own. Do not edit the copy. When a guide has changed, fetch it and read the difference before you commit:
+
+```sh
+node sync-guides.mjs --press D:/path/to/press --lite D:/path/to/desktop-lite
+node build.mjs
+node check.mjs
+```
+
+Desktop Lite chapters that nobody has written yet are left out. `check.mjs` finds broken links, missing pictures and wrong section links in the whole site. The note about the version or the pilot on every page is `guideNote` in `src/copy.en.mjs`.
+
+`src/guide.mjs` turns the Markdown into pages with [marked](src/vendor/marked/LICENSE) 18.4.4, which is included, so there is nothing to install.
 
 ## Legal pages
 
@@ -39,6 +55,7 @@ The screenshots use invented sample data. Each exists as `NAME-1600.webp` and `N
 
 ```sh
 node build.mjs
+node check.mjs
 npx wrangler deploy
 ```
 
