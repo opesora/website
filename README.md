@@ -1,6 +1,14 @@
-# Opesora landing page
+# Opesora website
 
-Landing-page proposal for `opesora.com`. German is the default at `/` and English is at `/en/`. Both editions are generated from the same layout. The visual structure follows the local Canvas Kajlos landing layout, with an Opesora product illustration based on the procurement prototype.
+Landing pages for the two free Opesora programs. German is the default at `/`, English is under `/en/`.
+
+| Page | German | English |
+| --- | --- | --- |
+| Home | `/` | `/en/` |
+| Opesora Press | `/press/` | `/en/press/` |
+| Opesora Desktop Lite | `/desktop-lite/` | `/en/desktop-lite/` |
+| Privacy | `/datenschutz/` | `/en/privacy/` |
+| Legal notice | `/impressum/` | `/en/legal-notice/` |
 
 ## Preview
 
@@ -9,15 +17,29 @@ node build.mjs
 py -m http.server 8766 --directory dist
 ```
 
-Open [German](http://127.0.0.1:8766/) or [English](http://127.0.0.1:8766/en/). Edit the localized copy in `src/copy.mjs`, the shared layout in `build.mjs` and the site assets in `public/`.
+Open [German](http://127.0.0.1:8766/) or [English](http://127.0.0.1:8766/en/). The text is in `src/copy.de.mjs` and `src/copy.en.mjs`, the layout in `build.mjs`, styles and pictures in `public/assets`.
 
-## Cloudflare Workers
+## Legal pages
 
-Use the Workers static-assets configuration in `wrangler.jsonc`. For Git-connected builds, connect `opesora/website` in the Cloudflare dashboard, select the production branch, set the build command to `node build.mjs` and use the Workers Builds deploy command `npx wrangler deploy`. Review the deployment URL before attaching `opesora.com` as a Custom Domain. The domain binding is managed in the Cloudflare account.
+The text is in `src/legal`. A page with [gaps] or its draft note is left out of the build, together with its link in the footer. `node build.mjs --draft` shows it for review. Never publish a build made with `--draft`.
 
-- [Workers Builds with GitHub](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/)
-- [Workers Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+To finish a page, fill the gaps in both languages and delete the line that starts with `>`. Change the privacy page whenever Desktop Lite or its servers handle data differently.
 
-## Proposal details
+## Turn on a download
 
-The hero product preview uses fictional cross-team cases. The examples cover finance, IT and software, customer projects, and procurement and operations. The pilot section outlines two ways to start and explains how the scope can grow. Add the approved Opesora contact route and company links when preparing the production release.
+Set `press` or `lite` in `src/site.mjs` to the public download address and build again. Until then the pages say that the download is being prepared.
+
+When a version changes, update both copy files. The version appears in the facts line under each headline and in the status table on the home page.
+
+## Pictures
+
+The screenshots use invented sample data. Each exists as `NAME-1600.webp` and `NAME-800.webp`. Desktop Lite pictures end in `-de` or `-en` to match the page. The font is Schibsted Grotesk, licensed under the [SIL Open Font License](public/assets/fonts/OFL.txt).
+
+## Publish
+
+```sh
+node build.mjs
+npx wrangler deploy
+```
+
+`wrangler.jsonc` attaches `opesora.com`. The domain and the Cloudflare login belong to the owner, so publish only with their approval. Email for the domain uses separate DNS entries that this does not touch.
