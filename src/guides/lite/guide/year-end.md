@@ -88,6 +88,6 @@ A closed year stops every booking with a date in that year. You cannot open it a
 
 | Message | What to do |
 | --- | --- |
-| **Close a calendar year on 31 December.** | Enter 31 December under **Lock through**. |
+| **Close the financial year on 12-31 (MM-DD).** | Enter the last day of your financial year under **Lock through**. In Germany this is 31 December. |
 | **Choose a cutoff on or before the current business date.** | The year is not over yet. |
 | **The posting period is closed.** | The day is already locked. If you locked 31 December under **Accountant handoff**, the profit is transferred when you close the next year. |

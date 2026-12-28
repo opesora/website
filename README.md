@@ -23,7 +23,7 @@ Open [German](http://127.0.0.1:8766/) or [English](http://127.0.0.1:8766/en/). T
 
 ## User guides
 
-`guidesOnline` in `src/site.mjs` decides which guides are on the website. The Press guide is switched off until the owner approves it.
+`guidesOnline` in `src/site.mjs` decides which guides are on the website.
 
 Assistants can read the same text: every guide page also exists as `index.md`, `/llms.txt` lists the pages and `/llms-full.txt` holds them all.
 

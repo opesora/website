@@ -7,7 +7,7 @@ export const release = {
 
 // Guides that are on the website. While one is false, no page shows it or links to it.
 export const guidesOnline = {
-  press: false, // waits for the owner's approval
+  press: true,
   lite: true,
 };
 

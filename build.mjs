@@ -102,6 +102,7 @@ function press(c) {
     <section class="tint"><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p></div>${rows(p.wp, 'facts')}</div></section>
     <section class="wrap speed"><p class="figure">${p.speedNumber}</p><div><h2>${esc(p.speedTitle)}</h2><p class="text">${esc(p.speedText)}</p></div></section>
     <section class="tint"><div class="wrap"><h2>${esc(p.listTitle)}</h2><div class="columns">${p.list.map(([t, items]) => `<div><h3>${esc(t)}</h3>${list(items)}</div>`).join('')}</div></div></section>
+    <section class="wrap split"><div><h2>${esc(p.nextTitle)}</h2><p class="text">${esc(p.nextText)}</p></div>${rows(p.next, 'facts')}</section>
     <section class="wrap split"><h2>${esc(p.limitsTitle)}</h2>${list(p.limits, 'plain')}</section>
     ${guideTeaser(c, 'press', true)}`;
 }
@@ -113,10 +114,11 @@ function lite(c) {
       <div class="tour" data-tour data-label="${esc(p.tourLabel)}">${p.tour.map(([n, t, d, alt]) => `<article id="${n}" data-title="${esc(t)}"><h3>${esc(t)}</h3><p class="text">${esc(d)}</p>${img(shot(c, n), alt, '(min-width: 1240px) 1200px, 95vw')}</article>`).join('')}</div></section>
     <section class="tint"><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><p class="text large">${esc(p.more)}</p></div></section>
     <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p></div>${rows(p.de, 'facts')}</section>
-    <section class="tint"><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p></div></section>
-    <section class="wrap split"><h2>${esc(p.aiTitle)}</h2><p class="text large">${esc(p.aiText)}</p></section>
-    <section class="tint"><div class="wrap split"><h2>${esc(p.faqTitle)}</h2><div class="faq">${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
-    ${guideTeaser(c, 'lite', false)}`;
+    <section class="tint"><div class="wrap split"><div><h2>${esc(p.countriesTitle)}</h2><p class="text">${esc(p.countriesText)}</p></div>${rows(p.countries, 'facts')}</div></section>
+    <section><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p></div></section>
+    <section class="tint"><div class="wrap split"><h2>${esc(p.aiTitle)}</h2><p class="text large">${esc(p.aiText)}</p></div></section>
+    <section><div class="wrap split"><h2>${esc(p.faqTitle)}</h2><div class="faq">${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
+    ${guideTeaser(c, 'lite', true)}`;
 }
 
 // Legal pages are Markdown with a few basics: headings, lists, tables, bold, code and links.

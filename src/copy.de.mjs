@@ -45,7 +45,7 @@ export default {
       ['Über KI entscheiden Sie', 'Press und Desktop Lite arbeiten ohne KI. Wenn Sie einen Assistenten nutzen möchten, verbinden Sie ihn selbst und begrenzen, was er darf.'],
     ],
     guidesTitle: 'Handbücher',
-    guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Alles bisher nur auf Englisch.',
+    guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Beide Handbücher gibt es bisher nur auf Englisch.',
     guides: {
       press: 'Von der Installation bis zum ersten Beitrag, dazu Designs, Newsletter und Sicherungen.',
       lite: 'Von der Installation über Angebote, Rechnungen, Bank und Buchhaltung bis zu den deutschen Auswertungen.',
@@ -57,7 +57,7 @@ export default {
       ['Version', '0.10, Version 0.11 in Entwicklung', 'Pilot 0.1.16'],
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
       ['Läuft auf', 'Windows, Linux und macOS', 'Windows, 64 Bit'],
-      ['Programmsprachen', 'Englisch, Ukrainisch', 'Deutsch, Englisch, Ukrainisch'],
+      ['Programmsprachen', 'Englisch, Ukrainisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
       ['Lizenz', 'Open Source, Apache 2.0', 'Freeware'],
     ],
   },
@@ -114,13 +114,21 @@ export default {
       ['Inhalte', ['Beiträge, Seiten und eigene Inhaltstypen', 'Kategorien, Schlagwörter und eigene Taxonomien', 'Mediathek mit Bildgrößen', 'Mehrere Sprachen mit verknüpften Übersetzungen', 'Volltextsuche und RSS']],
       ['Leser', ['Kommentare mit Moderation', 'Formulare mit gespeicherten Einträgen', 'Leserkonten und Inhalte nur für Mitglieder', 'Anfragen zu Datenauskunft und Löschung']],
       ['Betrieb', ['Zwei-Faktor-Anmeldung und eigene Rollen', 'Änderungsprotokoll und Systemprüfung', 'Backups im Browser erstellen und zurückspielen', 'Mehrere Websites in einer Installation', 'SQLite eingebaut, auf Wunsch PostgreSQL']],
-      ['Erweiterung', ['Plugins, abgeschottet in WebAssembly', 'REST-API mit Zugriffstoken', 'Kommandozeile für alle Routineaufgaben', 'MCP-Zugang für KI-Assistenten, begrenzt per Token']],
+      ['Erweiterung', ['Plugins, abgeschottet in WebAssembly', 'Mitgeliefert: Schreibassistent, Google Analytics und Search Console', 'REST-API mit Zugriffstoken', 'Kommandozeile für alle Routineaufgaben', 'MCP-Zugang für KI-Assistenten, begrenzt per Token']],
     ],
 
     guideTitle: 'Zum Nachlesen: das Handbuch',
     guideText: 'Schritt für Schritt: Press installieren, die Website schreiben und gestalten und sie in Betrieb halten. Das Handbuch gibt es bisher nur auf Englisch.',
     guideCta: 'Press-Handbuch öffnen',
     guidePicks: { install: 'Press installieren und anmelden', 'first-site': 'Ihre erste Website', wordpress: 'Von WordPress umziehen', 'write-a-post': 'Einen Beitrag schreiben und veröffentlichen', themes: 'Designs, Farben und Schriften', backups: 'Sicherungen' },
+    nextTitle: 'Neu mit Version 0.11',
+    nextText: 'Diese Teile sind gebaut und werden getestet. Das Handbuch beschreibt sie schon.',
+    next: [
+      ['Tägliche Backups', 'Sie entstehen automatisch, auf Wunsch mit einer Kopie in einem Ordner auf einem anderen Laufwerk oder in einem S3-kompatiblen Speicher. Zurückspielen lassen sie sich auch auf einem anderen Server.'],
+      ['Weiterleitungen', 'Leiten Sie alte Adressen auf neue Seiten um, einzeln oder aus einer CSV-Datei.'],
+      ['Newsletter', 'Anmeldeblock, bestätigte Abonnenten und Abmeldung mit einem Klick. Der Versand läuft über Ihren eigenen Mailserver oder Brevo.'],
+      ['Suchmaschinen und KI', 'Legen Sie fest, was in der Sitemap steht, bearbeiten Sie robots.txt und veröffentlichen Sie llms.txt für KI-Assistenten.'],
+    ],
     limitsTitle: 'Was noch fehlt',
     limits: [
       'Es gibt noch kein Plugin-Verzeichnis. Plugins installieren Sie aus einer ZIP-Datei.',
@@ -137,7 +145,7 @@ export default {
     h1: 'Angebote, Rechnungen und Buchhaltung auf dem eigenen PC.',
     lead: 'Desktop Lite ist kostenlose Windows-Software für Dienstleister, Werkstätten und kleine Händler. Sie arbeitet offline und braucht kein Konto.',
     cta: 'Rundgang starten',
-    facts: 'Pilot 0.1.16 · Windows, 64 Bit · Deutsch, Englisch, Ukrainisch',
+    facts: 'Pilot 0.1.16 · Windows, 64 Bit · Deutsch, Englisch, Ukrainisch, Niederländisch',
     heroAlt: 'Startseite von Desktop Lite für den Beispielbetrieb „Studio Lindenhof“ mit Kontostand, überfälligen Rechnungen und Gewinn',
 
     tourTitle: 'Ein Arbeitstag, ein Programm',
@@ -159,6 +167,15 @@ export default {
       ['E-Rechnung', 'XRechnung und ZUGFeRD einlesen und im Testablauf erstellen'],
       ['Übergabe', 'DATEV-Buchungsstapel und ZIP-Paket für die Steuerberatung'],
       ['Betriebsprüfung', 'Datenexport mit index.xml, Verfahrensdokumentation und Integritätsprüfung'],
+    ],
+
+    countriesTitle: 'Entwürfe für drei weitere Länder',
+    countriesText: 'Beim Anlegen eines Betriebs können Sie auch diese Länder wählen. Es sind ungeprüfte Entwürfe für Testdaten. Die deutschen Auswertungen von oben gehören nicht dazu.',
+    countries: [
+      ['Vereinigtes Königreich', 'Einzelunternehmen, in Pfund, mit Jahresende am 5. April'],
+      ['Niederlande', 'Eenmanszaak (Einzelunternehmen), in Euro'],
+      ['Ukraine', 'Einzelunternehmen (FOP) oder Gesellschaft mit beschränkter Haftung (TOV), in Hrywnja'],
+      ['Schätzungen für 2027', 'Entwürfe für Lohn und Umsatzsteuer in ausgewählten Fällen, für alle vier Länder. Beim deutschen Lohn wird nur der Rentenbeitrag berechnet.'],
     ],
 
     dataTitle: 'Wo Ihre Daten liegen',

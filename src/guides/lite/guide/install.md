@@ -36,7 +36,7 @@ The start screen comes back every time you start the app, until you have a busin
 
 ## Change the language
 
-The app speaks English, German and Ukrainian. Choose under **Language** on the start screen. The screen changes at once.
+The app speaks English, German, Ukrainian and Dutch. Choose under **Language** on the start screen. The screen changes at once.
 
 ## Remove the app
 

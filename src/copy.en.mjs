@@ -60,7 +60,7 @@ export default {
       ['Version', '0.10, with 0.11 in development', 'Pilot 0.1.16'],
       ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
       ['Runs on', 'Windows, Linux and macOS', '64-bit Windows'],
-      ['Program languages', 'English, Ukrainian', 'German, English, Ukrainian'],
+      ['Program languages', 'English, Ukrainian', 'German, English, Ukrainian, Dutch'],
       ['Licence', 'Open source, Apache 2.0', 'Freeware'],
     ],
   },
@@ -117,7 +117,7 @@ export default {
       ['Content', ['Posts, pages and your own content types', 'Categories, tags and custom taxonomies', 'Media library with image sizes', 'Several languages with linked translations', 'Full-text search and RSS']],
       ['Readers', ['Comments with moderation', 'Forms with stored entries', 'Reader accounts and members-only content', 'Data export and erasure requests']],
       ['Operation', ['Two-factor sign-in and custom roles', 'Audit log and site health', 'Backups you can create and restore in the browser', 'Several sites in one installation', 'SQLite built in, PostgreSQL if you prefer']],
-      ['Extension', ['Plugins that run in a WebAssembly sandbox', 'REST API with access tokens', 'Command line for every routine task', 'MCP access for AI assistants, limited by token']],
+      ['Extension', ['Plugins that run in a WebAssembly sandbox', 'Included: writing assistant, Google Analytics and Search Console', 'REST API with access tokens', 'Command line for every routine task', 'MCP access for AI assistants, limited by token']],
     ],
 
     guideTitle: 'Read the user guide',
@@ -125,6 +125,14 @@ export default {
     guideCta: 'Open the Press guide',
     guideNote: 'This guide describes version 0.11, which is still in development.',
     guidePicks: { install: 'Install Press and sign in', 'first-site': 'Your first site', wordpress: 'Coming from WordPress', 'write-a-post': 'Write and publish a post', themes: 'Themes, colours and fonts', backups: 'Backups' },
+    nextTitle: 'Coming with version 0.11',
+    nextText: 'These parts are built and in testing. The user guide already describes them.',
+    next: [
+      ['Daily backups', 'Made automatically, with an optional copy in a folder on another drive or in S3-compatible storage. You can restore on a different server.'],
+      ['Redirects', 'Send old addresses to new pages, one by one or from a CSV file.'],
+      ['Newsletter', 'Sign-up block, confirmed subscribers and one-click unsubscribe. It sends through your own mail server or Brevo.'],
+      ['Search and discovery', 'Decide what appears in the sitemap, edit robots.txt and publish llms.txt for AI assistants.'],
+    ],
     limitsTitle: 'What is still missing',
     limits: [
       'There is no plugin directory yet. You install plugins from a ZIP file.',
@@ -141,7 +149,7 @@ export default {
     h1: 'Quotes, invoices and books on your own PC.',
     lead: 'Desktop Lite is free Windows software for service businesses, workshops and small traders. It works offline and needs no account.',
     cta: 'Take the tour',
-    facts: 'Pilot 0.1.16 · 64-bit Windows · German, English, Ukrainian',
+    facts: 'Pilot 0.1.16 · 64-bit Windows · German, English, Ukrainian, Dutch',
     heroAlt: 'Desktop Lite start page of the sample business “Studio Lindenhof” with cash, overdue invoices and profit',
 
     tourTitle: 'One working day, one program',
@@ -163,6 +171,15 @@ export default {
       ['E-invoices', 'Read XRechnung and ZUGFeRD, and create both in the test flow'],
       ['Handover', 'DATEV posting batch and a ZIP for the accountant'],
       ['Tax audit', 'Data export with index.xml, procedure documentation and integrity check'],
+    ],
+
+    countriesTitle: 'Drafts for three more countries',
+    countriesText: 'When you create a business, you can also choose one of these. They are unreviewed drafts for test data. The German reports above are not part of them.',
+    countries: [
+      ['United Kingdom', 'Sole trader, in pounds, with the year ending on 5 April'],
+      ['Netherlands', 'Eenmanszaak, in euros'],
+      ['Ukraine', 'Sole trader (FOP) or limited company (TOV), in hryvnias'],
+      ['Estimates for 2027', 'Payroll and VAT drafts for selected cases in all four countries. For Germany, payroll covers only the pension contribution.'],
     ],
 
     dataTitle: 'Where your data is',
