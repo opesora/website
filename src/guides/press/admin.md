@@ -38,6 +38,18 @@ Choose published pages for **Front page**, **Posts page** and **404 page**. Use 
 
 **Redirect status** controls permanent redirects. Both 301 and 308 signal a permanent move. For individual old paths see [Redirects](guide/sharing.md#2-send-old-links-to-the-post).
 
+## Search and discovery
+
+Administrators can [manage the discovery files](guide/sharing.md#4-manage-discovery-files) in Settings. Migration 028 seeds each site's versioned `site.discovery` setting. Existing sites start with sitemaps on, the original crawler rules and `llms.txt` off. A backup includes the setting with the site database.
+
+The featured link search matches literal title text in any letter case, including Ukrainian and German. The picker returns the first 30 matches by publication date. Retry a failed preview to keep working with the same draft.
+
+Static exports include enabled discovery files for every content language. The exporter follows featured links even when sitemaps are off. Regenerate the mirror after changing these settings.
+
+The preview uses `POST /api/v1/discovery/preview` and accepts the proposed setting in `value`, an optional content language in `language`, and an optional title in `search`. It never saves a change. Use the regular settings endpoint with the current ETag to save. Both operations require an administrator with settings management access.
+
+Press builds links from current canonical paths, the configured public origin and the language prefix. It resolves featured IDs again on each generation. Unavailable links and empty sections disappear from public output. Switching off sitemaps also disables direct access to their component files. The crawler editor accepts comments, User-agent, Allow and Disallow. Keep confidential information out of public rules, descriptions and headings.
+
 ## Content types
 
 Use a separate type for entries with a shared structure, such as events. Set **Name**, **Plural name** and **Slug**, then choose the taxonomies needed for this type. Check the public URL base before sharing links.

@@ -35,4 +35,15 @@ You need your own Google details. On a private practice site you can check the s
 
 See the [Google reference](../plugins/google.md) for what the figures include.
 
+## 4. Manage discovery files
+
+As an administrator, open **Settings** → **Search & Discovery**. The preview shows unsaved changes. Save once for all three tabs. Each site has its own settings.
+
+![Search & Discovery with content types, archive choices and the sitemap preview](images/discovery.png)
+
+1. Under **Sitemap**, keep **Generate XML sitemaps** on. Choose content types and taxonomy archives. Check **Sample URLs** and use **Copy address** to submit the sitemap index to a search engine. Turning off generation removes the index, its parts and the references in `robots.txt`.
+2. Under `robots.txt`, edit **Crawler rules**. Start a group with `User-agent: *` and add a rule such as `Disallow: /example/`. You can also select individual AI crawlers. Avoid naming the same crawler in both places. **Restore default rules** resets this tab. The rules are public requests to crawlers. Use private visibility for confidential content.
+3. Under `llms.txt`, enable **Publish llms.txt for all content languages**. Enter a public **Site description**. Choose **Add section**, name it and use **Add featured link** to pick published items. Use the title search to find older items. Repeat for each language. Press omits private, password-protected, members-only and noindex items, excluded types and empty sections.
+4. Choose **Save settings**. Open the file links in a private window. The default language uses `/sitemap.xml` and `/llms.txt`. A second language such as German uses `/de/sitemap.xml` and `/de/llms.txt`. All languages share `/robots.txt`.
+
 Next, [manage privacy requests](privacy.md).

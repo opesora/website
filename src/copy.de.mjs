@@ -45,7 +45,7 @@ export default {
       ['Über KI entscheiden Sie', 'Press und Desktop Lite arbeiten ohne KI. Wenn Sie einen Assistenten nutzen möchten, verbinden Sie ihn selbst und begrenzen, was er darf.'],
     ],
     guidesTitle: 'Handbücher',
-    guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Beide Handbücher gibt es bisher nur auf Englisch.',
+    guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Alles bisher nur auf Englisch.',
     guides: {
       press: 'Von der Installation bis zum ersten Beitrag, dazu Designs, Newsletter und Sicherungen.',
       lite: 'Von der Installation über Angebote, Rechnungen, Bank und Buchhaltung bis zu den deutschen Auswertungen.',
@@ -54,7 +54,7 @@ export default {
     statusLead: 'Beide haben Version 1.0 noch nicht erreicht. Das können Sie heute erwarten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', '0.9, Version 0.10 in Entwicklung', 'Pilot 0.1.16'],
+      ['Version', '0.10, Version 0.11 in Entwicklung', 'Pilot 0.1.16'],
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
       ['Läuft auf', 'Windows, Linux und macOS', 'Windows, 64 Bit'],
       ['Programmsprachen', 'Englisch, Ukrainisch', 'Deutsch, Englisch, Ukrainisch'],
@@ -68,11 +68,11 @@ export default {
     h1: 'Ihre ganze Website in einem Programm.',
     lead: 'Opesora Press ist ein kostenloses Redaktionssystem für Blogs und Firmenseiten. Öffentliche Seite, Editor und API sind eine einzige Datei. Einen eigenen Datenbankserver brauchen Sie nicht.',
     cta: 'So fangen Sie an',
-    facts: 'Version 0.9 · Windows, Linux, macOS · Open Source, Apache 2.0',
+    facts: 'Version 0.10 · Windows, Linux, macOS · Open Source, Apache 2.0',
     heroAlt: 'Der Editor von Press mit dem Essay „The Light at Platform Four“: Gliederung, Seite und Einstellungen',
 
     editorTitle: 'Schreiben Sie direkt in der Seite',
-    editorText: 'Der Editor zeigt Ihren Text in dem Design, das auch Ihre Leser sehen. Links steht die Gliederung, rechts stehen die Einstellungen. Die Bilder zeigen Version 0.10, die noch in Entwicklung ist.',
+    editorText: 'Der Editor zeigt Ihren Text in dem Design, das auch Ihre Leser sehen. Links steht die Gliederung, rechts stehen die Einstellungen. Die Bilder zeigen Version 0.10.',
     editorPoints: [
       ['Jede Breite prüfen', 'Wechseln Sie beim Schreiben zwischen Handy, Tablet und Desktop.'],
       ['Layouts aus Blöcken bauen', 'Reihen, Raster, Bilder mit Text und Listen, die sich mit Ihren neuesten Beiträgen füllen.'],
