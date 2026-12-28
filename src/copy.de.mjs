@@ -48,7 +48,7 @@ export default {
     guidesText: 'Schritt für Schritt, mit Bildern der echten Programmansichten. Programmieren müssen Sie dafür nicht können. Beide Handbücher gibt es bisher nur auf Englisch.',
     guides: {
       press: 'Von der Installation bis zum ersten Beitrag, dazu Designs, Newsletter und Sicherungen.',
-      lite: 'Die ersten Kapitel: was der Pilot kann, Installation, Einrichtung, Beispielbetrieb und Sicherungen.',
+      lite: 'Von der Installation über Angebote, Rechnungen, Bank und Buchhaltung bis zu den deutschen Auswertungen.',
     },
     statusTitle: 'Der aktuelle Stand',
     statusLead: 'Beide haben Version 1.0 noch nicht erreicht. Das können Sie heute erwarten.',
@@ -173,9 +173,9 @@ export default {
     aiText: 'Alle Aufgaben funktionieren ohne sie. Im Demobetrieb können Sie ein lokales Modell über Ollama, einen eigenen API-Schlüssel oder einen MCP-Assistenten verbinden. Er entwirft zum Beispiel ein Angebot, und Sie entscheiden, ob es gespeichert wird. Mit echten Geschäftsdaten bleibt die Verbindung vorerst gesperrt.',
 
     guideTitle: 'Zum Nachlesen: das Handbuch',
-    guideText: 'Schritt für Schritt: den Piloten installieren, einen Betrieb einrichten, die Beispielwerkstatt ausprobieren und eine Sicherung anlegen. Das Handbuch gibt es bisher nur auf Englisch.',
+    guideText: 'Schritt für Schritt: den Piloten installieren, Angebote und Rechnungen schreiben, Bankbuchungen zuordnen und den Monat abschließen. Das Handbuch gibt es bisher nur auf Englisch.',
     guideCta: 'Desktop-Lite-Handbuch öffnen',
-    guidePicks: { 'what-this-is': 'Was Desktop Lite ist und was nicht', install: 'Installieren und starten', 'create-business': 'Einen Betrieb anlegen', 'example-business': 'Den Beispielbetrieb ausprobieren', 'backup-restore': 'Sichern und wiederherstellen' },
+    guidePicks: { 'what-this-is': 'Was Desktop Lite ist und was nicht', install: 'Installieren und starten', 'create-business': 'Einen Betrieb anlegen', 'example-business': 'Den Beispielbetrieb ausprobieren', invoices: 'Eine Testrechnung schreiben und korrigieren', bank: 'Kontoauszug abgleichen', 'backup-restore': 'Sichern und wiederherstellen' },
     faqTitle: 'Fragen und Antworten',
     faq: [
       ['Kann ich damit echte Rechnungen schreiben?', 'Noch nicht. Der ganze Ablauf ist vorhanden und lässt sich mit TEST-Nummern üben. Echte Nummern sind gesperrt, bis die Prüfung abgeschlossen ist.'],

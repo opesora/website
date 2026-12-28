@@ -1,6 +1,7 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
-import { domain, email, release } from './src/site.mjs';
+import { join } from 'node:path';
+import { domain, email, guidesOnline, release } from './src/site.mjs';
 import de from './src/copy.de.mjs';
 import en from './src/copy.en.mjs';
 import { guide } from './src/guide.mjs';
@@ -9,7 +10,7 @@ const root = new URL('./dist/', import.meta.url);
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
 const url = (c, page) => c.base + (paths[page] ?? c.legal[page].path);
 // The guides exist in English only. German pages link to them and say so.
-const guides = Object.fromEntries(['press', 'lite'].map((key) => [key, guide(key, `${url(en, key)}guide/`)]));
+const guides = Object.fromEntries(['press', 'lite'].filter((key) => guidesOnline[key]).map((key) => [key, guide(key, `${url(en, key)}guide/`)]));
 const english = (c) => (c === en ? '' : ' hreflang="en"');
 const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
 const list = (items, cls = '') => `<ul${cls && ` class="${cls}"`}>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
@@ -49,8 +50,8 @@ function home(c) {
   return `<div class="intro wrap"><h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></div>
     <div class="panels">${panel('press', 'press-editor')}${panel('lite', 'lite-home')}</div>
     <section class="wrap split"><h2>${esc(h.commonTitle)}</h2>${rows(h.common, 'facts')}</section>
-    <section class="wrap split"><div><h2>${esc(h.guidesTitle)}</h2><p class="text">${esc(h.guidesText)}</p></div>
-      <ul class="plain guides">${['press', 'lite'].map((k) => `<li><a href="${guides[k].base}"${english(c)}>${esc(c.ui.guides[k])}</a><p>${esc(h.guides[k])}</p></li>`).join('')}</ul></section>
+    <section class="wrap split"><div><h2>${esc(Object.keys(guides).length > 1 ? h.guidesTitle : c.lite.guideTitle)}</h2><p class="text">${esc(h.guidesText)}</p></div>
+      <ul class="plain guides">${Object.keys(guides).map((k) => `<li><a href="${guides[k].base}"${english(c)}>${esc(c.ui.guides[k])}</a><p>${esc(h.guides[k])}</p></li>`).join('')}</ul></section>
     <section class="tint"><div class="wrap"><h2>${esc(h.statusTitle)}</h2><p class="text">${esc(h.statusLead)}</p>
       <div class="scroll" tabindex="0" role="region" aria-label="${esc(h.statusTitle)}"><table><thead><tr>${h.statusCols.map((s) => (s ? `<th scope="col">${s}</th>` : '<td></td>')).join('')}</tr></thead>
       <tbody>${h.status.map(([t, ...v]) => `<tr><th scope="row">${t}</th>${v.map((s) => `<td>${esc(s)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
@@ -68,6 +69,7 @@ const hero = (c, key, picture, href) => {
 const guideTeaser = (c, key, tint) => {
   const p = c[key];
   const g = guides[key];
+  if (!g) return '';
   const body = `<div><h2>${esc(p.guideTitle)}</h2><p class="text">${esc(p.guideText)}</p><p class="actions"><a class="button" href="${g.base}"${english(c)}>${esc(p.guideCta)}</a></p></div>
       <ul class="plain guides">${g.pages.filter((page) => p.guidePicks[page.file.slice(6, -3)]).map((page) => `<li><a href="${page.url}"${english(c)}>${esc(p.guidePicks[page.file.slice(6, -3)])}</a></li>`).join('')}</ul>`;
   return tint ? `<section class="tint" id="guide"><div class="wrap split">${body}</div></section>` : `<section class="wrap split" id="guide">${body}</section>`;
@@ -152,7 +154,7 @@ function layout(c, key, body, at) {
   const o = c === de ? en : de;
   const here = domain + (at?.url ?? url(c, key));
   const links = ['press', 'lite'].map((k) => `<a href="${url(c, k)}"${k === key ? ` aria-current="${at ? 'true' : 'page'}"` : ''}>${c.names[k]}</a>`).join('');
-  const manuals = ['press', 'lite'].map((k) => `<a href="${guides[k].base}"${english(c)}${at?.url === guides[k].base ? ' aria-current="page"' : ''}>${esc(c.ui.guides[k])}</a>`).join('');
+  const manuals = Object.keys(guides).map((k) => `<a href="${guides[k].base}"${english(c)}${at?.url === guides[k].base ? ' aria-current="page"' : ''}>${esc(c.ui.guides[k])}</a>`).join('');
   const alternates = at ? '' : `
   <link rel="alternate" hreflang="de" href="${domain + url(de, key)}">
   <link rel="alternate" hreflang="en" href="${domain + url(en, key)}">
@@ -171,7 +173,7 @@ function layout(c, key, body, at) {
   <meta property="og:description" content="${esc(p.description)}">
   <meta property="og:url" content="${here}">
   <meta property="og:image" content="${social}">
-  <link rel="canonical" href="${here}">${alternates}
+  <link rel="canonical" href="${here}">${alternates}${at ? `\n  <link rel="alternate" type="text/markdown" href="${at.url}index.md">` : ''}
   <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
@@ -196,7 +198,8 @@ function layout(c, key, body, at) {
 
 await rm(root, { recursive: true, force: true });
 await mkdir(root, { recursive: true });
-await cp(new URL('./public/', import.meta.url), root, { recursive: true });
+const hidden = Object.keys(guidesOnline).filter((key) => !guidesOnline[key]).map((key) => join('assets', 'guides', key));
+await cp(new URL('./public/', import.meta.url), root, { recursive: true, filter: (from) => !hidden.some((path) => from.endsWith(path)) });
 for (const c of [de, en]) {
   for (const [key, render] of Object.entries({ home, press, lite, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {
     const dir = new URL('.' + url(c, key), root);
@@ -214,6 +217,11 @@ for (const [key, g] of Object.entries(guides)) {
     const dir = new URL('.' + at.url, root);
     await mkdir(dir, { recursive: true });
     await writeFile(new URL('index.html', dir), layout(en, key, page ? chapter(g, page) : contents(g), at));
+    await writeFile(new URL('index.md', dir), (page ?? g).markdown);
   }
 }
+// The table of contents for assistants, see https://llmstxt.org.
+const online = Object.values(guides);
+await writeFile(new URL('llms.txt', root), `# Opesora\n\n> ${en.home.description}\n\nEvery page of the guides as Markdown. All of them in one file: ${domain}/llms-full.txt\n\n${online.map((g) => g.markdown.replace(/^#/gm, '##')).join('\n')}`);
+await writeFile(new URL('llms-full.txt', root), online.flatMap((g) => g.pages.map((page) => page.markdown)).join('\n---\n\n'));
 for (const file of ['privacy', 'imprint'].flatMap(open)) console.warn(`${draft ? 'Draft' : 'Left out'}: ${file} still has gaps.`);

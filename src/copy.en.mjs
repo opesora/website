@@ -51,7 +51,7 @@ export default {
     guidesText: 'Step by step, with pictures of the real screens. You do not need to know how to program.',
     guides: {
       press: 'From installing Press to your first post, themes, newsletter and backups.',
-      lite: 'The first chapters: what the pilot can do, installation, setup, the example business and backups.',
+      lite: 'From installing the pilot to quotes, invoices, bank, books and the German reports.',
     },
     statusTitle: 'Where each one stands',
     statusLead: 'Neither has reached version 1.0. This is what you can expect from each today.',
@@ -177,11 +177,11 @@ export default {
     aiText: 'Every task works without it. In the demo business you can connect a local model through Ollama, your own API key or an MCP assistant. It drafts a quote, for example, and you decide whether to save it. With real business data the connection stays blocked for now.',
 
     guideTitle: 'Read the user guide',
-    guideText: 'How to install the pilot, set up a business, try the example workshop and make a backup, step by step.',
+    guideText: 'How to install the pilot, write a quote and an invoice, match the bank and close the month, step by step.',
     guideCta: 'Open the Desktop Lite guide',
     guideNote: 'Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed it.',
     guideMore: 'More chapters are being written.',
-    guidePicks: { 'what-this-is': 'What Desktop Lite is and what it is not', install: 'Install and start the app', 'create-business': 'Create your business', 'example-business': 'Try the example business', 'backup-restore': 'Back up and restore' },
+    guidePicks: { 'what-this-is': 'What Desktop Lite is and what it is not', install: 'Install and start the app', 'create-business': 'Create your business', 'example-business': 'Try the example business', invoices: 'Write and correct a test invoice', bank: 'Match your bank statement', 'backup-restore': 'Back up and restore' },
     faqTitle: 'Questions',
     faq: [
       ['Can I send real invoices with it?', 'Not yet. The complete flow is there and you can practise it with TEST numbers. Real numbers are locked until the review is finished.'],

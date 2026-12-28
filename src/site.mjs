@@ -5,5 +5,11 @@ export const release = {
   lite: null, // e.g. 'https://opesora.com/download/desktop-lite'
 };
 
+// Guides that are on the website. While one is false, no page shows it or links to it.
+export const guidesOnline = {
+  press: false, // waits for the owner's approval
+  lite: true,
+};
+
 export const domain = 'https://opesora.com';
 export const email = 'info@opesora.com';

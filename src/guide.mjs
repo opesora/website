@@ -1,6 +1,7 @@
 // Turns the Markdown in src/guides into pages. README.md of a guide gives the parts and their order.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { posix } from 'node:path';
+import { domain } from './site.mjs';
 import { Marked, Renderer } from './vendor/marked/marked.mjs';
 
 const folder = (product) => new URL(`./guides/${product}/`, import.meta.url);
@@ -65,16 +66,26 @@ export function guide(product, base) {
     return { html: new Marked({ renderer }).parse(source, { async: false }), headings };
   };
 
+  // The same page as Markdown for assistants and other programs. Links lead to the Markdown pages.
+  const markdown = (file, source) => source
+    .replace(/(!?)\[([^\]]+)\]\((?!https:|mailto:|#)([^)#\s]+)(#[^)]*)?\)/g, (_, picture, text, path) => {
+      if (picture) return `![${text}](${domain}/assets/guides/${product}/${posix.basename(path)})`;
+      const target = posix.join(posix.dirname(file), path);
+      return all.includes(target) ? `[${text}](${domain}${address(target)}index.md)` : text;
+    }).trim() + '\n';
+
   const pages = parts.flatMap((part) => part.items.map((item) => {
     const source = read(product, item.file);
     const first = source.split(/\n{2,}/).find((block) => /^[^#!|\-`\d]/.test(block)) ?? item.title;
-    return { ...item, url: address(item.file), part: part.title, description: plain(first).replace(/\s+/g, ' '), ...render(item.file, source) };
+    return { ...item, url: address(item.file), part: part.title, description: plain(first).replace(/\s+/g, ' '), ...render(item.file, source), markdown: markdown(item.file, source) };
   }));
   const find = new Map(pages.map((page) => [page.file, page]));
   const [title] = head.match(/^# (.+)/).slice(1);
   return {
     product, base, title, pages,
     intro: render('guide/README.md', head.replace(/^# .+/, '')).html,
+    markdown: `${markdown('guide/README.md', head)}${parts.map((part) => `\n## ${part.title}\n\n${part.items
+      .map(({ file, title: label, purpose }) => `- [${label}](${domain}${address(file)}index.md)${purpose ? `: ${purpose}` : ''}`).join('\n')}\n`).join('')}`,
     parts: parts.map((part) => ({ title: part.title, pages: part.items.map((item) => find.get(item.file)) })),
   };
 }
