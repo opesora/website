@@ -14,7 +14,7 @@ The program records its own failures on your computer: time, program version, ki
 
 ## When you write to us
 
-**What we receive.** Your message, its topic, the program version, a random message number and the time it arrives. Your email address only if you enter it. If you tick the box for it, also the versions of Windows and of the WebView2 component, the program language and up to 50 recorded failures. You see the complete message before it is sent.
+**What we receive.** Your message, its topic, the program version, a random message number and the time it arrives. Your email address only if you enter it. If you tick the box for it, also the versions of Windows and of the component that shows the pages (WebView2 on Windows, WebKitGTK on Linux), the program language and up to 50 recorded failures. You see the complete message before it is sent.
 
 Please leave out customer details and business figures.
 
@@ -26,13 +26,13 @@ If you are offline, the program keeps the message and tries again when it starts
 
 ## Automatic problem reports
 
-Automatic reports are off until you choose them. After that the program sends up to 50 new recorded failures when it starts and every six hours, together with the versions of the program, Windows and WebView2 and the key of your installation. A report contains no message text and no email address.
+Automatic reports are off until you choose them. After that the program sends up to 50 new recorded failures when it starts and every six hours, together with the versions of the program, Windows and the component that shows the pages and the key of your installation. A report contains no message text and no email address.
 
 The legal basis is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time in the same place by choosing a different setting. Reports sent before then remain lawful.
 
 ## Updates
 
-When you press **Check for updates now**, the program fetches a small file from `updates.opesora.com`. If you download an update, it fetches that too. The request contains no key, no program version and nothing about your business.
+When you press **Check for updates now**, the program fetches a small file from `updates.opesora.com`. If you download an update, it fetches that too. On Linux the program only shows the new version, and you download it from the website. The request contains no key, no program version and nothing about your business.
 
 The daily check is off until you choose it. The legal basis is then your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG), which you can withdraw by clearing the box. For a check you start yourself, it is our legitimate interest in providing secure updates (Art. 6(1)(f) GDPR).
 
@@ -44,7 +44,7 @@ Every internet connection shows your network address (IP address) to the server.
 
 ## The website
 
-opesora.com sets no cookies, uses no analytics and loads nothing from other providers. Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
+opesora.com sets no cookies, uses no analytics and loads nothing from other providers. We do not count or record downloads. Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
 
 ## Who receives data
 
@@ -73,7 +73,7 @@ Deletion runs once a day. Deleted entries can be restored from the database prov
 
 - **Exchange rates.** When you press the button for today's rates, the program fetches a public file from the European Central Bank. The bank sees your network address.
 - **AI assistant.** The assistant is off and works only in the demo business with invented data. If you connect OpenAI, Anthropic or Google with your own key, your request and the data shown for it go straight from your computer to that provider under its terms. A model in Ollama runs on your computer. An assistant you connect through MCP receives what you allow it to read.
-- **Microsoft WebView2.** The program shows its interface with this Windows component. Microsoft can collect diagnostic data through it and receive crash data when the component crashes. You control optional data in Windows under **Settings → Privacy & security → Diagnostics & feedback**. See the [Microsoft privacy statement](https://privacy.microsoft.com/privacystatement).
+- **Microsoft WebView2.** On Windows the program shows its interface with this component. Microsoft can collect diagnostic data through it and receive crash data when the component crashes. You control optional data in Windows under **Settings → Privacy & security → Diagnostics & feedback**. See the [Microsoft privacy statement](https://privacy.microsoft.com/privacystatement).
 
 We receive nothing from these connections.
 

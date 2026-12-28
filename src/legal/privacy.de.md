@@ -14,7 +14,7 @@ Das Programm zeichnet eigene Fehler auf Ihrem Computer auf: Zeitpunkt, Programmv
 
 ## Wenn Sie uns schreiben
 
-**Was wir erhalten.** Ihre Nachricht, das Thema, die Programmversion, eine zufällige Nachrichtennummer und den Zeitpunkt des Eingangs. Ihre E-Mail-Adresse nur, wenn Sie sie eintragen. Wenn Sie das Kästchen dafür ankreuzen, außerdem die Versionen von Windows und der Komponente WebView2, die Programmsprache und bis zu 50 aufgezeichnete Fehler. Sie sehen die vollständige Nachricht, bevor sie gesendet wird.
+**Was wir erhalten.** Ihre Nachricht, das Thema, die Programmversion, eine zufällige Nachrichtennummer und den Zeitpunkt des Eingangs. Ihre E-Mail-Adresse nur, wenn Sie sie eintragen. Wenn Sie das Kästchen dafür ankreuzen, außerdem die Versionen von Windows und der Komponente, die die Seiten anzeigt (WebView2 unter Windows, WebKitGTK unter Linux), die Programmsprache und bis zu 50 aufgezeichnete Fehler. Sie sehen die vollständige Nachricht, bevor sie gesendet wird.
 
 Bitte lassen Sie Kundendaten und Geschäftszahlen weg.
 
@@ -26,13 +26,13 @@ Sind Sie offline, behält das Programm die Nachricht. Es versucht den Versand be
 
 ## Automatische Problemberichte
 
-Automatische Berichte sind aus, bis Sie sie wählen. Danach sendet das Programm beim Start und alle sechs Stunden bis zu 50 neue aufgezeichnete Fehler, zusammen mit den Versionen von Programm, Windows und WebView2 und dem Schlüssel Ihrer Installation. Ein Bericht enthält keinen Nachrichtentext und keine E-Mail-Adresse.
+Automatische Berichte sind aus, bis Sie sie wählen. Danach sendet das Programm beim Start und alle sechs Stunden bis zu 50 neue aufgezeichnete Fehler, zusammen mit den Versionen von Programm, Windows und der Anzeigekomponente und dem Schlüssel Ihrer Installation. Ein Bericht enthält keinen Nachrichtentext und keine E-Mail-Adresse.
 
 Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO, § 25 Abs. 1 TDDDG). Sie können sie jederzeit an derselben Stelle widerrufen, indem Sie eine andere Einstellung wählen. Bis dahin gesendete Berichte bleiben rechtmäßig.
 
 ## Updates
 
-Wenn Sie **Jetzt nach Updates suchen** drücken, ruft das Programm eine kleine Datei von `updates.opesora.com` ab. Laden Sie ein Update herunter, ruft es auch dieses ab. Die Anfrage enthält keinen Schlüssel, keine Programmversion und nichts über Ihr Unternehmen.
+Wenn Sie **Jetzt nach Updates suchen** drücken, ruft das Programm eine kleine Datei von `updates.opesora.com` ab. Laden Sie ein Update herunter, ruft es auch dieses ab. Unter Linux zeigt das Programm die neue Version nur an, und Sie laden sie von der Website. Die Anfrage enthält keinen Schlüssel, keine Programmversion und nichts über Ihr Unternehmen.
 
 Die tägliche Prüfung ist aus, bis Sie sie wählen. Rechtsgrundlage ist dann Ihre Einwilligung (Art. 6 Abs. 1 Buchst. a DSGVO, § 25 Abs. 1 TDDDG). Sie widerrufen sie, indem Sie das Häkchen entfernen. Starten Sie die Prüfung selbst, ist die Grundlage unser berechtigtes Interesse, sichere Updates bereitzustellen (Art. 6 Abs. 1 Buchst. f DSGVO).
 
@@ -44,7 +44,7 @@ Bei jeder Internetverbindung sieht der Server Ihre Netzwerkadresse (IP-Adresse).
 
 ## Die Website
 
-opesora.com setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt nichts von anderen Anbietern. Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
+opesora.com setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt nichts von anderen Anbietern. Downloads zählen und protokollieren wir nicht. Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
 
 ## Wer Daten erhält
 
@@ -73,7 +73,7 @@ Gelöscht wird einmal täglich. Aus der Sicherung des Datenbankanbieters lassen 
 
 - **Wechselkurse.** Wenn Sie die Schaltfläche für die heutigen Kurse drücken, ruft das Programm eine öffentliche Datei der Europäischen Zentralbank ab. Die Bank sieht Ihre Netzwerkadresse.
 - **KI-Assistent.** Der Assistent ist aus und arbeitet nur im Demo-Unternehmen mit erfundenen Daten. Verbinden Sie OpenAI, Anthropic oder Google mit Ihrem eigenen Schlüssel, gehen Ihre Anfrage und die dazu angezeigten Daten direkt von Ihrem Computer an diesen Anbieter. Es gelten dessen Bedingungen. Ein Modell in Ollama läuft auf Ihrem Computer. Ein Assistent, den Sie über MCP verbinden, erhält, was Sie ihm zu lesen erlauben.
-- **Microsoft WebView2.** Das Programm zeigt seine Oberfläche mit dieser Windows-Komponente an. Microsoft kann darüber Diagnosedaten erheben und bei einem Absturz der Komponente Absturzdaten erhalten. Optionale Daten steuern Sie in Windows unter **Einstellungen → Datenschutz und Sicherheit → Diagnose und Feedback**. Näheres steht in der [Datenschutzerklärung von Microsoft](https://privacy.microsoft.com/de-de/privacystatement).
+- **Microsoft WebView2.** Unter Windows zeigt das Programm seine Oberfläche mit dieser Komponente an. Microsoft kann darüber Diagnosedaten erheben und bei einem Absturz der Komponente Absturzdaten erhalten. Optionale Daten steuern Sie in Windows unter **Einstellungen → Datenschutz und Sicherheit → Diagnose und Feedback**. Näheres steht in der [Datenschutzerklärung von Microsoft](https://privacy.microsoft.com/de-de/privacystatement).
 
 Wir erhalten aus diesen Verbindungen nichts.
 

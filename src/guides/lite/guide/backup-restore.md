@@ -8,7 +8,7 @@ There are two kinds of copies. You need both.
 | Where it is | Where you save it, for example on a USB stick | On this computer |
 | Helps after a mistake | Yes | Yes |
 | Helps if the computer is lost or broken | Yes | No |
-| Protected with | Your passphrase | Your Windows account |
+| Protected with | Your passphrase | Your user account |
 
 ## Save a backup file
 

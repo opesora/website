@@ -219,3 +219,9 @@ summary::after { content: "+"; font-weight: 400; font-size: 1.5rem; line-height:
   tbody th { min-width: 7.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.downloads .file { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-top: 1.25rem; }
+.downloads .file span { color: var(--quiet); font-size: .9375rem; }
+.downloads details { margin-top: .5rem; font-size: .9375rem; }
+.downloads summary { cursor: pointer; padding-block: .35rem; font-size: .9375rem; font-weight: 400; color: var(--quiet); }
+.downloads code { overflow-wrap: anywhere; }
+.downloads .small { margin-top: 1.25rem; }

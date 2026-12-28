@@ -1,4 +1,5 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { domain, email, guidesOnline, release } from './src/site.mjs';
@@ -7,6 +8,8 @@ import en from './src/copy.en.mjs';
 import { guide } from './src/guide.mjs';
 
 const root = new URL('./dist/', import.meta.url);
+// The programs are not in the repository. stage-downloads.mjs puts them into downloads/ and lists them here.
+const downloads = JSON.parse(readFileSync(new URL('./src/downloads.json', import.meta.url), 'utf8'));
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
 const url = (c, page) => c.base + (paths[page] ?? c.legal[page].path);
 // The guides exist in English only. German pages link to them and say so.
@@ -107,12 +110,24 @@ function press(c) {
     ${guideTeaser(c, 'press', true)}`;
 }
 
+// Every system with its files, sizes and checksums. A system without files says why.
+function downloadSection(c) {
+  const p = c.lite;
+  const mega = (bytes) => `${(bytes / 1e6).toLocaleString(c.lang, { maximumFractionDigits: 1 })} MB`;
+  return `<section id="download" class="tint"><div class="wrap"><h2>${esc(p.downloadTitle)}</h2><p class="text">${esc(p.downloadText)}</p>
+      <div class="columns three downloads">${Object.entries(p.systems).map(([system, [name, needs, note]]) => `<div><h3>${esc(name)}</h3><p>${esc(needs)}</p>
+        ${downloads.files.filter((f) => f.system === system).map((f) => `<p class="file"><a class="button" href="/download/${f.name}" download>${esc(p.files[f.name.split('.').pop()])}</a><span>${f.name.split('.').pop()}, ${mega(f.size)}</span></p><details><summary>${esc(p.checksum)}</summary><code>${f.sha256}</code></details>`).join('')}
+        <p class="small">${esc(note)}</p></div>`).join('')}</div>
+      <p class="small">${esc(p.licenceText)} <a href="/download/LICENSE.txt"${english(c)}>${esc(p.licence)}</a>.</p></div></section>`;
+}
+
 function lite(c) {
   const p = c.lite;
   return `${hero(c, 'lite', 'lite-home', '#tour')}
     <section id="tour" class="wrap"><h2>${esc(p.tourTitle)}</h2>
       <div class="tour" data-tour data-label="${esc(p.tourLabel)}">${p.tour.map(([n, t, d, alt]) => `<article id="${n}" data-title="${esc(t)}"><h3>${esc(t)}</h3><p class="text">${esc(d)}</p>${img(shot(c, n), alt, '(min-width: 1240px) 1200px, 95vw')}</article>`).join('')}</div></section>
-    <section class="tint"><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><p class="text large">${esc(p.more)}</p></div></section>
+    ${downloadSection(c)}
+    <section><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><p class="text large">${esc(p.more)}</p></div></section>
     <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p></div>${rows(p.de, 'facts')}</section>
     <section class="tint"><div class="wrap split"><div><h2>${esc(p.countriesTitle)}</h2><p class="text">${esc(p.countriesText)}</p></div>${rows(p.countries, 'facts')}</div></section>
     <section><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p></div></section>
@@ -202,6 +217,15 @@ await rm(root, { recursive: true, force: true });
 await mkdir(root, { recursive: true });
 const hidden = Object.keys(guidesOnline).filter((key) => !guidesOnline[key]).map((key) => join('assets', 'guides', key));
 await cp(new URL('./public/', import.meta.url), root, { recursive: true, filter: (from) => !hidden.some((path) => from.endsWith(path)) });
+// A changed or missing program stops the build, so that a page never names a wrong checksum.
+await mkdir(new URL('download/', root), { recursive: true });
+for (const file of downloads.files) {
+  const from = new URL(`./downloads/${file.name}`, import.meta.url);
+  const bytes = readFileSync(from);
+  if (createHash('sha256').update(bytes).digest('hex') !== file.sha256) throw new Error(`${file.name} differs from src/downloads.json`);
+  await writeFile(new URL(`download/${file.name}`, root), bytes);
+}
+await cp(new URL('./src/legal/LICENSE.txt', import.meta.url), new URL('download/LICENSE.txt', root));
 for (const c of [de, en]) {
   for (const [key, render] of Object.entries({ home, press, lite, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {
     const dir = new URL('.' + url(c, key), root);

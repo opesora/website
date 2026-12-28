@@ -1,14 +1,22 @@
 # Where your data is stored
 
-Everything is on your own computer, in one folder of your Windows account. The app does not copy it to the internet.
+Everything is on your own computer, in one folder of your user account. The app does not copy it to the internet.
 
 ## Find the folder
+
+On Windows:
 
 1. Press the Windows key and `R` together.
 2. Type this line and press `Enter`:
 
 ```text
 %LOCALAPPDATA%\com.opesora.desktop-lite.trial
+```
+
+On Linux, open your home folder, show hidden files and open this folder:
+
+```text
+.local/share/com.opesora.desktop-lite.trial
 ```
 
 Look, but do not change, move or delete anything there. A copy of this folder is not a good backup. Use [a backup file](backup-restore.md) instead.
@@ -18,17 +26,17 @@ Look, but do not change, move or delete anything there. A copy of this folder is
 | What | Protected with a password or key? |
 | --- | --- |
 | Your businesses, one file for each, with attached files and PDFs | No |
-| The automatic restore points | Yes, with your Windows account |
+| The automatic restore points | Yes, with your user account |
 | A list of problems of the app: time, version and error code, no names or amounts | No |
 
 A backup file that you save yourself is protected with your passphrase. It is where you saved it, not in this folder.
 
 ## Protect your computer
 
-The working files are not encrypted. Anyone who can use your Windows account can read them. For this reason:
+The working files are not encrypted. Anyone who can use your user account can read them. For this reason:
 
-- use a Windows password and lock the screen when you leave,
-- do not share your Windows account,
+- use a password for your computer and lock the screen when you leave,
+- do not share your user account,
 - ask the person who looks after your computer whether the disk is encrypted.
 
 Do not put the folder on a network drive or into a synchronised folder such as OneDrive. This can damage the files.
@@ -55,4 +63,4 @@ You can delete a business that is not open at the moment. *This cannot be undone
 
 ## If you remove the app
 
-Your data stays in the folder. If you install the app again on the same Windows account, your businesses are there again.
+Your data stays in the folder. If you install the app again on the same user account, your businesses are there again.

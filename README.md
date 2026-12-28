@@ -49,6 +49,14 @@ To finish a page, fill the gaps in both languages and delete the line that start
 
 Set `press` or `lite` in `src/site.mjs` to the public download address and build again. Until then the pages say that the download is being prepared.
 
+Desktop Lite is downloaded from this website. The programs are not in the repository, because it is public and they are large. Build the packages in the Desktop Lite repository, then run:
+
+```sh
+node stage-downloads.mjs D:/path/to/desktop-lite
+```
+
+It copies them to `downloads/` and writes sizes and checksums to `src/downloads.json`. The build stops when a file is missing or differs.
+
 When a version changes, update both copy files. The version appears in the facts line under each headline and in the status table on the home page.
 
 ## Pictures

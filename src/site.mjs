@@ -2,7 +2,7 @@
 // is being prepared. Set it and every page shows the download button instead.
 export const release = {
   press: null, // e.g. 'https://github.com/opesora/press/releases/latest'
-  lite: null, // e.g. 'https://opesora.com/download/desktop-lite'
+  lite: '#download', // The section on the product page. Its files are in src/downloads.json.
 };
 
 // Guides that are on the website. While one is false, no page shows it or links to it.

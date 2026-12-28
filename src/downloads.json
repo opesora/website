@@ -1,0 +1,23 @@
+{
+  "version": "0.1.16",
+  "files": [
+    {
+      "system": "windows",
+      "name": "Desktop-Lite-0.1.16-Setup.exe",
+      "size": 12001928,
+      "sha256": "61c761dec6de1fdc3e070545124a8cc9e2775cef4348697ff237d7e27cbb3672"
+    },
+    {
+      "system": "linux",
+      "name": "Desktop-Lite-0.1.16-Linux-x64.deb",
+      "size": 19698738,
+      "sha256": "738ba5626bd2fe81c6f4d83ba3e2f548b14c713e31288aacbbc323a4e385c96f"
+    },
+    {
+      "system": "linux",
+      "name": "Desktop-Lite-0.1.16-Linux-x64.rpm",
+      "size": 19700460,
+      "sha256": "6c12331ed4e22d06d9631e3f1034ac680356f90d7484927ed15b88bd54a3b0bd"
+    }
+  ]
+}

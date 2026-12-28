@@ -26,7 +26,7 @@ The app does not file a tax return. It prepares figures and files, and you can r
 
 Your data is stored on your computer. There is no account with us, and we cannot see your businesses.
 
-- Everyone who uses your Windows account can open the app and see everything. The app does not ask for a password.
+- Everyone who uses your user account can open the app and see everything. The app does not ask for a password.
 - Other people with full rights on the computer may be able to read the files, because the working files are not encrypted.
 - Members of a team see what their role allows, if you join a team trial. The data is then on the team's own host computer.
 
@@ -39,7 +39,7 @@ The app itself uses the internet or a network only in these cases:
 | You join a team trial | Your work in the team goes to the team's host. |
 | You send a message or look for updates | Only if your version has these functions. Otherwise the app tells you that it cannot do it. |
 
-The app shows its pages with WebView2, a part of Windows made by Microsoft. WebView2 can contact Microsoft by itself, for example for its own updates.
+On Windows, the app shows its pages with WebView2, a part of Windows made by Microsoft. WebView2 can contact Microsoft by itself, for example for its own updates.
 
 Read more in [Where your data is stored](where-data-lives.md).
 

@@ -36,13 +36,13 @@ export default {
     },
     lite: {
       h: 'Opesora Desktop Lite',
-      p: 'Quotes, invoices, projects and books for a small business, offline on a Windows PC.',
+      p: 'Quotes, invoices, projects and books for a small business, offline on Windows or Linux.',
       cta: 'See Desktop Lite',
       alt: 'Desktop Lite start page with cash, overdue invoices and profit of a sample business',
     },
     commonTitle: 'What they have in common',
     common: [
-      ['They are free', 'Press is open source under the Apache 2.0 licence. Desktop Lite is freeware.'],
+      ['They are free', 'Both are freeware, for private and commercial use, under the same short licence. There is no paid version.'],
       ['No account with us', 'Install the program and start it. There is no Opesora sign-up in between.'],
       ['Your data stays in your hands', 'Press keeps a site in a database on your server. Desktop Lite keeps each business in its own database on your PC. Both can back up and export.'],
       ['AI is your decision', 'Press and Desktop Lite do their work without AI. If you want an assistant, you connect it yourself and limit what it may do.'],
@@ -59,19 +59,19 @@ export default {
     status: [
       ['Version', '0.10, with 0.11 in development', 'Pilot 0.1.16'],
       ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
-      ['Runs on', 'Windows, Linux and macOS', '64-bit Windows'],
+      ['Runs on', 'Windows, Linux and macOS', 'Windows and Linux, 64 bit'],
       ['Program languages', 'English, Ukrainian', 'German, English, Ukrainian, Dutch'],
-      ['Licence', 'Open source, Apache 2.0', 'Freeware'],
+      ['Licence', 'Freeware', 'Freeware'],
     ],
   },
 
   press: {
     title: 'Opesora Press | Your whole website in one program',
-    description: 'A free, open-source CMS for blogs and company sites. One program contains the public site, the editor and the API. Imports from WordPress.',
+    description: 'A free CMS for blogs and company sites. One program contains the public site, the editor and the API. Imports from WordPress.',
     h1: 'Your whole website in one program.',
     lead: 'Opesora Press is a free content management system for blogs and company sites. The public site, the editor and the API are one file. There is no separate database server to set up.',
     cta: 'How to start',
-    facts: 'Version 0.10 · Windows, Linux, macOS · Open source, Apache 2.0',
+    facts: 'Version 0.10 · Windows, Linux, macOS · Freeware',
     heroAlt: 'The Press editor with the essay “The Light at Platform Four”: document outline, live page and block settings',
 
     editorTitle: 'Write in the page itself',
@@ -145,11 +145,11 @@ export default {
 
   lite: {
     title: 'Opesora Desktop Lite | Quotes, invoices and books on your own PC',
-    description: 'Free Windows software for small businesses. Quotes, invoices, purchases, projects, stock and accounting, offline and without an account. Currently a pilot for test data.',
+    description: 'Free software for small businesses, for Windows and Linux. Quotes, invoices, purchases, projects, stock and accounting, offline and without an account. Currently a pilot for test data.',
     h1: 'Quotes, invoices and books on your own PC.',
-    lead: 'Desktop Lite is free Windows software for service businesses, workshops and small traders. It works offline and needs no account.',
+    lead: 'Desktop Lite is free software for service businesses, workshops and small traders. It works offline and needs no account.',
     cta: 'Take the tour',
-    facts: 'Pilot 0.1.16 · 64-bit Windows · German, English, Ukrainian, Dutch',
+    facts: 'Pilot 0.1.16 · Windows and Linux, 64 bit · Freeware · German, English, Ukrainian, Dutch',
     heroAlt: 'Desktop Lite start page of the sample business “Studio Lindenhof” with cash, overdue invoices and profit',
 
     tourTitle: 'One working day, one program',
@@ -182,13 +182,25 @@ export default {
       ['Estimates for 2027', 'Payroll and VAT drafts for selected cases in all four countries. For Germany, payroll covers only the pension contribution.'],
     ],
 
+    downloadTitle: 'Download the pilot',
+    downloadText: 'Use it with test data only. No tax adviser has reviewed it, and real invoice numbers are locked.',
+    systems: {
+      windows: ['Windows', '64-bit Windows 10 or 11', 'The program has only a test signature, so Windows warns that it does not know the publisher. Choose “More info” and “Run anyway” if the file came from this page.'],
+      linux: ['Linux', '64-bit PC, for example Ubuntu 22.04, Debian 12, Fedora 42 or newer', 'Desktop Lite protects keys and restore points with the keyring of your desktop, such as GNOME Keyring or KWallet. Joining a Team is not possible on Linux yet.'],
+      mac: ['macOS', 'In preparation', 'The Mac version still has to be built and tested on a Mac.'],
+    },
+    files: { exe: 'Installer', deb: 'Debian and Ubuntu', rpm: 'Fedora' },
+    checksum: 'SHA-256',
+    licence: 'Freeware licence',
+    licenceText: 'By downloading you accept the',
+
     dataTitle: 'Where your data is',
     data: [
       ['On your PC', 'Each business has its own database. The program runs without an internet connection and sends us no business data.'],
       ['In your backup', 'Local restore points are made automatically. For a second copy, export an encrypted backup to another drive.'],
-      ['In your office, if you want', 'With the Team Host, several people share a business over the office network. One PC or Linux machine acts as the host. This part is a trial, too.'],
+      ['In your office, if you want', 'With the Team Host, several people share a business over the office network. One PC or Linux machine acts as the host. The others need the Windows version. This part is a trial, too.'],
     ],
-    dataNote: 'The database on the PC itself is not encrypted. Protect your Windows account and turn on drive encryption.',
+    dataNote: 'The database on the PC itself is not encrypted. Protect your user account and turn on drive encryption.',
 
     aiTitle: 'AI is off until you turn it on',
     aiText: 'Every task works without it. In the demo business you can connect a local model through Ollama, your own API key or an MCP assistant. It drafts a quote, for example, and you decide whether to save it. With real business data the connection stays blocked for now.',
@@ -202,11 +214,11 @@ export default {
     faqTitle: 'Questions',
     faq: [
       ['Can I send real invoices with it?', 'Not yet. The complete flow is there and you can practise it with TEST numbers. Real numbers are locked until the review is finished.'],
-      ['Is it really free?', 'Yes. Desktop Lite is freeware. If you connect an AI provider with your own key, that provider may charge you.'],
+      ['Is it really free?', 'Yes. Desktop Lite is freeware, also for commercial use. It is not open source. If you connect an AI provider with your own key, that provider may charge you.'],
       ['Does it file my VAT return?', 'No. It works out the figures. You or your tax adviser submit them.'],
       ['Does it connect to the internet?', 'To us only when you want it to: to write to us or to look for updates. Automatic problem reports and the daily update check are off until you turn them on. It fetches exchange rates from the European Central Bank when you press the button.'],
       ['How do I reach you?', 'Write to info@opesora.com. Please leave out customer details and business figures.'],
-      ['Does it run on a Mac?', 'Not at present. The desktop program needs 64-bit Windows.'],
+      ['Does it run on a Mac?', 'Not yet. A Mac version is in preparation. Today there are versions for Windows and Linux.'],
       ['How do I try it without entering anything?', 'Open the demo workshop on the start screen. It comes with a sample repair order, parts and a customer.'],
     ],
   },

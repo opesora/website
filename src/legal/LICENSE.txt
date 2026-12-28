@@ -1,0 +1,36 @@
+Opesora Freeware Licence
+Version 1, December 2026
+
+This licence covers the programs published as "Opesora", including Opesora
+Desktop Lite and Opesora Press ("the program").
+
+1. Free use. You may install and use the program free of charge, on any number
+   of computers, for private, commercial and public purposes.
+
+2. Your data. Everything you create with the program belongs to you. This
+   licence gives Opesora no rights to it.
+
+3. Passing it on. You may give others unchanged copies of the program together
+   with this licence, free of charge. You may not sell or rent the program, or
+   present it as your own.
+
+4. No open source. The program is freeware. Its source code is not part of this
+   licence. You may not change the program or take it apart, except where the law
+   allows this regardless of a licence.
+
+5. Other people's work. The program contains components by other authors under
+   their own licences, listed in THIRD-PARTY.txt or the program's notices. Those
+   licences apply to those components and come before this one.
+
+6. No warranty. The program is given away free of charge and as it is, without a
+   promise that it is free of errors or fit for a particular purpose. It does not
+   replace advice on tax, accounting or law. Keep your own backups.
+
+7. Liability. Opesora is liable without limit for intent and gross negligence,
+   for injury to life, body or health, for defects concealed in bad faith and
+   wherever the law requires it. Any other liability is excluded as far as the
+   law allows.
+
+8. Law. Mandatory consumer rights in your country are not affected.
+
+Contact: info@opesora.com

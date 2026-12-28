@@ -33,13 +33,13 @@ export default {
     },
     lite: {
       h: 'Opesora Desktop Lite',
-      p: 'Angebote, Rechnungen, Projekte und Buchhaltung für kleine Betriebe, offline auf dem Windows-PC.',
+      p: 'Angebote, Rechnungen, Projekte und Buchhaltung für kleine Betriebe, offline unter Windows oder Linux.',
       cta: 'Desktop Lite ansehen',
       alt: 'Startseite von Desktop Lite mit Kontostand, überfälligen Rechnungen und Gewinn eines Beispielbetriebs',
     },
     commonTitle: 'Was beide gemeinsam haben',
     common: [
-      ['Sie kosten nichts', 'Press ist Open Source unter der Apache-2.0-Lizenz. Desktop Lite ist Freeware.'],
+      ['Sie kosten nichts', 'Beide sind Freeware, privat und gewerblich, unter derselben kurzen Lizenz. Eine Bezahlversion gibt es nicht.'],
       ['Kein Konto bei uns', 'Sie installieren das Programm und starten es. Eine Registrierung bei Opesora gibt es nicht.'],
       ['Ihre Daten bleiben bei Ihnen', 'Press speichert eine Website in einer Datenbank auf Ihrem Server. Desktop Lite führt jeden Betrieb in einer eigenen Datenbank auf Ihrem PC. Beide können sichern und exportieren.'],
       ['Über KI entscheiden Sie', 'Press und Desktop Lite arbeiten ohne KI. Wenn Sie einen Assistenten nutzen möchten, verbinden Sie ihn selbst und begrenzen, was er darf.'],
@@ -56,19 +56,19 @@ export default {
     status: [
       ['Version', '0.10, Version 0.11 in Entwicklung', 'Pilot 0.1.16'],
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
-      ['Läuft auf', 'Windows, Linux und macOS', 'Windows, 64 Bit'],
+      ['Läuft auf', 'Windows, Linux und macOS', 'Windows und Linux, 64 Bit'],
       ['Programmsprachen', 'Englisch, Ukrainisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
-      ['Lizenz', 'Open Source, Apache 2.0', 'Freeware'],
+      ['Lizenz', 'Freeware', 'Freeware'],
     ],
   },
 
   press: {
     title: 'Opesora Press | Ihre ganze Website in einem Programm',
-    description: 'Ein kostenloses Open-Source-CMS für Blogs und Firmenseiten. Öffentliche Seite, Editor und API stecken in einem Programm. Mit Import aus WordPress.',
+    description: 'Ein kostenloses CMS für Blogs und Firmenseiten. Öffentliche Seite, Editor und API stecken in einem Programm. Mit Import aus WordPress.',
     h1: 'Ihre ganze Website in einem Programm.',
     lead: 'Opesora Press ist ein kostenloses Redaktionssystem für Blogs und Firmenseiten. Öffentliche Seite, Editor und API sind eine einzige Datei. Einen eigenen Datenbankserver brauchen Sie nicht.',
     cta: 'So fangen Sie an',
-    facts: 'Version 0.10 · Windows, Linux, macOS · Open Source, Apache 2.0',
+    facts: 'Version 0.10 · Windows, Linux, macOS · Freeware',
     heroAlt: 'Der Editor von Press mit dem Essay „The Light at Platform Four“: Gliederung, Seite und Einstellungen',
 
     editorTitle: 'Schreiben Sie direkt in der Seite',
@@ -141,11 +141,11 @@ export default {
 
   lite: {
     title: 'Opesora Desktop Lite | Angebote, Rechnungen und Buchhaltung auf dem eigenen PC',
-    description: 'Kostenlose Windows-Software für kleine Betriebe. Angebote, Rechnungen, Einkauf, Projekte, Lager und Buchhaltung, offline und ohne Konto. Derzeit als Pilot für Testdaten.',
+    description: 'Kostenlose Software für kleine Betriebe, für Windows und Linux. Angebote, Rechnungen, Einkauf, Projekte, Lager und Buchhaltung, offline und ohne Konto. Derzeit als Pilot für Testdaten.',
     h1: 'Angebote, Rechnungen und Buchhaltung auf dem eigenen PC.',
-    lead: 'Desktop Lite ist kostenlose Windows-Software für Dienstleister, Werkstätten und kleine Händler. Sie arbeitet offline und braucht kein Konto.',
+    lead: 'Desktop Lite ist kostenlose Software für Dienstleister, Werkstätten und kleine Händler. Sie arbeitet offline und braucht kein Konto.',
     cta: 'Rundgang starten',
-    facts: 'Pilot 0.1.16 · Windows, 64 Bit · Deutsch, Englisch, Ukrainisch, Niederländisch',
+    facts: 'Pilot 0.1.16 · Windows und Linux, 64 Bit · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
     heroAlt: 'Startseite von Desktop Lite für den Beispielbetrieb „Studio Lindenhof“ mit Kontostand, überfälligen Rechnungen und Gewinn',
 
     tourTitle: 'Ein Arbeitstag, ein Programm',
@@ -178,13 +178,25 @@ export default {
       ['Schätzungen für 2027', 'Entwürfe für Lohn und Umsatzsteuer in ausgewählten Fällen, für alle vier Länder. Beim deutschen Lohn wird nur der Rentenbeitrag berechnet.'],
     ],
 
+    downloadTitle: 'Den Piloten herunterladen',
+    downloadText: 'Bitte nur mit Testdaten verwenden. Noch hat keine Steuerberatung das Programm geprüft, und echte Rechnungsnummern sind gesperrt.',
+    systems: {
+      windows: ['Windows', 'Windows 10 oder 11, 64 Bit', 'Das Programm hat nur eine Testsignatur. Windows warnt deshalb vor einem unbekannten Herausgeber. Wählen Sie „Weitere Informationen“ und „Trotzdem ausführen“, wenn die Datei von dieser Seite stammt.'],
+      linux: ['Linux', 'PC mit 64 Bit, zum Beispiel Ubuntu 22.04, Debian 12, Fedora 42 oder neuer', 'Desktop Lite schützt Schlüssel und Wiederherstellungspunkte mit dem Schlüsselbund Ihrer Arbeitsumgebung, etwa GNOME Keyring oder KWallet. Einem Team können Sie unter Linux noch nicht beitreten.'],
+      mac: ['macOS', 'In Vorbereitung', 'Die Mac-Version muss noch auf einem Mac gebaut und getestet werden.'],
+    },
+    files: { exe: 'Installationsprogramm', deb: 'Debian und Ubuntu', rpm: 'Fedora' },
+    checksum: 'SHA-256',
+    licence: 'Freeware-Lizenz (Englisch)',
+    licenceText: 'Mit dem Herunterladen akzeptieren Sie die',
+
     dataTitle: 'Wo Ihre Daten liegen',
     data: [
       ['Auf Ihrem PC', 'Jeder Betrieb hat eine eigene Datenbank. Das Programm läuft ohne Internetverbindung und sendet uns keine Geschäftsdaten.'],
       ['In Ihrer Sicherung', 'Lokale Wiederherstellungspunkte entstehen automatisch. Für eine zweite Kopie exportieren Sie eine verschlüsselte Sicherung auf ein anderes Laufwerk.'],
-      ['Auf Wunsch in Ihrem Büro', 'Mit dem Team Host arbeiten mehrere Personen über das Büronetz im selben Betrieb. Ein PC oder Linux-Rechner dient als Host. Auch dieser Teil ist noch im Test.'],
+      ['Auf Wunsch in Ihrem Büro', 'Mit dem Team Host arbeiten mehrere Personen über das Büronetz im selben Betrieb. Ein PC oder Linux-Rechner dient als Host. Die anderen brauchen die Windows-Version. Auch dieser Teil ist noch im Test.'],
     ],
-    dataNote: 'Die Datenbank auf dem PC selbst ist nicht verschlüsselt. Schützen Sie Ihr Windows-Konto und schalten Sie die Laufwerksverschlüsselung ein.',
+    dataNote: 'Die Datenbank auf dem PC selbst ist nicht verschlüsselt. Schützen Sie Ihr Benutzerkonto und schalten Sie die Laufwerksverschlüsselung ein.',
 
     aiTitle: 'KI ist aus, bis Sie sie einschalten',
     aiText: 'Alle Aufgaben funktionieren ohne sie. Im Demobetrieb können Sie ein lokales Modell über Ollama, einen eigenen API-Schlüssel oder einen MCP-Assistenten verbinden. Er entwirft zum Beispiel ein Angebot, und Sie entscheiden, ob es gespeichert wird. Mit echten Geschäftsdaten bleibt die Verbindung vorerst gesperrt.',
@@ -196,11 +208,11 @@ export default {
     faqTitle: 'Fragen und Antworten',
     faq: [
       ['Kann ich damit echte Rechnungen schreiben?', 'Noch nicht. Der ganze Ablauf ist vorhanden und lässt sich mit TEST-Nummern üben. Echte Nummern sind gesperrt, bis die Prüfung abgeschlossen ist.'],
-      ['Ist das wirklich kostenlos?', 'Ja. Desktop Lite ist Freeware. Verbinden Sie einen KI-Anbieter mit Ihrem eigenen Schlüssel, können dort Kosten entstehen.'],
+      ['Ist das wirklich kostenlos?', 'Ja. Desktop Lite ist Freeware, auch für gewerbliche Nutzung. Open Source ist es nicht. Verbinden Sie einen KI-Anbieter mit Ihrem eigenen Schlüssel, können dort Kosten entstehen.'],
       ['Gibt das Programm meine Voranmeldung ab?', 'Nein. Es ermittelt die Werte. Die Abgabe übernehmen Sie oder Ihre Steuerberatung.'],
       ['Verbindet sich das Programm mit dem Internet?', 'Zu uns nur, wenn Sie es wollen: um uns zu schreiben oder nach Updates zu suchen. Automatische Fehlerberichte und die tägliche Updateprüfung sind aus, bis Sie sie einschalten. Wechselkurse holt das Programm auf Knopfdruck bei der Europäischen Zentralbank.'],
       ['Wie erreiche ich Sie?', 'Schreiben Sie an info@opesora.com. Bitte schicken Sie keine Kundendaten oder Geschäftszahlen mit.'],
-      ['Läuft es auf dem Mac?', 'Derzeit nicht. Das Programm braucht Windows mit 64 Bit.'],
+      ['Läuft es auf dem Mac?', 'Noch nicht. Eine Mac-Version ist in Vorbereitung. Heute gibt es Versionen für Windows und Linux.'],
       ['Wie probiere ich es aus, ohne etwas einzugeben?', 'Öffnen Sie auf dem Startbildschirm die Demowerkstatt. Sie enthält einen Reparaturauftrag, Teile und einen Kunden.'],
     ],
   },
