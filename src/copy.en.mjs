@@ -1,10 +1,14 @@
 export default {
   lang: 'en',
   base: '/en/',
-  other: { lang: 'de', label: 'Deutsch' },
+  name: 'English',
   ui: {
     skip: 'Skip to content',
     nav: 'Main navigation',
+    language: 'Language',
+    english: 'English',
+    englishOnly: 'This guide is available in English only.',
+    inGuide: 'In the guide',
     footer: 'Footer',
     contact: 'Contact and legal',
     home: 'Opesora home',
@@ -21,6 +25,16 @@ export default {
   legal: {
     privacy: { path: 'privacy/', name: 'Privacy', title: 'Privacy | Opesora', description: 'Which data Opesora Desktop Lite and opesora.com process, why and for how long.' },
     imprint: { path: 'legal-notice/', name: 'Legal notice', title: 'Legal notice | Opesora', description: 'Who provides opesora.com and how to get in touch.' },
+  },
+
+  guides: {
+    path: 'guides/', name: 'User guides', title: 'User guides | Opesora',
+    description: 'Step-by-step guides for Opesora Press and Opesora Desktop Lite, with pictures of the real screens.',
+    h1: 'User guides',
+    lead: 'Step by step, with pictures of the real screens. You do not need to know how to program.',
+    cta: 'See all chapters',
+    press: 'From installing Press to your first post, themes, newsletter and backups. Available in English, German, Ukrainian and Dutch.',
+    lite: 'From installing the pilot to quotes, invoices, bank, books and the German reports.',
   },
 
   home: {
@@ -47,20 +61,16 @@ export default {
       ['Your data stays in your hands', 'Press keeps a site in a database on your server. Desktop Lite keeps each business in its own database on your PC. Both can back up and export.'],
       ['AI is your decision', 'Press and Desktop Lite do their work without AI. If you want an assistant, you connect it yourself and limit what it may do.'],
     ],
-    guidesTitle: 'User guides',
-    guidesText: 'Step by step, with pictures of the real screens. You do not need to know how to program.',
-    guides: {
-      press: 'From installing Press to your first post, themes, newsletter and backups.',
-      lite: 'From installing the pilot to quotes, invoices, bank, books and the German reports.',
-    },
     statusTitle: 'Where each one stands',
     statusLead: 'Neither has reached version 1.0. This is what you can expect from each today.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', '0.10, with 0.11 in development', 'Pilot 0.1.16'],
+      ['Version', '0.11', 'Pilot 0.1.16'],
       ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
       ['Runs on', 'Windows, Linux and macOS', 'Windows and Linux, 64 bit'],
-      ['Program languages', 'English, Ukrainian', 'German, English, Ukrainian, Dutch'],
+      ['Program languages', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
+      ['User guide', 'English, German, Ukrainian, Dutch', 'English'],
+      ['Download', 'In preparation', 'Windows and Linux'],
       ['Licence', 'Freeware', 'Freeware'],
     ],
   },
@@ -71,28 +81,28 @@ export default {
     h1: 'Your whole website in one program.',
     lead: 'Opesora Press is a free content management system for blogs and company sites. The public site, the editor and the API are one file. There is no separate database server to set up.',
     cta: 'How to start',
-    facts: 'Version 0.10 · Windows, Linux, macOS · Freeware',
+    facts: 'Version 0.11 · Windows, Linux, macOS · Freeware · English, German, Ukrainian, Dutch',
     heroAlt: 'The Press editor with the essay “The Light at Platform Four”: document outline, live page and block settings',
 
     editorTitle: 'Write in the page itself',
-    editorText: 'The editor shows your text in the design your readers will see. The outline sits on the left and settings on the right. The pictures show version 0.10.',
+    editorText: 'The editor shows your text in the design your readers will see. The outline sits on the left and settings on the right.',
     editorPoints: [
       ['Check every width', 'Switch the page between phone, tablet and desktop while you write.'],
       ['Build layouts from blocks', 'Rows, grids, images with text, and lists that fill themselves with your latest posts.'],
       ['Work as a team', 'Press shows who has a post open. Drafts can be taken over and recovered, and earlier versions are kept.'],
     ],
 
-    sitesTitle: 'A journal or a company site',
+    sitesTitle: 'A blog or a company site',
     sitesText: 'Both of these are Press, served by the same program. Pick a starter site at setup, then change colours, menus and content.',
     sites: [
-      ['press-journal', 'Journal, for essays, news and magazines', 'Sample blog “The Near Distance” with a large serif headline and an illustrated lead essay'],
+      ['press-journal', 'Writer’s blog, for essays, news and magazines', 'Sample blog “The Near Distance” with a large serif headline and an illustrated lead essay'],
       ['press-company', 'Company, for studios and small businesses', 'Sample company site “Northwind Atelier” with a headline, two buttons and an illustration'],
     ],
 
     startTitle: 'From download to first post',
     start: [
       ['Unpack and start', 'Unzip the archive and run one command.'],
-      ['Open the setup link', 'It appears in the terminal. Choose a name, a passphrase and a site title.'],
+      ['Open the setup link', 'It appears in the terminal. Choose a name, a password and a site title.'],
       ['Write and publish', 'Add a post, press Publish and look at the page.'],
     ],
     termNote: 'On Windows',
@@ -116,18 +126,18 @@ export default {
     list: [
       ['Content', ['Posts, pages and your own content types', 'Categories, tags and custom taxonomies', 'Media library with image sizes', 'Several languages with linked translations', 'Full-text search and RSS']],
       ['Readers', ['Comments with moderation', 'Forms with stored entries', 'Reader accounts and members-only content', 'Data export and erasure requests']],
-      ['Operation', ['Two-factor sign-in and custom roles', 'Audit log and site health', 'Backups you can create and restore in the browser', 'Several sites in one installation', 'SQLite built in, PostgreSQL if you prefer']],
-      ['Extension', ['Plugins that run in a WebAssembly sandbox', 'Included: writing assistant, Google Analytics and Search Console', 'REST API with access tokens', 'Command line for every routine task', 'MCP access for AI assistants, limited by token']],
+      ['Operation', ['Two-factor sign-in and custom roles', 'Audit log and site health', 'Daily backups, restored in the browser', 'Several sites in one installation', 'SQLite built in, PostgreSQL if you prefer']],
+      ['Extension', ['Plugins that run in a WebAssembly sandbox', 'Included: writing assistant, newsletter, Google Analytics and Search Console', 'REST API with access tokens', 'Command line for every routine task', 'MCP access for AI assistants, limited by token']],
     ],
 
     guideTitle: 'Read the user guide',
     guideText: 'How to install Press, write and design your site, and keep it running, step by step.',
     guideCta: 'Open the Press guide',
-    guideNote: 'This guide describes version 0.11, which is still in development.',
-    guidePicks: { install: 'Install Press and sign in', 'first-site': 'Your first site', wordpress: 'Coming from WordPress', 'write-a-post': 'Write and publish a post', themes: 'Themes, colours and fonts', backups: 'Backups' },
-    nextTitle: 'Coming with version 0.11',
-    nextText: 'These parts are built and in testing. The user guide already describes them.',
+    guideNote: 'This guide describes version 0.11.',
+    nextTitle: 'New in version 0.11',
+    nextText: 'Finished in December 2026.',
     next: [
+      ['Four languages', 'The admin interface, the built-in help and the user guide are available in English, German, Ukrainian and Dutch.'],
       ['Daily backups', 'Made automatically, with an optional copy in a folder on another drive or in S3-compatible storage. You can restore on a different server.'],
       ['Redirects', 'Send old addresses to new pages, one by one or from a CSV file.'],
       ['Newsletter', 'Sign-up block, confirmed subscribers and one-click unsubscribe. It sends through your own mail server or Brevo.'],
@@ -137,7 +147,9 @@ export default {
     limits: [
       'There is no plugin directory yet. You install plugins from a ZIP file.',
       'The programs are not signed yet, so Windows and macOS may show a warning.',
-      'The admin interface is available in English and Ukrainian. Your site can use any language.',
+      'The macOS version has not been tried on a Mac yet.',
+      'Outside storage for backups and newsletter delivery were tested with stand-ins, not with every real service.',
+      'Some words on public pages and in plugins are still English. You can write your site in any language.',
       'WebP and AVIF versions of images are not created.',
       'The interface may still change before version 1.0.',
     ],
@@ -149,7 +161,7 @@ export default {
     h1: 'Quotes, invoices and books on your own PC.',
     lead: 'Desktop Lite is free software for service businesses, workshops and small traders. It works offline and needs no account.',
     cta: 'Take the tour',
-    facts: 'Pilot 0.1.16 · Windows and Linux, 64 bit · Freeware · German, English, Ukrainian, Dutch',
+    facts: 'Pilot 0.1.16 · Windows and Linux, 64 bit · Freeware · English, German, Ukrainian, Dutch',
     heroAlt: 'Desktop Lite start page of the sample business “Studio Lindenhof” with cash, overdue invoices and profit',
 
     tourTitle: 'One working day, one program',
@@ -167,7 +179,8 @@ export default {
     deText: 'These outputs are built in. None has been approved by a tax adviser yet, and the app marks them as unreviewed drafts. It never sends anything to an authority.',
     de: [
       ['Chart of accounts', 'SKR03 or SKR04, balance sheet and profit and loss in the German layout'],
-      ['VAT', 'Figures for the advance return, EU sales list, small-business exemption, tax due on payment'],
+      ['VAT', 'Figures for the advance return, EU sales list, one-stop shop, small-business exemption, tax due on payment'],
+      ['Year-end', 'Fixed assets, accruals, cash-basis statement (EÜR) and an E-Bilanz file'],
       ['E-invoices', 'Read XRechnung and ZUGFeRD, and create both in the test flow'],
       ['Handover', 'DATEV posting batch and a ZIP for the accountant'],
       ['Tax audit', 'Data export with index.xml, procedure documentation and integrity check'],
@@ -210,7 +223,6 @@ export default {
     guideCta: 'Open the Desktop Lite guide',
     guideNote: 'Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed it.',
     guideMore: 'More chapters are being written.',
-    guidePicks: { 'what-this-is': 'What Desktop Lite is and what it is not', install: 'Install and start the app', 'create-business': 'Create your business', 'example-business': 'Try the example business', invoices: 'Write and correct a test invoice', bank: 'Match your bank statement', 'backup-restore': 'Back up and restore' },
     faqTitle: 'Questions',
     faq: [
       ['Can I send real invoices with it?', 'Not yet. The complete flow is there and you can practise it with TEST numbers. Real numbers are locked until the review is finished.'],

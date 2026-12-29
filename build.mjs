@@ -5,16 +5,37 @@ import { join } from 'node:path';
 import { domain, email, guidesOnline, release } from './src/site.mjs';
 import de from './src/copy.de.mjs';
 import en from './src/copy.en.mjs';
+import nl from './src/copy.nl.mjs';
+import uk from './src/copy.uk.mjs';
 import { guide } from './src/guide.mjs';
 
 const root = new URL('./dist/', import.meta.url);
+const languages = [de, en, nl, uk];
 // The programs are not in the repository. stage-downloads.mjs puts them into downloads/ and lists them here.
 const downloads = JSON.parse(readFileSync(new URL('./src/downloads.json', import.meta.url), 'utf8'));
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
-const url = (c, page) => c.base + (paths[page] ?? c.legal[page].path);
-// The guides exist in English only. German pages link to them and say so.
-const guides = Object.fromEntries(['press', 'lite'].filter((key) => guidesOnline[key]).map((key) => [key, guide(key, `${url(en, key)}guide/`)]));
+const url = (c, page) => c.base + (paths[page] ?? (page === 'guides' ? c.guides.path : c.legal[page].path));
+// Every guide in every language it has. A page links to its own language, and to English where that is missing.
+const online = ['press', 'lite'].filter((key) => guidesOnline[key]);
+const manuals = Object.fromEntries(online.map((key) => [key, Object.fromEntries(languages
+  .map((c) => [c.lang, guide(key, c.lang, `${url(c, key)}guide/`, `${url(en, key)}guide/`, c.ui.english)]).filter(([, g]) => g))]));
+const manual = (c, key) => manuals[key]?.[c.lang] ?? manuals[key]?.en;
+const foreign = (c, g) => (g.lang === c.lang ? '' : ` hreflang="${g.lang}"`);
+const note = (c, g) => (g.lang === c.lang ? '' : ` (${c.ui.english})`);
 const english = (c) => (c === en ? '' : ' hreflang="en"');
+// Links from a feature to the chapters that explain it.
+const read = (c, key, slugs) => {
+  const g = manual(c, key);
+  if (!g) return '';
+  const links = slugs.map((slug) => {
+    const page = g.pages.find((p) => p.slug === slug);
+    if (!page) throw new Error(`${key} guide (${g.lang}) has no chapter ${slug}`);
+    const title = g.lang === c.lang ? page.title : c[key].chapters[slug];
+    if (!title) throw new Error(`src/copy.${c.lang}.mjs: ${key}.chapters.${slug} is missing`);
+    return `<a href="${page.url}"${foreign(c, g)}>${esc(title)}</a>`;
+  });
+  return `<p class="read">${esc(c.ui.inGuide)}${note(c, g)}: ${links.join(', ')}</p>`;
+};
 const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
 const list = (items, cls = '') => `<ul${cls && ` class="${cls}"`}>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
 const rows = (items, cls) => `<dl class="${cls}">${items.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
@@ -34,8 +55,8 @@ function img(name, alt, sizes, eager = false) {
   const src = (n) => `/assets/img/${name}-${n}.webp`;
   return `<img src="${src(1600)}" srcset="${src(800)} 800w, ${src(1600)} 1600w" sizes="${sizes}" width="${w}" height="${h}" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
 }
-// Desktop Lite is shown in the language of the page. Press has no German admin yet.
-const shot = (c, name) => (name.startsWith('lite-') ? `${name}-${c.lang}` : name);
+// Program screens are shown in the language of the page. The sample sites made with Press are English.
+const shot = (c, name) => (name.startsWith('lite-') || name === 'press-editor' ? `${name}-${c.lang}` : name);
 
 const action = (c, product, href, label) => {
   const link = `<a class="button${release[product] ? ' second' : ''}" href="${href}">${esc(label)}</a>`;
@@ -53,8 +74,8 @@ function home(c) {
   return `<div class="intro wrap"><h1>${esc(h.h1)}</h1><p class="lead">${esc(h.lead)}</p></div>
     <div class="panels">${panel('press', 'press-editor')}${panel('lite', 'lite-home')}</div>
     <section class="wrap split"><h2>${esc(h.commonTitle)}</h2>${rows(h.common, 'facts')}</section>
-    <section class="wrap split"><div><h2>${esc(Object.keys(guides).length > 1 ? h.guidesTitle : c.lite.guideTitle)}</h2><p class="text">${esc(h.guidesText)}</p></div>
-      <ul class="plain guides">${Object.keys(guides).map((k) => `<li><a href="${guides[k].base}"${english(c)}>${esc(c.ui.guides[k])}</a><p>${esc(h.guides[k])}</p></li>`).join('')}</ul></section>
+    <section class="wrap split"><div><h2>${esc(c.guides.h1)}</h2><p class="text">${esc(c.guides.lead)}</p><p class="actions"><a class="button" href="${url(c, 'guides')}">${esc(c.guides.cta)}</a></p></div>
+      <ul class="plain guides">${online.map((k) => `<li><a href="${manual(c, k).base}"${foreign(c, manual(c, k))}>${esc(c.ui.guides[k])}${note(c, manual(c, k))}</a><p>${esc(c.guides[k])}</p></li>`).join('')}</ul></section>
     <section class="tint"><div class="wrap"><h2>${esc(h.statusTitle)}</h2><p class="text">${esc(h.statusLead)}</p>
       <div class="scroll" tabindex="0" role="region" aria-label="${esc(h.statusTitle)}"><table><thead><tr>${h.statusCols.map((s) => (s ? `<th scope="col">${s}</th>` : '<td></td>')).join('')}</tr></thead>
       <tbody>${h.status.map(([t, ...v]) => `<tr><th scope="row">${t}</th>${v.map((s) => `<td>${esc(s)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
@@ -68,44 +89,63 @@ const hero = (c, key, picture, href) => {
       <div class="wrap stage">${img(shot(c, picture), p.heroAlt, '(min-width: 1240px) 1200px, 95vw', true)}</div></div>`;
 };
 
+const picks = {
+  press: ['install', 'first-site', 'wordpress', 'write-a-post', 'themes', 'backups'],
+  lite: ['what-this-is', 'install', 'create-business', 'example-business', 'invoices', 'bank', 'backup-restore'],
+};
 // The guide on a product page: what it is, and the first chapters of its first parts.
 const guideTeaser = (c, key, tint) => {
   const p = c[key];
-  const g = guides[key];
+  const g = manual(c, key);
   if (!g) return '';
-  const body = `<div><h2>${esc(p.guideTitle)}</h2><p class="text">${esc(p.guideText)}</p><p class="actions"><a class="button" href="${g.base}"${english(c)}>${esc(p.guideCta)}</a></p></div>
-      <ul class="plain guides">${g.pages.filter((page) => p.guidePicks[page.file.slice(6, -3)]).map((page) => `<li><a href="${page.url}"${english(c)}>${esc(p.guidePicks[page.file.slice(6, -3)])}</a></li>`).join('')}</ul>`;
+  const title = (page) => (g.lang === c.lang ? page.title : p.chapters[page.slug]);
+  const body = `<div><h2>${esc(p.guideTitle)}</h2><p class="text">${esc(p.guideText)}</p>${g.lang === c.lang ? '' : `<p class="small">${esc(c.ui.englishOnly)}</p>`}<p class="actions"><a class="button" href="${g.base}"${foreign(c, g)}>${esc(p.guideCta)}</a></p></div>
+      <ul class="plain guides">${picks[key].map((slug) => g.pages.find((page) => page.slug === slug)).map((page) => `<li><a href="${page.url}"${foreign(c, g)}>${esc(title(page))}</a></li>`).join('')}</ul>`;
   return tint ? `<section class="tint" id="guide"><div class="wrap split">${body}</div></section>` : `<section class="wrap split" id="guide">${body}</section>`;
 };
 
 const guideNav = (g, here) => `<nav class="chapters" aria-label="${esc(g.title)}"><a class="up" href="${g.base}"${here ? '' : ' aria-current="page"'}>${esc(g.title)}</a>
       ${g.parts.map((part) => `<h2>${esc(part.title)}</h2><ul>${part.pages.map((page) => `<li><a href="${page.url}"${page === here ? ' aria-current="page"' : ''}>${esc(page.title)}</a>${page === here && page.headings.length > 1 ? `<ul>${page.headings.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul>`).join('\n      ')}</nav>`;
-function chapter(g, page) {
+function chapter(c, g, page) {
   const at = g.pages.indexOf(page);
   const step = (to, rel, label) => (to ? `<a rel="${rel}" href="${to.url}"><span>${label}</span>${esc(to.title)}</a>` : '<span></span>');
   return `<div class="wrap guide">${guideNav(g, page)}
     <article><p class="where"><a href="${g.base}">${esc(g.title)}</a> / ${esc(page.part)}</p>
-      <p class="small">${esc(en[g.product].guideNote)}</p>
+      <p class="small">${esc(c[g.product].guideNote)}</p>
       ${page.html}
-      <nav class="steps-nav" aria-label="${en.ui.chapters}">${step(g.pages[at - 1], 'prev', en.ui.previous)}${step(g.pages[at + 1], 'next', en.ui.next)}</nav></article></div>`;
+      <nav class="steps-nav" aria-label="${c.ui.chapters}">${step(g.pages[at - 1], 'prev', c.ui.previous)}${step(g.pages[at + 1], 'next', c.ui.next)}</nav></article></div>`;
 }
-const contents = (g) => `<div class="wrap guide">${guideNav(g)}
-    <article><h1>${esc(g.title)}</h1><div class="lead">${g.intro}</div>${g.product === 'press' ? `<p class="notice">${esc(en.press.guideNote)}</p>` : ''}
-      ${g.parts.map((part) => `<h2>${esc(part.title)}</h2><ul class="contents">${part.pages.map((page) => `<li><a href="${page.url}">${esc(page.title)}</a>${page.purpose ? `<p>${esc(page.purpose)}</p>` : ''}</li>`).join('')}</ul>`).join('\n      ')}
-      ${en[g.product].guideMore ? `<p class="small">${esc(en[g.product].guideMore)}</p>` : ''}</article></div>`;
+// The English reference pages that a translated guide points to.
+const references = (c, part) => part.links.map((link) => `<li><a href="${link.url}" hreflang="en">${esc(link.title)}</a> (${c.ui.english})</li>`).join('');
+const contents = (c, g) => `<div class="wrap guide">${guideNav(g)}
+    <article><h1>${esc(g.title)}</h1><div class="lead">${g.intro}</div>${g.product === 'press' ? `<p class="small">${esc(c.press.guideNote)}</p>` : ''}
+      ${g.parts.map((part) => `<h2>${esc(part.title)}</h2><ul class="contents">${part.pages.map((page) => `<li><a href="${page.url}">${esc(page.title)}</a>${page.purpose ? `<p>${esc(page.purpose)}</p>` : ''}</li>`).join('')}${references(c, part)}</ul>`).join('\n      ')}
+      ${c[g.product].guideMore ? `<p class="small">${esc(c[g.product].guideMore)}</p>` : ''}</article></div>`;
+
+// Both guides with every chapter on one page.
+function guidesPage(c) {
+  const one = (key) => {
+    const g = manual(c, key);
+    return `<section class="${key} manual" id="${key}" aria-labelledby="${key}-title"><div class="wrap"><h2 id="${key}-title">${esc(c.ui.guides[key])}</h2>
+      <p class="text">${esc(c.guides[key])}</p>${g.lang === c.lang ? '' : `<p class="small">${esc(c.ui.englishOnly)}</p>`}
+      <p class="actions"><a class="button" href="${g.base}"${foreign(c, g)}>${esc(c[key].guideCta)}</a></p>
+      <div class="columns three"${g.lang === c.lang ? '' : ` lang="${g.lang}"`}>${g.parts.map((part) => `<div><h3>${esc(part.title)}</h3><ul>${part.pages.map((page) => `<li><a href="${page.url}"${foreign(c, g)}>${esc(page.title)}</a></li>`).join('')}${references(c, part)}</ul></div>`).join('')}</div></div></section>`;
+  };
+  return `<div class="intro wrap"><h1>${esc(c.guides.h1)}</h1><p class="lead">${esc(c.guides.lead)}</p></div>${online.map(one).join('\n    ')}`;
+}
 
 function press(c) {
   const p = c.press;
   return `${hero(c, 'press', 'press-editor', '#start')}
-    <section class="wrap split"><div><h2>${esc(p.editorTitle)}</h2><p class="text">${esc(p.editorText)}</p></div>${rows(p.editorPoints, 'facts')}</section>
-    <section class="tint"><div class="wrap"><h2>${esc(p.sitesTitle)}</h2><p class="text">${esc(p.sitesText)}</p>
+    <section class="wrap split"><div><h2>${esc(p.editorTitle)}</h2><p class="text">${esc(p.editorText)}</p>${read(c, 'press', ['write-a-post', 'blocks', 'schedule'])}</div>${rows(p.editorPoints, 'facts')}</section>
+    <section class="tint"><div class="wrap"><h2>${esc(p.sitesTitle)}</h2><p class="text">${esc(p.sitesText)}</p>${read(c, 'press', ['first-site', 'themes', 'menus'])}
       <div class="sites">${p.sites.map(([n, cap, alt]) => `<figure>${img(n, alt, '(min-width: 900px) 580px, 95vw')}<figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div></div></section>
     <section id="start" class="wrap split"><div><h2>${esc(p.startTitle)}</h2><ol class="steps">${p.start.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ol></div>
-      <div><figure class="terminal"><figcaption>${esc(p.termNote)}</figcaption><pre tabindex="0"><code>.\\press.exe serve</code></pre></figure><p class="text">${esc(p.startAfter)}</p>${release.press ? `<p class="actions"><a class="button" href="${release.press}">${c.ui.download}</a></p>` : `<p class="small">${c.ui.pending}</p>`}</div></section>
-    <section class="tint"><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p></div>${rows(p.wp, 'facts')}</div></section>
+      <div><figure class="terminal"><figcaption>${esc(p.termNote)}</figcaption><pre tabindex="0"><code>.\\press.exe serve</code></pre></figure><p class="text">${esc(p.startAfter)}</p>${release.press ? `<p class="actions"><a class="button" href="${release.press}">${c.ui.download}</a></p>` : `<p class="small">${c.ui.pending}</p>`}${read(c, 'press', ['install', 'go-live'])}</div></section>
+    <section class="tint"><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p>${read(c, 'press', ['wordpress'])}</div>${rows(p.wp, 'facts')}</div></section>
     <section class="wrap speed"><p class="figure">${p.speedNumber}</p><div><h2>${esc(p.speedTitle)}</h2><p class="text">${esc(p.speedText)}</p></div></section>
     <section class="tint"><div class="wrap"><h2>${esc(p.listTitle)}</h2><div class="columns">${p.list.map(([t, items]) => `<div><h3>${esc(t)}</h3>${list(items)}</div>`).join('')}</div></div></section>
-    <section class="wrap split"><div><h2>${esc(p.nextTitle)}</h2><p class="text">${esc(p.nextText)}</p></div>${rows(p.next, 'facts')}</section>
+    <section class="wrap split"><div><h2>${esc(p.nextTitle)}</h2><p class="text">${esc(p.nextText)}</p>${read(c, 'press', ['backups', 'newsletter', 'sharing', 'languages', 'update'])}</div>${rows(p.next, 'facts')}</section>
     <section class="wrap split"><h2>${esc(p.limitsTitle)}</h2>${list(p.limits, 'plain')}</section>
     ${guideTeaser(c, 'press', true)}`;
 }
@@ -117,21 +157,27 @@ function downloadSection(c) {
   return `<section id="download" class="tint"><div class="wrap"><h2>${esc(p.downloadTitle)}</h2><p class="text">${esc(p.downloadText)}</p>
       <div class="columns three downloads">${Object.entries(p.systems).map(([system, [name, needs, note]]) => `<div><h3>${esc(name)}</h3><p>${esc(needs)}</p>
         ${downloads.files.filter((f) => f.system === system).map((f) => `<p class="file"><a class="button" href="/download/${f.name}" download>${esc(p.files[f.name.split('.').pop()])}</a><span>${f.name.split('.').pop()}, ${mega(f.size)}</span></p><details><summary>${esc(p.checksum)}</summary><code>${f.sha256}</code></details>`).join('')}
-        <p class="small">${esc(note)}</p></div>`).join('')}</div>
+        <p class="small">${esc(note)}</p></div>`).join('')}</div>${read(c, 'lite', ['install'])}
       <p class="small">${esc(p.licenceText)} <a href="/download/LICENSE.txt"${english(c)}>${esc(p.licence)}</a>.</p></div></section>`;
 }
 
+const topics = {
+  'lite-sales': ['quotes', 'invoices', 'reminders'],
+  'lite-project': ['projects'],
+  'lite-purchases': ['bills', 'e-invoices'],
+  'lite-finance': ['bank', 'month-end', 'reports'],
+};
 function lite(c) {
   const p = c.lite;
   return `${hero(c, 'lite', 'lite-home', '#tour')}
     <section id="tour" class="wrap"><h2>${esc(p.tourTitle)}</h2>
-      <div class="tour" data-tour data-label="${esc(p.tourLabel)}">${p.tour.map(([n, t, d, alt]) => `<article id="${n}" data-title="${esc(t)}"><h3>${esc(t)}</h3><p class="text">${esc(d)}</p>${img(shot(c, n), alt, '(min-width: 1240px) 1200px, 95vw')}</article>`).join('')}</div></section>
+      <div class="tour" data-tour data-label="${esc(p.tourLabel)}">${p.tour.map(([n, t, d, alt]) => `<article id="${n}" data-title="${esc(t)}"><h3>${esc(t)}</h3><p class="text">${esc(d)}</p>${read(c, 'lite', topics[n])}${img(shot(c, n), alt, '(min-width: 1240px) 1200px, 95vw')}</article>`).join('')}</div></section>
     ${downloadSection(c)}
-    <section><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><p class="text large">${esc(p.more)}</p></div></section>
-    <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p></div>${rows(p.de, 'facts')}</section>
-    <section class="tint"><div class="wrap split"><div><h2>${esc(p.countriesTitle)}</h2><p class="text">${esc(p.countriesText)}</p></div>${rows(p.countries, 'facts')}</div></section>
-    <section><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p></div></section>
-    <section class="tint"><div class="wrap split"><h2>${esc(p.aiTitle)}</h2><p class="text large">${esc(p.aiText)}</p></div></section>
+    <section><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><div><p class="text large">${esc(p.more)}</p>${read(c, 'lite', ['stock', 'job-cards', 'people'])}</div></div></section>
+    <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p>${read(c, 'lite', ['germany-status', 'vat-return', 'datev', 'e-bilanz'])}</div>${rows(p.de, 'facts')}</section>
+    <section class="tint"><div class="wrap split"><div><h2>${esc(p.countriesTitle)}</h2><p class="text">${esc(p.countriesText)}</p>${read(c, 'lite', ['create-business'])}</div>${rows(p.countries, 'facts')}</div></section>
+    <section><div class="wrap"><h2>${esc(p.dataTitle)}</h2><div class="columns three">${p.data.map(([t, d]) => `<div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div><p class="small">${esc(p.dataNote)}</p>${read(c, 'lite', ['where-data-lives', 'backup-restore'])}</div></section>
+    <section class="tint"><div class="wrap split"><h2>${esc(p.aiTitle)}</h2><div><p class="text large">${esc(p.aiText)}</p>${read(c, 'lite', ['ai-workbench'])}</div></div></section>
     <section><div class="wrap split"><h2>${esc(p.faqTitle)}</h2><div class="faq">${p.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
     ${guideTeaser(c, 'lite', true)}`;
 }
@@ -140,7 +186,7 @@ function lite(c) {
 // A page that still has [gaps] is only built with --draft, so that it cannot go online by mistake.
 const draft = process.argv.includes('--draft');
 const text = (c, page) => readFileSync(new URL(`./src/legal/${page}.${c.lang}.md`, import.meta.url), 'utf8').replaceAll('\r', '');
-const open = (page) => [de, en].flatMap((c) => (text(c, page).match(/^>|\[[^\]]+\](?!\()/gm) ? [`src/legal/${page}.${c.lang}.md`] : []));
+const open = (page) => languages.flatMap((c) => (text(c, page).match(/^>|\[[^\]]+\](?!\()/gm) ? [`src/legal/${page}.${c.lang}.md`] : []));
 const legal = ['privacy', 'imprint'].filter((page) => draft || !open(page).length);
 const inline = (s) => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
@@ -164,18 +210,21 @@ function markdown(source) {
 }
 const legalPage = (page) => (c) => `<article class="wrap legal">${markdown(text(c, page))}</article>`;
 
-// `at` is set for a page of a guide: { title, description, url }. Such a page has no German version,
-// so the language link leads to the German product page.
+// `at` is set for a page of a guide: { title, description, url, others }. `others` has the address of the same
+// page in every language it exists in. Where it is missing, the language link leads to the page with all guides.
 function layout(c, key, body, at) {
   const p = at ?? c[key] ?? c.legal[key];
-  const o = c === de ? en : de;
   const here = domain + (at?.url ?? url(c, key));
   const links = ['press', 'lite'].map((k) => `<a href="${url(c, k)}"${k === key ? ` aria-current="${at ? 'true' : 'page'}"` : ''}>${c.names[k]}</a>`).join('');
-  const manuals = Object.keys(guides).map((k) => `<a href="${guides[k].base}"${english(c)}${at?.url === guides[k].base ? ' aria-current="page"' : ''}>${esc(c.ui.guides[k])}</a>`).join('');
-  const alternates = at ? '' : `
-  <link rel="alternate" hreflang="de" href="${domain + url(de, key)}">
-  <link rel="alternate" hreflang="en" href="${domain + url(en, key)}">
-  <link rel="alternate" hreflang="x-default" href="${domain + url(en, key)}">`;
+  const library = `<a href="${url(c, 'guides')}"${key === 'guides' ? ' aria-current="page"' : ''}>${esc(c.guides.name)}</a>`;
+  const handbooks = online.map((k) => [k, manual(c, k)]).map(([k, g]) => `<a href="${g.base}"${foreign(c, g)}${at?.url === g.base ? ' aria-current="page"' : ''}>${esc(c.ui.guides[k])}${note(c, g)}</a>`).join('');
+  const same = (o) => (at ? at.others[o.lang] : url(o, key));
+  // "UK" would read as United Kingdom.
+  const code = (o) => (o === uk ? 'УКР' : o.lang.toUpperCase());
+  const switcher = (label) => languages.map((o) => `<a href="${same(o) ?? url(o, 'guides')}" hreflang="${o.lang}" lang="${o.lang}"${o === c ? ' aria-current="true"' : ''}${label === 'short' ? ` title="${o.name}" aria-label="${o.name}"` : ''}>${label === 'short' ? code(o) : o.name}</a>`).join('');
+  const versions = languages.filter(same);
+  const alternates = versions.length < 2 ? '' : [...versions.map((o) => [o.lang, o]), ['x-default', en]]
+    .map(([lang, o]) => `\n  <link rel="alternate" hreflang="${lang}" href="${domain + same(o)}">`).join('');
   const social = domain + `/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-1600.webp`;
   return `<!doctype html>
 <html lang="${c.lang}">
@@ -191,7 +240,7 @@ function layout(c, key, body, at) {
   <meta property="og:url" content="${here}">
   <meta property="og:image" content="${social}">
   <link rel="canonical" href="${here}">${alternates}${at ? `\n  <link rel="alternate" type="text/markdown" href="${at.url}index.md">` : ''}
-  <link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/${c === uk ? 'geist-cyrillic' : 'schibsted-grotesk-latin'}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
   <script defer src="/assets/site.js"></script>
@@ -199,13 +248,14 @@ function layout(c, key, body, at) {
 <body class="page-${key}">
   <a class="skip" href="#main">${c.ui.skip}</a>
   <header class="top"><div class="wrap"><a class="brand" href="${c.base}" aria-label="${c.ui.home}">${mark}opesora</a>
-    <nav aria-label="${c.ui.nav}">${links}</nav>
-    <a class="lang" href="${url(o, key)}" hreflang="${o.lang}" lang="${o.lang}">${c.other.label}</a></div></header>
+    <nav aria-label="${c.ui.nav}">${links}${library}</nav>
+    <nav class="langs" aria-label="${c.ui.language}">${switcher('short')}</nav></div></header>
   <main id="main">
     ${body}
   </main>
   <footer><div class="wrap"><div><a class="brand" href="${c.base}" aria-label="${c.ui.home}">${mark}opesora</a><p>${c.ui.tagline}</p></div>
-    <nav aria-label="${c.ui.footer}">${links}${manuals}<a href="${url(o, key)}" hreflang="${o.lang}" lang="${o.lang}">${c.other.label}</a></nav>
+    <nav aria-label="${c.ui.footer}">${links}${handbooks}</nav>
+    <nav aria-label="${c.ui.language}">${switcher('long')}</nav>
     <nav aria-label="${c.ui.contact}"><a href="mailto:${email}">${email}</a>${legal.map((k) => `<a href="${url(c, k)}"${k === key ? ' aria-current="page"' : ''}>${c.legal[k].name}</a>`).join('')}</nav>
     <p class="small">${c.ui.shots}</p></div></footer>
 </body>
@@ -226,28 +276,40 @@ for (const file of downloads.files) {
   await writeFile(new URL(`download/${file.name}`, root), bytes);
 }
 await cp(new URL('./src/legal/LICENSE.txt', import.meta.url), new URL('download/LICENSE.txt', root));
-for (const c of [de, en]) {
-  for (const [key, render] of Object.entries({ home, press, lite, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {
+for (const c of languages) {
+  for (const [key, render] of Object.entries({ home, press, lite, guides: guidesPage, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {
     const dir = new URL('.' + url(c, key), root);
     await mkdir(dir, { recursive: true });
     await writeFile(new URL('index.html', dir), layout(c, key, render(c)));
   }
 }
-for (const [key, g] of Object.entries(guides)) {
-  const about = (title) => `${title} | ${en.names[key] === 'Press' ? 'Opesora Press' : 'Opesora Desktop Lite'}`;
-  const short = (s) => (s.length > 160 ? s.slice(0, s.lastIndexOf(' ', 157)).replace(/[,.;:]$/, '') + ' …' : s);
-  for (const page of [null, ...g.pages]) {
-    const at = page
-      ? { title: about(page.title), description: short(page.description), url: page.url }
-      : { title: about('User guide'), description: en[key].guideText, url: g.base };
-    const dir = new URL('.' + at.url, root);
-    await mkdir(dir, { recursive: true });
-    await writeFile(new URL('index.html', dir), layout(en, key, page ? chapter(g, page) : contents(g), at));
-    await writeFile(new URL('index.md', dir), (page ?? g).markdown);
+const product = { press: 'Opesora Press', lite: 'Opesora Desktop Lite' };
+const short = (s) => (s.length > 160 ? s.slice(0, s.lastIndexOf(' ', 157)).replace(/[,.;:]$/, '') + ' …' : s);
+for (const [key, versions] of Object.entries(manuals)) {
+  for (const g of Object.values(versions)) {
+    const c = languages.find((l) => l.lang === g.lang);
+    for (const page of [null, ...g.pages]) {
+      const others = Object.fromEntries(Object.values(versions)
+        .map((o) => [o.lang, page ? o.pages.find((p) => p.slug === page.slug)?.url : o.base]).filter(([, to]) => to));
+      const at = page
+        ? { title: `${page.title} | ${product[key]}`, description: short(page.description), url: page.url, others }
+        : { title: `${g.title} | Opesora`, description: c[key].guideText, url: g.base, others };
+      const dir = new URL('.' + at.url, root);
+      await mkdir(dir, { recursive: true });
+      await writeFile(new URL('index.html', dir), layout(c, key, page ? chapter(c, g, page) : contents(c, g), at));
+      await writeFile(new URL('index.md', dir), (page ?? g).markdown);
+    }
   }
 }
-// The table of contents for assistants, see https://llmstxt.org.
-const online = Object.values(guides);
-await writeFile(new URL('llms.txt', root), `# Opesora\n\n> ${en.home.description}\n\nEvery page of the guides as Markdown. All of them in one file: ${domain}/llms-full.txt\n\n${online.map((g) => g.markdown.replace(/^#/gm, '##')).join('\n')}`);
-await writeFile(new URL('llms-full.txt', root), online.flatMap((g) => g.pages.map((page) => page.markdown)).join('\n---\n\n'));
+// The table of contents for assistants, see https://llmstxt.org. The full text is the English one.
+const texts = online.map((key) => manuals[key].en);
+const translated = online.flatMap((key) => Object.values(manuals[key]).filter((g) => g.lang !== 'en')
+  .map((g) => `- [${g.title}](${domain}${g.base}index.md): ${languages.find((c) => c.lang === g.lang).name}`));
+await writeFile(new URL('llms.txt', root), `# Opesora\n\n> ${en.home.description}\n\nEvery page of the guides as Markdown. The English guides in one file: ${domain}/llms-full.txt\n\n${texts.map((g) => g.markdown.replace(/^#/gm, '##')).join('\n')}\n## Translations\n\n${translated.join('\n')}\n`);
+await writeFile(new URL('llms-full.txt', root), texts.flatMap((g) => g.pages.map((page) => page.markdown)).join('\n---\n\n'));
+// Every page with its languages for search engines.
+const map = languages.flatMap((c) => ['home', 'press', 'lite', 'guides', ...legal].map((key) => url(c, key)))
+  .concat(online.flatMap((key) => Object.values(manuals[key]).flatMap((g) => [g.base, ...g.pages.map((page) => page.url)])));
+await writeFile(new URL('sitemap.xml', root), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${map.map((to) => `<url><loc>${domain}${to}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(new URL('robots.txt', root), `User-agent: *\nAllow: /\nSitemap: ${domain}/sitemap.xml\n`);
 for (const file of ['privacy', 'imprint'].flatMap(open)) console.warn(`${draft ? 'Draft' : 'Left out'}: ${file} still has gaps.`);

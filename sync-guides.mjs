@@ -24,8 +24,11 @@ async function copy(product, docs, files) {
   for (const [source, name] of files) {
     const text = (await readFile(join(docs, source), 'utf8')).replaceAll('\r', '');
     if (text.includes('<!-- stub:')) continue;
+    // guide/de/x.md is a translation and has its own pictures.
+    const language = name.match(/^guide\/([a-z]{2})\//)?.[1] ?? '';
     for (const [, picture] of text.matchAll(/!\[[^\]]*\]\(images\/([\w-]+\.png)\)/g)) {
-      await cp(join(docs, posix.dirname(source), 'images', picture), join(pictures, picture));
+      await mkdir(join(pictures, language), { recursive: true });
+      await cp(join(docs, posix.dirname(source), 'images', picture), join(pictures, language, picture));
     }
     await mkdir(join(target, posix.dirname(name)), { recursive: true });
     await writeFile(join(target, name), text.replace(skipped, ''));
@@ -38,7 +41,8 @@ const markdown = async (folder) => (await readdir(folder)).filter((f) => f.endsW
 if (process.argv.includes('--press')) {
   const docs = join(from('press'), 'docs');
   await copy('press', docs, [
-    ...(await markdown(join(docs, 'guide'))).map((f) => [`guide/${f}`, `guide/${f}`]),
+    ...(await Promise.all(['', 'de/', 'uk/', 'nl/'].map(async (language) => (await markdown(join(docs, 'guide', language)))
+      .map((f) => [`guide/${language}${f}`, `guide/${language}${f}`])))).flat(),
     ...references.map((f) => [`${f}.md`, `${f}.md`]),
   ]);
 }

@@ -1,5 +1,5 @@
 Opesora Freeware Licence
-Version 1, December 2026
+Version 2, December 2026
 
 This licence covers the programs published as "Opesora", including Opesora
 Desktop Lite and Opesora Press ("the program").
@@ -17,6 +17,8 @@ Desktop Lite and Opesora Press ("the program").
 4. No open source. The program is freeware. Its source code is not part of this
    licence. You may not change the program or take it apart, except where the law
    allows this regardless of a licence.
+   Exception: You may change the themes, starter content and example plugins
+   supplied with the program, and use your changed versions with it.
 
 5. Other people's work. The program contains components by other authors under
    their own licences, listed in THIRD-PARTY.txt or the program's notices. Those

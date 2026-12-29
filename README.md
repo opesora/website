@@ -1,16 +1,17 @@
 # Opesora website
 
-Landing pages for the two free Opesora programs. German is the default at `/`, English is under `/en/`.
+Landing pages and user guides for the two free Opesora programs, in German, English, Dutch and Ukrainian. German is the default at `/`. The others are under `/en/`, `/nl/` and `/uk/`.
 
-| Page | German | English |
-| --- | --- | --- |
-| Home | `/` | `/en/` |
-| Opesora Press | `/press/` | `/en/press/` |
-| Opesora Desktop Lite | `/desktop-lite/` | `/en/desktop-lite/` |
-| Press user guide | English only | `/en/press/guide/` |
-| Desktop Lite user guide | English only | `/en/desktop-lite/guide/` |
-| Privacy | `/datenschutz/` | `/en/privacy/` |
-| Legal notice | `/impressum/` | `/en/legal-notice/` |
+| Page | German | English | Dutch | Ukrainian |
+| --- | --- | --- | --- | --- |
+| Home | `/` | `/en/` | `/nl/` | `/uk/` |
+| Opesora Press | `/press/` | `/en/press/` | `/nl/press/` | `/uk/press/` |
+| Opesora Desktop Lite | `/desktop-lite/` | `/en/desktop-lite/` | `/nl/desktop-lite/` | `/uk/desktop-lite/` |
+| All guides | `/handbuecher/` | `/en/guides/` | `/nl/handleidingen/` | `/uk/posibnyky/` |
+| Press user guide | `/press/guide/` | `/en/press/guide/` | `/nl/press/guide/` | `/uk/press/guide/` |
+| Desktop Lite user guide | English only | `/en/desktop-lite/guide/` | English only | English only |
+| Privacy | `/datenschutz/` | `/en/privacy/` | `/nl/privacy/` | `/uk/pryvatnist/` |
+| Legal notice | `/impressum/` | `/en/legal-notice/` | `/nl/colofon/` | `/uk/pravova-informatsiia/` |
 
 ## Preview
 
@@ -19,7 +20,7 @@ node build.mjs
 py -m http.server 8766 --directory dist
 ```
 
-Open [German](http://127.0.0.1:8766/) or [English](http://127.0.0.1:8766/en/). The text is in `src/copy.de.mjs` and `src/copy.en.mjs`, the layout in `build.mjs`, styles and pictures in `public/assets`.
+Open [the German home page](http://127.0.0.1:8766/). The text of each language is in `src/copy.LANGUAGE.mjs`, the layout in `build.mjs`, styles and pictures in `public/assets`.
 
 ## User guides
 
@@ -35,6 +36,10 @@ node build.mjs
 node check.mjs
 ```
 
+A translated guide is in `src/guides/PRODUCT/guide/LANGUAGE`. It appears by itself once `README.md` is there. Until then the pages link to the English guide and say so. Reference pages exist in English only.
+
+The product pages link from a feature to its chapters. The build stops when such a chapter is missing. For a guide without a translation, `chapters` in the copy file gives the names.
+
 Desktop Lite chapters that nobody has written yet are left out. `check.mjs` finds broken links, missing pictures and wrong section links in the whole site. The note about the version or the pilot on every page is `guideNote` in `src/copy.en.mjs`.
 
 `src/guide.mjs` turns the Markdown into pages with [marked](src/vendor/marked/LICENSE) 18.4.4, which is included, so there is nothing to install.
@@ -43,7 +48,7 @@ Desktop Lite chapters that nobody has written yet are left out. `check.mjs` find
 
 The text is in `src/legal`. A page with [gaps] or its draft note is left out of the build, together with its link in the footer. `node build.mjs --draft` shows it for review. Never publish a build made with `--draft`.
 
-To finish a page, fill the gaps in both languages and delete the line that starts with `>`. Change the privacy page whenever Desktop Lite or its servers handle data differently.
+To finish a page, fill the gaps in every language and delete the line that starts with `>`. Change the privacy page whenever Desktop Lite or its servers handle data differently.
 
 ## Turn on a download
 
@@ -57,11 +62,11 @@ node stage-downloads.mjs D:/path/to/desktop-lite
 
 It copies them to `downloads/` and writes sizes and checksums to `src/downloads.json`. The build stops when a file is missing or differs.
 
-When a version changes, update both copy files. The version appears in the facts line under each headline and in the status table on the home page.
+When a version changes, update all four copy files. The version appears in the facts line under each headline and in the status table on the home page.
 
 ## Pictures
 
-The screenshots use invented sample data. Each exists as `NAME-1600.webp` and `NAME-800.webp`. Desktop Lite pictures end in `-de` or `-en` to match the page. The font is Schibsted Grotesk, licensed under the [SIL Open Font License](public/assets/fonts/OFL.txt).
+The screenshots use invented sample data. Each exists as `NAME-1600.webp` and `NAME-800.webp`. Program screens end in the language of the page, for example `lite-home-nl`. The scripts in `pictures/` take them from the real programs. The font is Schibsted Grotesk, and Geist on Ukrainian pages, both under the SIL Open Font License ([Schibsted Grotesk](public/assets/fonts/OFL.txt), [Geist](public/assets/fonts/Geist-OFL.txt)).
 
 ## Publish
 

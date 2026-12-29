@@ -4,20 +4,20 @@
     {
       "system": "windows",
       "name": "Desktop-Lite-0.1.16-Setup.exe",
-      "size": 12007232,
-      "sha256": "42b3db10d883cdb356d2d3456171ec057c591ad976c507939c9a6f4173755cb5"
+      "size": 12009592,
+      "sha256": "d32685765c9ed5e1710cad8ff04fdd5c9c359160832431c955a751eefdbf42d1"
     },
     {
       "system": "linux",
       "name": "Desktop-Lite-0.1.16-Linux-x64.deb",
-      "size": 19698738,
-      "sha256": "738ba5626bd2fe81c6f4d83ba3e2f548b14c713e31288aacbbc323a4e385c96f"
+      "size": 19699048,
+      "sha256": "3427b667890639dfed4bd093db5cc02b7dfcbe9558c6daf60aa900fa1fdcc84f"
     },
     {
       "system": "linux",
       "name": "Desktop-Lite-0.1.16-Linux-x64.rpm",
-      "size": 19700460,
-      "sha256": "6c12331ed4e22d06d9631e3f1034ac680356f90d7484927ed15b88bd54a3b0bd"
+      "size": 19700682,
+      "sha256": "185afa147242b65e7745ad326872f2af9adcfc344446d97fcdf06bcc65491528"
     }
   ]
 }
