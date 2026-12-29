@@ -67,7 +67,7 @@ export default {
     statusLead: 'Geen van beide heeft versie 1.0 bereikt. Dit kunt u er vandaag van verwachten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Versie', '0.11', 'Pilot 0.1.16'],
+      ['Versie', 'Bèta 0.11', 'Pilot 0.1.16'],
       ['Geschikt voor', 'Blogs en bedrijfssites', 'Uitproberen met testgegevens'],
       ['Draait op', 'Windows, Linux en macOS', 'Windows en Linux, 64-bits'],
       ['Programmatalen', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
@@ -83,7 +83,7 @@ export default {
     h1: 'Uw hele website in één programma.',
     lead: 'Opesora Press is een gratis contentmanagementsysteem voor blogs en bedrijfssites. De openbare site, de editor en de API vormen samen één bestand. U hoeft geen aparte databaseserver in te richten.',
     cta: 'Zo begint u',
-    facts: 'Versie 0.11 · Windows, Linux, macOS · Freeware · Engels, Duits, Oekraïens, Nederlands',
+    facts: 'Bèta 0.11 · Windows, Linux, macOS · Freeware · Engels, Duits, Oekraïens, Nederlands',
     heroAlt: 'De editor van Press met het essay ‘Het licht op perron vier’: documentstructuur, de pagina zelf en blokinstellingen',
 
     editorTitle: 'Schrijf op de pagina zelf',
@@ -153,7 +153,7 @@ export default {
       'Externe opslag voor back-ups en de verzending van nieuwsbrieven zijn getest met vervangende testdiensten, niet met elke echte dienst.',
       'Sommige woorden op openbare pagina’s en in plug-ins zijn nog Engels. Uw site kunt u in elke taal schrijven.',
       'Er worden geen WebP- en AVIF-versies van afbeeldingen gemaakt.',
-      'Tot versie 1.0 kan de interface nog veranderen.',
+      'Press is een bèta. U kunt er een echte site mee draaien, maar houd rekening met fouten en maak back-ups. Tot versie 1.0 kan de interface nog veranderen.',
     ],
   },
 

@@ -67,7 +67,7 @@ export default {
     statusLead: 'Beide haben Version 1.0 noch nicht erreicht. Das können Sie heute erwarten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', '0.11', 'Pilot 0.1.16'],
+      ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
       ['Läuft auf', 'Windows, Linux und macOS', 'Windows und Linux, 64 Bit'],
       ['Programmsprachen', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
@@ -83,7 +83,7 @@ export default {
     h1: 'Ihre ganze Website in einem Programm.',
     lead: 'Opesora Press ist ein kostenloses Redaktionssystem für Blogs und Firmenseiten. Öffentliche Seite, Editor und API sind eine einzige Datei. Einen eigenen Datenbankserver brauchen Sie nicht.',
     cta: 'So fangen Sie an',
-    facts: 'Version 0.11 · Windows, Linux, macOS · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
+    facts: 'Beta 0.11 · Windows, Linux, macOS · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
     heroAlt: 'Der Editor von Press mit dem Essay „Das Licht an Gleis vier“: Gliederung, Seite und Einstellungen',
 
     editorTitle: 'Schreiben Sie direkt in der Seite',
@@ -153,7 +153,7 @@ export default {
       'Externer Backup-Speicher und Newsletter-Versand wurden mit Testdiensten geprüft, nicht mit jedem echten Anbieter.',
       'Einzelne Wörter auf öffentlichen Seiten und in Plugins sind noch englisch. Ihre Website können Sie in jeder Sprache schreiben.',
       'Bilder werden nicht in WebP oder AVIF umgewandelt.',
-      'Bis Version 1.0 kann sich die Oberfläche noch ändern.',
+      'Press ist eine Beta. Sie können damit eine echte Website betreiben, aber rechnen Sie mit Fehlern und machen Sie Backups. Bis Version 1.0 kann sich die Oberfläche noch ändern.',
     ],
   },
 

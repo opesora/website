@@ -2,6 +2,8 @@
 
 This guide is for people who run or write for a Press site. You do not need to know how to program.
 
+Press is in beta. You can run a real site with it, but expect some bugs, keep [backups](backups.md), and know that screens may still change before version 1.0.
+
 Names in **bold** are the words you see on the screen.
 
 ## Start

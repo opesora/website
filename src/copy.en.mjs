@@ -67,7 +67,7 @@ export default {
     statusLead: 'Neither has reached version 1.0. This is what you can expect from each today.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', '0.11', 'Pilot 0.1.16'],
+      ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
       ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
       ['Runs on', 'Windows, Linux and macOS', 'Windows and Linux, 64 bit'],
       ['Program languages', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
@@ -83,7 +83,7 @@ export default {
     h1: 'Your whole website in one program.',
     lead: 'Opesora Press is a free content management system for blogs and company sites. The public site, the editor and the API are one file. There is no separate database server to set up.',
     cta: 'How to start',
-    facts: 'Version 0.11 · Windows, Linux, macOS · Freeware · English, German, Ukrainian, Dutch',
+    facts: 'Beta 0.11 · Windows, Linux, macOS · Freeware · English, German, Ukrainian, Dutch',
     heroAlt: 'The Press editor with the essay “The Light at Platform Four”: document outline, live page and block settings',
 
     editorTitle: 'Write in the page itself',
@@ -153,7 +153,7 @@ export default {
       'Outside storage for backups and newsletter delivery were tested with stand-ins, not with every real service.',
       'Some words on public pages and in plugins are still English. You can write your site in any language.',
       'WebP and AVIF versions of images are not created.',
-      'The interface may still change before version 1.0.',
+      'Press is in beta. You can run a real site with it, but expect some bugs and keep backups. The interface may still change before version 1.0.',
     ],
   },
 

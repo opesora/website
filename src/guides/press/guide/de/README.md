@@ -2,6 +2,8 @@
 
 Hier erfahren Sie, wie Sie Ihre Website einrichten, Beiträge schreiben und die Website betreuen. Sie benötigen keine Programmierkenntnisse.
 
+Press ist eine Beta. Sie können damit eine echte Website betreiben. Rechnen Sie aber mit Fehlern und machen Sie [Backups](backups.md). Bis Version 1.0 kann sich die Oberfläche noch ändern.
+
 Die Namen auf dem Bildschirm sind **fett** gedruckt. [Sprachen einrichten](languages.md).
 
 ## Start

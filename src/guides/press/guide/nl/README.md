@@ -2,6 +2,8 @@
 
 Hier leest u hoe u een site instelt, berichten schrijft en de site beheert. U hoeft niet te kunnen programmeren.
 
+Press is een bèta. U kunt er een echte site mee draaien. Houd wel rekening met fouten en maak [back-ups](backups.md). Tot versie 1.0 kunnen schermen nog veranderen.
+
 Namen op het scherm zijn **vet** gedrukt. [Talen instellen](languages.md).
 
 ## Aan de slag
