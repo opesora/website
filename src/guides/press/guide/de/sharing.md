@@ -10,11 +10,11 @@ Bestimmen Sie, welche Informationen beim Teilen eines Beitrags angeboten werden.
 
 ## 2. Alte Adressen weiterleiten
 
-Öffnen Sie **Werkzeuge** → **Weiterleitungen** → **Weiterleitung hinzufügen**. Tragen Sie unter **Alte Adresse** den bisherigen Pfad und unter **Neue Adresse** den neuen Pfad ein. Wählen Sie **Weiterleitung speichern**. Testen Sie den alten Link in einem privaten Fenster. [Weitere Informationen](../../install.md#redirect-old-addresses).
+Öffnen Sie **Werkzeuge** → **Weiterleitungen** → **Weiterleitung hinzufügen**. Tragen Sie unter **Alte Adresse** den bisherigen Pfad und unter **Neue Adresse** den neuen Pfad ein. Wählen Sie **Weiterleitung speichern**. Testen Sie den alten Link in einem privaten Fenster. [Weitere Informationen](../../de/install.md#alte-adressen-weiterleiten).
 
 ## 3. Google-Dienste bei Bedarf verbinden
 
-Prüfen Sie zuerst die [Datenschutzeinstellungen](privacy.md). Wählen Sie unter **Plugins** das Plugin für Google Analytics und Search Console. Prüfen Sie vor der Aktivierung die Berechtigungen. Tragen Sie die Mess-ID und den Bestätigungscode ein. Wählen Sie **Plugin-Einstellungen speichern** und [prüfen Sie die Einwilligung](privacy.md#2-einwilligung-prüfen). [Plugin-Anleitung](../../plugins/google.md).
+Prüfen Sie zuerst die [Datenschutzeinstellungen](privacy.md). Wählen Sie unter **Plugins** das Plugin für Google Analytics und Search Console. Prüfen Sie vor der Aktivierung die Berechtigungen. Tragen Sie die Mess-ID und den Bestätigungscode ein. Wählen Sie **Plugin-Einstellungen speichern** und [prüfen Sie die Einwilligung](privacy.md#2-einwilligung-prüfen). [Plugin-Anleitung](../../de/plugins/google.md).
 
 ## 4. Dateien für Suchdienste verwalten
 

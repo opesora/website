@@ -79,7 +79,7 @@ Follow the [WordPress import and verification guide](import.md). For local media
 
 ## Export content
 
-Under **Tools → Export**, choose **Export WordPress XML** for WXR or **Export Press JSON** for a portable content snapshot. These jobs produce downloadable files. Restore Press JSON into a site without content with `press import json FILE`. JSON carries item languages and translation links. Use a database and file backup to recover accounts, appearance and plugin state.
+Under **Tools → Export**, choose **Export WordPress XML** for WXR. For a portable content snapshot, run `press export json --json`, then `press export download JOB FILE`. Both jobs produce downloadable files. Restore Press JSON into a site without content with `press import json FILE`. JSON carries item languages and translation links. Use a database and file backup to recover accounts, appearance and plugin state.
 
 Use `press export static NEW_DIRECTORY` to write the anonymously accessible site and its local assets into a new directory.
 

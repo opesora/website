@@ -46,13 +46,11 @@ Namen op het scherm zijn **vet** gedrukt. [Talen instellen](languages.md).
 
 ## Technische handleidingen
 
-De volgende technische handleidingen zijn in het Engels beschikbaar.
-
-- [Server setup, Linux services en PostgreSQL](../../install.md)
-- [Accounts, rollen en twee-factor-aanmeldingen](../../accounts.md)
-- [Lijsten, termen, media en menu's](../../admin.md)
-- [WordPress importreferentie](../../import.md)
-- [Verschillende sites op één server](../../multisite.md)
-- [Nieuwsbrief](../../plugins/newsletter.md)
-- [Google Analytics en Search Console](../../plugins/google.md)
-- [Instellingen voor assistent-service schrijven](../../plugins/assistant.md)
+- [Server setup, Linux services en PostgreSQL](../../nl/install.md)
+- [Accounts, rollen en twee-factor-aanmeldingen](../../nl/accounts.md)
+- [Lijsten, termen, media en menu's](../../nl/admin.md)
+- [WordPress importreferentie](../../nl/import.md)
+- [Verschillende sites op één server](../../nl/multisite.md)
+- [Nieuwsbrief](../../nl/plugins/newsletter.md)
+- [Google Analytics en Search Console](../../nl/plugins/google.md)
+- [Instellingen voor assistent-service schrijven](../../nl/plugins/assistant.md)

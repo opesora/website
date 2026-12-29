@@ -4,7 +4,7 @@ De assistent stelt wijzigingen voor. U kiest zelf welke tekst u overneemt.
 
 ## 1. De dienst verbinden
 
-Open **Plugins** en kies bij de schrijfassistent **Installeren**. Controleer de toegangsrechten voordat u bevestigt met **Installeren en activeren**. Kies bij **Dienst** een dienst, vul voor Ollama het adres en model in en kies **Plugininstellingen opslaan**. [Configuratie](../../plugins/assistant.md).
+Open **Plugins** en kies bij de schrijfassistent **Installeren**. Controleer de toegangsrechten voordat u bevestigt met **Installeren en activeren**. Kies bij **Dienst** een dienst, vul voor Ollama het adres en model in en kies **Plugininstellingen opslaan**. [Configuratie](../../nl/plugins/assistant.md).
 
 ## 2. Een alinea verbeteren
 

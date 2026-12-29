@@ -44,13 +44,11 @@
 
 ## Довідники для адміністраторів і розробників
 
-Докладні технічні матеріали доступні англійською.
-
-- [Встановлення на сервері, Linux і PostgreSQL](../../install.md)
-- [Облікові записи, ролі та двофакторний вхід](../../accounts.md)
-- [Списки, терміни, медіафайли й меню](../../admin.md)
-- [Довідник імпорту з WordPress](../../import.md)
-- [Кілька сайтів на одному сервері](../../multisite.md)
-- [Розсилка](../../plugins/newsletter.md)
-- [Google Analytics і Search Console](../../plugins/google.md)
-- [Налаштування сервісу для помічника](../../plugins/assistant.md)
+- [Встановлення на сервері, Linux і PostgreSQL](../../uk/install.md)
+- [Облікові записи, ролі та двофакторний вхід](../../uk/accounts.md)
+- [Списки, терміни, медіафайли й меню](../../uk/admin.md)
+- [Довідник імпорту з WordPress](../../uk/import.md)
+- [Кілька сайтів на одному сервері](../../uk/multisite.md)
+- [Розсилка](../../uk/plugins/newsletter.md)
+- [Google Analytics і Search Console](../../uk/plugins/google.md)
+- [Налаштування сервісу для помічника](../../uk/plugins/assistant.md)

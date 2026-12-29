@@ -14,7 +14,7 @@ Wählen Sie die passende Datei.
 | Linux | `press-0.11.0-linux-amd64.tar.gz` |
 | Linux auf ARM | `press-0.11.0-linux-arm64.tar.gz` |
 
-[Prüfen Sie den Download](../../install.md#download-and-verify) und entpacken Sie ihn in einen neuen Ordner, etwa `my-site`. Dort speichert Press auch Ihre Daten.
+[Prüfen Sie den Download](../../de/install.md#herunterladen-und-prüfen) und entpacken Sie ihn in einen neuen Ordner, etwa `my-site`. Dort speichert Press auch Ihre Daten.
 
 ## 2. Press starten
 

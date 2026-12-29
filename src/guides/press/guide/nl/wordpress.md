@@ -14,7 +14,7 @@ Open **Gereedschap** → **Importeren**. Kies het bestand bij **WordPress-XML-ex
 
 ## 3. Importeren en vergelijken
 
-1. Laat **Goedgekeurde HTTPS-hostnaam voor media** leeg voor de test. Press downloadt dan geen externe media. Lees vóór de verhuizing de [informatie over media](../../import.md).
+1. Laat **Goedgekeurde HTTPS-hostnaam voor media** leeg voor de test. Press downloadt dan geen externe media. Lees vóór de verhuizing de [informatie over media](../../nl/import.md).
 2. Klik eenmaal op **Gecontroleerde import uitvoeren**. Wacht op het resultaat en bekijk via **Importresultaten downloaden** wat is overgeslagen.
 3. Kies met hetzelfde bestand **Geïmporteerde inhoud verifiëren**. Vergelijk de aantallen berichten en pagina’s.
 4. Zoek bekende titels onder **Berichten** en **Pagina’s**. Test oude paden zoals `/?p=40` in een privévenster op de nieuwe site. Controleer afbeeldingen en links. [Ontbrekende doorverwijzingen instellen](sharing.md#2-oude-adressen-doorsturen).

@@ -1,11 +1,11 @@
 # Press bijwerken
 
-Deze stappen gelden voor een lokale SQLite-installatie. Gebruik bij hosting, PostgreSQL, een service of een aparte gegevensmap de [serverinstructies](../../install.md#back-up-and-upgrade).
+Deze stappen gelden voor een lokale SQLite-installatie. Gebruik bij hosting, PostgreSQL, een service of een aparte gegevensmap de [serverinstructies](../../nl/install.md#back-up-maken-en-upgraden).
 
 ## 1. Terugkeer voorbereiden
 
 1. Noteer het adres van een bericht. Stop alle bewerkingen en [maak een back-up](backups.md) buiten de sitemap.
-2. [Controleer de download](../../install.md#download-and-verify). Pak het nieuwe programma uit in een nieuwe map. Start het nog niet.
+2. [Controleer de download](../../nl/install.md#downloaden-en-controleren). Pak het nieuwe programma uit in een nieuwe map. Start het nog niet.
 3. Stop het oude programma met Ctrl+C. Wacht op de opdrachtprompt. Toon verborgen bestanden en kopieer de hele map `.opesora-press` naast het nieuwe programma. Controleer `press.db`, de installatiesleutel en de media. Laat het origineel intact.
 
 ## 2. De update testen

@@ -10,11 +10,11 @@ Open **Document** in het [bericht](write-a-post.md). Schrijf bij **Metabeschrijv
 
 ## 2. Oude adressen doorsturen
 
-Open **Gereedschap** → **Omleidingen** → **Omleiding toevoegen**. Vul bij **Oud adres** het oude pad in en bij **Nieuw adres** het nieuwe pad. Kies **Omleiding opslaan**. Test de oude link in een privévenster. [Meer informatie](../../install.md#redirect-old-addresses).
+Open **Gereedschap** → **Omleidingen** → **Omleiding toevoegen**. Vul bij **Oud adres** het oude pad in en bij **Nieuw adres** het nieuwe pad. Kies **Omleiding opslaan**. Test de oude link in een privévenster. [Meer informatie](../../nl/install.md#oude-adressen-omleiden).
 
 ## 3. Desgewenst Google-diensten koppelen
 
-Controleer eerst de [privacyinstellingen](privacy.md). Kies onder **Plugins** de plug-in voor Google Analytics en Search Console. Controleer de rechten vóór activering. Vul de meet-ID en verificatiecode in. Kies **Plugininstellingen opslaan** en [test de toestemming](privacy.md#2-toestemming-controleren). [Handleiding voor de plug-in](../../plugins/google.md).
+Controleer eerst de [privacyinstellingen](privacy.md). Kies onder **Plugins** de plug-in voor Google Analytics en Search Console. Controleer de rechten vóór activering. Vul de meet-ID en verificatiecode in. Kies **Plugininstellingen opslaan** en [test de toestemming](privacy.md#2-toestemming-controleren). [Handleiding voor de plug-in](../../nl/plugins/google.md).
 
 ## 4. Bestanden voor zoekdiensten beheren
 

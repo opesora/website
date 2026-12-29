@@ -4,7 +4,7 @@ Der Assistent schlägt Änderungen vor. Sie entscheiden, welchen Text Sie übern
 
 ## 1. Dienst verbinden
 
-Öffnen Sie **Plugins** und wählen Sie beim Schreibassistenten **Installieren**. Prüfen Sie die Zugriffsrechte vor der Bestätigung mit **Installieren und aktivieren**. Wählen Sie unter **Dienst** den Dienst aus, tragen Sie für Ollama Adresse und Modell ein und wählen Sie **Plugin-Einstellungen speichern**. [Konfiguration](../../plugins/assistant.md).
+Öffnen Sie **Plugins** und wählen Sie beim Schreibassistenten **Installieren**. Prüfen Sie die Zugriffsrechte vor der Bestätigung mit **Installieren und aktivieren**. Wählen Sie unter **Dienst** den Dienst aus, tragen Sie für Ollama Adresse und Modell ein und wählen Sie **Plugin-Einstellungen speichern**. [Konfiguration](../../de/plugins/assistant.md).
 
 ## 2. Absatz überarbeiten
 

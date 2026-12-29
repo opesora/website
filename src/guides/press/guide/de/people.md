@@ -4,7 +4,7 @@ Geben Sie jeder Person ein eigenes Konto mit den Rechten, die sie für ihre Arbe
 
 ## 1. Rolle wählen
 
-Leser können sich anmelden, Mitwirkende eigene Entwürfe schreiben und Autoren eigene Beiträge veröffentlichen. Redakteure bearbeiten zusätzlich fremde Beiträge und moderieren Kommentare. Administratoren verwalten auch Benutzer und Einstellungen. [Eigene Rollen](../../accounts.md#roles).
+Leser können sich anmelden, Mitwirkende eigene Entwürfe schreiben und Autoren eigene Beiträge veröffentlichen. Redakteure bearbeiten zusätzlich fremde Beiträge und moderieren Kommentare. Administratoren verwalten auch Benutzer und Einstellungen. [Eigene Rollen](../../de/accounts.md#rollen).
 
 ## 2. Konto für Sam anlegen
 

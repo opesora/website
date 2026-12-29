@@ -14,7 +14,7 @@ Kies het bestand voor uw computer.
 | Linux | `press-0.11.0-linux-amd64.tar.gz` |
 | Linux op ARM | `press-0.11.0-linux-arm64.tar.gz` |
 
-[Controleer het bestand](../../install.md#download-and-verify) en pak het uit in een nieuwe map, bijvoorbeeld `my-site`. Press bewaart hier ook uw gegevens.
+[Controleer het bestand](../../nl/install.md#downloaden-en-controleren) en pak het uit in een nieuwe map, bijvoorbeeld `my-site`. Press bewaart hier ook uw gegevens.
 
 ## 2. Press starten
 

@@ -6,7 +6,7 @@ Test de site op uw eigen HTTPS-adres voordat u de link deelt.
 
 1. Kies een adres zoals `https://www.example.com`. Spreek af wie de DNS-instellingen kan wijzigen en terugzetten. Noteer het adres van een [gepubliceerd bericht](write-a-post.md).
 2. Pauzeer alle wijzigingen en [maak een back-up](backups.md). Bewaar het zipbestand op een ander apparaat.
-3. Geef de [serverinstructies](../../install.md#run-as-a-linux-service) aan uw hostingprovider. Laat Press stoppen voordat de gegevensmap wordt gekopieerd. Gebruik hetzelfde type database en kopieer de media, thema’s en `backups/managed`. Draag de oorspronkelijke installatiesleutel veilig over. Bewaar het origineel.
+3. Geef de [serverinstructies](../../nl/install.md#als-linux-service-uitvoeren) aan uw hostingprovider. Laat Press stoppen voordat de gegevensmap wordt gekopieerd. Gebruik hetzelfde type database en kopieer de media, thema’s en `backups/managed`. Draag de oorspronkelijke installatiesleutel veilig over. Bewaar het origineel.
 
 ## 2. Het domein koppelen
 
@@ -19,7 +19,7 @@ Ziet u een certificaatwaarschuwing, een andere site of het installatiescherm? Vo
 ## 3. Een testbericht sturen
 
 1. Log in via `/admin/`. Download onder **Gereedschap** → **Back-ups** met **Downloaden** de back-up van vóór de verhuizing. Ontbreekt die, controleer dan de kopie met uw provider.
-2. Open **Instellingen** → **E-mailinstellingen**. Neem **SMTP-host**, **Poort** en **TLS** over van de provider. Vul bij **E-mailadres afzender** een toegestaan adres in en zo nodig de SMTP-gebruikersnaam. Laat het [wachtwoord veilig instellen](../../install.md#mail-and-readers). Kies **E-mailinstellingen opslaan**.
+2. Open **Instellingen** → **E-mailinstellingen**. Neem **SMTP-host**, **Poort** en **TLS** over van de provider. Vul bij **E-mailadres afzender** een toegestaan adres in en zo nodig de SMTP-gebruikersnaam. Laat het [wachtwoord veilig instellen](../../nl/install.md#e-mail-en-lezers). Kies **E-mailinstellingen opslaan**.
 3. Vul uw adres in bij **Testontvanger** en kies **Testbericht verzenden**. Controleer via **Gereedschap** → **Postvak uit** → **Postvak uit vernieuwen** de verzending en kijk in uw inbox. [Hulp bij bezorgproblemen](problems.md#e-mail-komt-niet-aan).
 
 ## 4. De site controleren voor de aankondiging

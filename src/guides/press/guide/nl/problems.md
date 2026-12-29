@@ -8,7 +8,7 @@ Open `/account/sign-in` → **Wachtzin vergeten?**. Vul het e-mailadres van uw a
 
 ## Authenticator kwijt
 
-Log in met uw wachtwoord en een ongebruikte herstelcode. Streep de code door. Bent u ook de codes kwijt, vraag de eigenaar dan om [herstel](../../accounts.md#profile-and-two-factor-sign-in). Andere sessies worden beëindigd. [Stel de app opnieuw in](people.md#3-tweestapsverificatie-instellen).
+Log in met uw wachtwoord en een ongebruikte herstelcode. Streep de code door. Bent u ook de codes kwijt, vraag de eigenaar dan om [herstel](../../nl/accounts.md#profiel-en-tweestapsverificatie). Andere sessies worden beëindigd. [Stel de app opnieuw in](people.md#3-tweestapsverificatie-instellen).
 
 ## De site controleren
 
@@ -18,7 +18,7 @@ Open **Gereedschap** → **Sitestatus**. Kies **Opnieuw controleren**. Lees de w
 
 ## E-mail komt niet aan
 
-Controleer onder **Instellingen** → **E-mailinstellingen** de SMTP-server, poort, TLS, afzender en gebruikersnaam. Laat het [wachtwoord veilig instellen](../../install.md#mail-and-readers). Sla de instellingen op en stuur uzelf een testbericht. Kies **Gereedschap** → **Postvak uit** → **Postvak uit vernieuwen**. Een verzendbevestiging betekent dat de maildienst het bericht heeft geaccepteerd. Controleer het adres en de spammap. Houd herstellinks geheim.
+Controleer onder **Instellingen** → **E-mailinstellingen** de SMTP-server, poort, TLS, afzender en gebruikersnaam. Laat het [wachtwoord veilig instellen](../../nl/install.md#e-mail-en-lezers). Sla de instellingen op en stuur uzelf een testbericht. Kies **Gereedschap** → **Postvak uit** → **Postvak uit vernieuwen**. Een verzendbevestiging betekent dat de maildienst het bericht heeft geaccepteerd. Controleer het adres en de spammap. Houd herstellinks geheim.
 
 ## Upload mislukt
 
@@ -26,4 +26,4 @@ Controleer onder **Media** de maximale bestandsgrootte. Open het bestand lokaal.
 
 ## Problemen na activering
 
-[Herstel het vorige thema](themes.md#1-een-ander-thema-proberen) of kies onder **Plugins** bij de laatst geactiveerde plug-in **Deactiveren**. Controleer de pagina in een privévenster. Noteer naam, adres en tijdstip voor de beheerder. Zie bij geplakte code de [veilige modus](../../install.md#safe-mode). [Woordenlijst](glossary.md).
+[Herstel het vorige thema](themes.md#1-een-ander-thema-proberen) of kies onder **Plugins** bij de laatst geactiveerde plug-in **Deactiveren**. Controleer de pagina in een privévenster. Noteer naam, adres en tijdstip voor de beheerder. Zie bij geplakte code de [veilige modus](../../nl/install.md#veilige-modus). [Woordenlijst](glossary.md).

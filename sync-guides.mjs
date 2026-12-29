@@ -11,7 +11,8 @@ const root = fileURLToPath(new URL('./', import.meta.url));
 const from = (name) => process.argv[process.argv.indexOf(`--${name}`) + 1];
 
 // Developer documents that the website does not publish. A link to one is removed with its text.
-const skipped = /[ \t]*\[[^\]]+\]\((?:plugins\/README\.md|releases\/[^)]+)\)/g;
+// A translation adds that the page is in English.
+const skipped = /[ \t]*\[[^\]]+\]\((?:\.\.\/)*(?:plugins\/README\.md|releases\/[^)]+)\)(?: \((?:Englisch|Engels|англійською)\))?/g;
 const references = ['install', 'accounts', 'admin', 'import', 'multisite', 'cli', 'mcp', 'plugins/newsletter', 'plugins/google', 'plugins/assistant'];
 
 async function copy(product, docs, files) {
@@ -43,7 +44,7 @@ if (process.argv.includes('--press')) {
   await copy('press', docs, [
     ...(await Promise.all(['', 'de/', 'uk/', 'nl/'].map(async (language) => (await markdown(join(docs, 'guide', language)))
       .map((f) => [`guide/${language}${f}`, `guide/${language}${f}`])))).flat(),
-    ...references.map((f) => [`${f}.md`, `${f}.md`]),
+    ...['', 'de/', 'uk/', 'nl/'].flatMap((language) => references.map((f) => [`${language}${f}.md`, `${language}${f}.md`])),
   ]);
 }
 if (process.argv.includes('--lite')) {

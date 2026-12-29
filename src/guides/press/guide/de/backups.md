@@ -12,7 +12,7 @@ Auch nach einem [Domainwechsel](go-live.md) können Sie frühere Sicherungen die
 
 ## 2. Zweite Kopie aufbewahren
 
-1. Lassen Sie auf einem anderen Datenträger einen [Sicherungsordner einrichten](../../install.md#back-up-a-site). Wählen Sie unter **Sicherungen kopieren nach** die Option **Sicherungsordner auf dem Server**.
+1. Lassen Sie auf einem anderen Datenträger einen [Sicherungsordner einrichten](../../de/install.md#eine-website-sichern). Wählen Sie unter **Sicherungen kopieren nach** die Option **Sicherungsordner auf dem Server**.
 2. Wählen Sie **Einstellungen speichern** und **Sicherung erstellen**. Aktualisieren Sie die Ansicht und prüfen Sie die Uhrzeit der externen Kopie. Bei Fehlern prüfen Sie den [Website-Zustand](problems.md).
 3. Zeigen Sie auf die Zeile und wählen Sie **Herunterladen**. Bewahren Sie die ZIP-Datei geschützt auf einem anderen Gerät auf. Das geht auch ohne Serverordner.
 
@@ -24,4 +24,4 @@ Verwahren Sie die Passphrase für verschlüsselte externe Kopien getrennt. Ohne 
 2. Wählen Sie unter **Sicherungen** die vorherige Sicherung und **Wiederherstellen**. Prüfen Sie Website und Datum. Lesen Sie die Warnung vor **Sicherung wiederherstellen**. Press erstellt zunächst eine Sicherheitskopie.
 3. Warten Sie auf die Bestätigung. Melden Sie sich bei Bedarf mit dem damaligen Konto an. Prüfen Sie die Beitragsliste und die gespeicherte Adresse. Der Testbeitrag sollte verschwunden sein.
 
-Prüfen Sie vor dem Versand [Änderungen an Newsletter-Abos](../../plugins/newsletter.md#restoring-a-backup). [Wiederherstellung auf einem anderen Server](../../cli.md#restore).
+Prüfen Sie vor dem Versand [Änderungen an Newsletter-Abos](../../de/plugins/newsletter.md#eine-sicherung-wiederherstellen). [Wiederherstellung auf einem anderen Server](../../de/cli.md#wiederherstellung).

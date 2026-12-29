@@ -14,7 +14,7 @@ Exportieren Sie in WordPress unter Werkzeuge → Daten exportieren alle Inhalte 
 
 ## 3. Importieren und vergleichen
 
-1. Lassen Sie **Zugelassener HTTPS-Hostname für Medien** für den Test leer. Press lädt dann keine externen Medien herunter. Lesen Sie vor dem Umzug die [Hinweise zu Medien](../../import.md).
+1. Lassen Sie **Zugelassener HTTPS-Hostname für Medien** für den Test leer. Press lädt dann keine externen Medien herunter. Lesen Sie vor dem Umzug die [Hinweise zu Medien](../../de/import.md).
 2. Wählen Sie einmal **Geprüften Import ausführen**. Warten Sie auf das Ergebnis und prüfen Sie über **Importergebnisse herunterladen**, was übersprungen wurde.
 3. Wählen Sie mit derselben Datei **Importierte Inhalte prüfen**. Vergleichen Sie die Zahlen für Beiträge und Seiten.
 4. Prüfen Sie unter **Beiträge** und **Seiten** bekannte Titel. Testen Sie alte Pfade wie `/?p=40` in einem privaten Fenster auf der neuen Website. Kontrollieren Sie Bilder und Links. [Fehlende Weiterleitungen einrichten](sharing.md#2-alte-adressen-weiterleiten).
