@@ -1,10 +1,21 @@
-# Write and correct a test invoice
+# Write and correct an invoice
 
-The app writes test invoices only. They carry a number that starts with `TEST-INV`, and the screen always says **Test book · No live billing**. *Do not send them to a real customer.* Real invoicing is closed.
+In your own business, an invoice gets the next number of your own series, for example `INV-0001`, and you can send it to your customer. In a practice business and in the example business, the number starts with `TEST-INV` and the screen says **Test book · Numbers marked TEST**. *Do not send a `TEST-` invoice to a customer.*
+
+The pictures and steps come from a practice business. In your own business, two buttons have other names: **Issue invoice** and **Confirm entry**.
 
 No tax adviser has reviewed this function. The app sends nothing to an authority.
 
 An invoice goes through two steps. A *draft* is free: you can change it or leave it. When you *issue* it, it gets its number and enters your books. After that you cannot change it, only correct it with another document. Books are kept this way so that nobody can change them unseen.
+
+## Prepare your first real invoice
+
+1. Under **Settings → Corporate design**, enter your name, your address and your tax number or VAT ID. In Germany, also enter contact, phone, email and IBAN there, because the [e-invoice](e-invoices.md) needs them.
+2. Open **Settings → Country readiness**. Under **Next number** you see the number that the next invoice gets. You can change the series until the first invoice.
+3. Give the customer a full address.
+4. Issue one invoice, save the PDF and read every line of it. Ask your adviser whether anything is missing before you send it.
+
+If you find a mistake after you issued it, [cancel the invoice](#cancel-the-whole-invoice). The app never deletes a number or uses it twice.
 
 ## Create an invoice draft
 

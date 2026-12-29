@@ -51,15 +51,14 @@ Each business is separate, with its own customers, documents and books. Press **
 
 ## Delete a business
 
-You can delete a business that is not open at the moment. *This cannot be undone*, and it also deletes the restore points of that business.
+You can delete any business, also the open one. The app removes its books, drafts, stored originals, restore points and saved assistant keys from this computer. *This cannot be undone.*
 
-1. [Save a backup](backup-restore.md) if you may need the data again.
-2. Open another business, so that the one you want to delete is not **Active**.
-3. Press **Delete business** next to it.
-4. If the app says that the books are inside the retention period, enter a reason. The retention period is the number of years for which a company must keep its books.
-5. Type the name of the business and press the button at the bottom.
+1. Press **Delete business** next to the business.
+2. Press **Save everything as files** and **Back up business** first. For a business that is not open, open it before you do this. Read [Take your data with you](backup-restore.md#take-your-data-with-you).
+3. If the app says that the books are inside the retention period, enter a reason. The retention period is the number of years for which a company must keep its books. Deleting them here does not end that duty.
+4. Type the name of the business and press the button at the bottom.
 
-**Deleted businesses** shows the name, the date and your reason later. Backup files that you saved somewhere else are not deleted.
+**Deleted businesses** shows the name, the date and your reason later. Files and backups that you saved somewhere else stay. If you delete your last business, the start screen appears again and you can begin with an empty one.
 
 ## If you remove the app
 

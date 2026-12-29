@@ -2,7 +2,7 @@
 
 Eine E-Rechnung enthält die Daten einer Rechnung in einer Form, die ein Programm lesen kann. In Deutschland sind zwei Arten üblich. *XRechnung* ist eine reine Datendatei im Format XML. *ZUGFeRD* ist ein PDF, das Sie lesen können und das dieselben Daten in sich trägt. Ein gewöhnliches PDF ist keine E-Rechnung.
 
-Die App kann eine E-Rechnung von einem Lieferanten prüfen. Sie kann auch eine zu Ihrer eigenen Testrechnung schreiben. Fragen Sie Ihre Steuerberatung, wann Sie E-Rechnungen senden oder annehmen müssen.
+Die App kann eine E-Rechnung von einem Lieferanten prüfen. Sie kann auch eine zu Ihrer eigenen Rechnung schreiben. Fragen Sie Ihre Steuerberatung, wann Sie E-Rechnungen senden oder annehmen müssen.
 
 Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde. Sie sendet auch keine Rechnungen an Kunden.
 
@@ -21,7 +21,7 @@ Legen Sie den Lieferanten zuerst mit seiner USt-IdNr. im [Verzeichnis](customers
 
 In der Tabelle **Umsatzsteueraufschlüsselung** zeigt die letzte Spalte die Steuer. `S` bedeutet einen Umsatz mit normaler oder ermäßigter Steuer. `C62` ist der Code für *Stück*.
 
-Die App bewahrt die Datei genau so auf, wie Sie sie bekommen haben. Sie finden sie bei der [Eingangsrechnung](bills.md). In einer Pilotversion darf nicht Ihr einziges Exemplar liegen. Bewahren Sie das Original deshalb auch außerhalb der App auf.
+Die App bewahrt die Datei genau so auf, wie Sie sie bekommen haben. Sie finden sie bei der [Eingangsrechnung](bills.md). Bewahren Sie das Original auch außerhalb der App auf, damit es nie nur ein Exemplar gibt.
 
 Gibt es einen Fehler, tippen Sie die Rechnung nicht von Hand ab, um ihn zu umgehen. Bitten Sie den Lieferanten um eine berichtigte Datei.
 
@@ -40,13 +40,13 @@ Die App prüft Pflichtangaben, Summen und Steuer. Auf dem Bildschirm steht *Kern
 
 Das Unternehmen muss seinen Sitz in Deutschland haben. Die App schreibt nur dann eine E-Rechnung, wenn beim Ausstellen der Testrechnung alle Angaben vorhanden sind.
 
-1. Öffnen Sie **Einstellungen → Länderfreigabe** und klicken Sie auf **Nummernkreise festlegen**.
-2. Geben Sie ein **Präfix** für **Rechnungen** und ein anderes für **Gutschriften und Stornorechnungen** ein, zum Beispiel `RE-2026-` und `GS-2026-`. Klicken Sie auf **Speichern**. Testrechnungen bekommen weiterhin `TEST-`Nummern.
+1. Öffnen Sie **Einstellungen → Länderstand** und klicken Sie auf **Nummernkreise festlegen**.
+2. Ihr eigenes Unternehmen hat schon seine Nummernkreise. Geben Sie bei einem Übungsunternehmen ein **Präfix** für **Rechnungen** und ein anderes für **Gutschriften und Stornorechnungen** ein, zum Beispiel `RE-2026-` und `GS-2026-`, und klicken Sie auf **Speichern**. Seine Rechnungen bekommen weiterhin `TEST-`Nummern.
 3. Öffnen Sie **Einstellungen → Firmendesign**. Geben Sie Adresse und Steuernummer oder USt-IdNr. ein. Geben Sie unter **Angaben für E-Rechnungen** Ansprechpartner, Telefon, E-Mail und IBAN ein. Klicken Sie auf **Speichern**.
-4. Gehen Sie zurück zu **Länderfreigabe**. Ergänzen Sie alles unter **Noch offen**.
+4. Gehen Sie zurück zu **Länderstand**. Ergänzen Sie alles unter **Noch offen**.
 5. Tragen Sie beim Kunden im [Verzeichnis](customers-suppliers.md) eine Adresse, ein Land und einen Ansprechpartner mit E-Mail-Adresse ein. Wählen Sie unter **Rechnungsform**, was der Kunde möchte.
 
-Danach prüft die App jede Rechnung, bevor sie sie ausstellt. Fehlt eine Pflichtangabe wie die Adresse, nennt sie die Angabe und stellt die Rechnung nicht aus. Fehlt nur eine Angabe für die E-Rechnung, zum Beispiel die Telefonnummer oder die IBAN, stellt sie die Rechnung ohne E-Rechnung aus.
+Danach prüft die App jede Rechnung, bevor sie sie ausstellt. Fehlt eine Pflichtangabe wie die Adresse, nennt sie die Angabe und stellt die Rechnung nicht aus. Fehlt nur eine Angabe für die E-Rechnung, zum Beispiel die Telefonnummer oder die IBAN, stellt sie die Rechnung ohne E-Rechnung aus. In Ihrem eigenen Unternehmen lehnt sie die Rechnung dann stattdessen ab und nennt die Angabe, weil die Datei nicht nachträglich hinzugefügt werden kann. Es wird keine Nummer verbraucht. Bei einem als privat gekennzeichneten Kunden verlangt die App diese Angaben für die E-Rechnung nicht.
 
 Ein öffentlicher Auftraggeber kann eine **Leitweg-ID für E-Rechnungen** haben. Das ist die Kennung, mit der eine Rechnung die richtige Stelle erreicht. Geben Sie sie beim Kunden ein.
 
@@ -81,7 +81,7 @@ Für Ihre Steuerberatung.
 Beide enthalten dieselben Daten:
 
 - Nummer, Datum, Fälligkeit und den Typ: 380 für eine Rechnung, 381 für eine Gutschrift oder Stornorechnung
-- den Hinweis `TEST ONLY. Keine echte Rechnung. Keine Zahlung.`
+- nur in einem Übungsunternehmen: den Hinweis `TEST ONLY. Keine echte Rechnung. Keine Zahlung.`
 - die Referenz, die Sie beim Ausstellen der Rechnung eingegeben haben, oder die Leitweg-ID
 - Name, Adresse, Steuernummer oder USt-IdNr. und Ansprechpartner des Verkäufers sowie Name, Adresse und E-Mail des Käufers
 - Positionen mit Menge, Einheit, Preis und Steuersatz
@@ -97,7 +97,7 @@ Wählen Sie unter **E-Rechnung importieren** Ihre eigene XML-Datei. Die App zeig
 
 ## Die Dateien Ihrer Steuerberatung übergeben
 
-Sagen Sie, dass es Testdateien aus einer Pilotversion sind. Bitten Sie die Steuerberatung zu prüfen: die Steuerhinweise bei Verkäufen ohne Steuer, den Typ der Gutschriften und wie Sie empfangene E-Rechnungen aufbewahren müssen.
+Sagen Sie, dass niemand diese Dateien geprüft hat. Bitten Sie die Steuerberatung zu prüfen: die Steuerhinweise bei Verkäufen ohne Steuer, den Typ der Gutschriften und wie Sie empfangene E-Rechnungen aufbewahren müssen.
 
 ## Bekannte Grenzen
 

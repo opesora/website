@@ -1,12 +1,12 @@
 # Ihr Unternehmen anlegen
 
-Die geführte Einrichtung hat drei Schritte und dauert ein paar Minuten. Verwenden Sie erfundene Daten, denn die App ist [eine Pilotversion](what-this-is.md).
+Die geführte Einrichtung hat drei Schritte und dauert ein paar Minuten. Lesen Sie vorher, [was die App ist und was nicht](what-this-is.md).
 
 Wenn Sie den Startbildschirm sehen, ist die Einrichtung schon geöffnet. Wenn Sie bereits ein Unternehmen haben:
 
 1. Klicken Sie oben links auf den Namen Ihres Unternehmens.
 2. Klicken Sie auf **Neues Unternehmen**.
-3. Klicken Sie auf **Geführte Einrichtung starten**. Füllen Sie das Formular darunter nicht aus. Es legt eine kleine Beispielwerkstatt mit einem Reparaturauftrag an.
+3. Klicken Sie auf **Geführte Einrichtung starten**. Das Formular darunter, **Übungsunternehmen**, ist nur zum Üben.
 
 ## Schritt 1: Beschreiben Sie Ihr Unternehmen
 
@@ -16,8 +16,10 @@ Wenn Sie den Startbildschirm sehen, ist die Einrichtung schon geöffnet. Wenn Si
 2. Wählen Sie die **Sprache**.
 3. Wählen Sie das **Land des Unternehmens**. Sie dürfen das Feld leer lassen. Wenn Sie Deutschland wählen, legt die App die üblichen deutschen Umsatzsteuerschlüssel an. Keine Steuerberatung hat sie geprüft.
 4. Nur für Deutschland: Wählen Sie den **Kontenrahmen**. Das ist die Liste der Konten, auf denen Ihre Buchhaltung aufbaut. Wenn Sie nicht wissen, welchen Sie brauchen, lassen Sie **Später entscheiden** stehen.
-5. Setzen Sie unter **Module** ein Häkchen bei allem, was Sie im Menü sehen möchten. Sie können das [später ändern](find-your-way.md#nur-anzeigen-was-sie-brauchen).
-6. Klicken Sie auf **Weiter**.
+5. Lassen Sie unter **Wofür verwenden Sie es?** für die echte Arbeit **Mein eigenes Unternehmen mit eigenen Rechnungsnummern** stehen. Wählen Sie **Zum Üben. Belege tragen TEST-Nummern.**, wenn Sie nur ausprobieren möchten. Nach der ersten Buchung lässt sich ein Unternehmen nicht mehr umstellen.
+6. Geben Sie für Ihr eigenes Unternehmen ein **Präfix** und die nächste Nummer für Rechnungen und für Gutschriften ein. Wenn Sie schon Rechnungen schreiben, fahren Sie mit Ihrer nächsten Nummer fort, zum Beispiel `RE-` und `41`. Die Nummern folgen dann lückenlos aufeinander.
+7. Setzen Sie unter **Module** ein Häkchen bei allem, was Sie im Menü sehen möchten. Sie können das [später ändern](find-your-way.md#nur-anzeigen-was-sie-brauchen).
+8. Klicken Sie auf **Weiter**.
 
 **KI-Assistent** können Sie ausgeschaltet lassen. Er funktioniert nicht in einem Unternehmen, das Sie selbst anlegen, sondern nur im Beispielunternehmen.
 
@@ -29,7 +31,7 @@ Wenn Sie den Startbildschirm sehen, ist die Einrichtung schon geöffnet. Wenn Si
 | --- | --- |
 | **Eine Excel-Datei ausfüllen** | Sie eine Liste von Kunden, Lieferanten, Leistungen und Salden eingeben möchten. |
 | **Erste Einträge eingeben** | Sie mit einem Kunden und einer Leistung beginnen möchten. |
-| **Mit Beispieldaten ausprobieren** | Sie sich zuerst umsehen möchten. Das empfehlen wir. |
+| **Mit Beispieldaten ausprobieren** | Sie sich zuerst umsehen möchten. Die App legt dann immer ein Übungsunternehmen mit `TEST-`Nummern an. |
 | **Leer beginnen** | Sie alles selbst eingeben möchten. |
 | **Einrichtung eines anderen Unternehmens kopieren** | Sie schon ein Unternehmen in der App haben und ein zweites ähnliches möchten. Sie sehen diese Auswahl nur, wenn es ein anderes Unternehmen gibt. |
 

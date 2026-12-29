@@ -1,6 +1,6 @@
 # Die Werte für die Umsatzsteuer-Voranmeldung lesen
 
-Die meisten Unternehmen, die Umsatzsteuer berechnen, melden sie während des Jahres dem Finanzamt. Diese Meldung heißt Umsatzsteuer-Voranmeldung (UStVA). Die App rechnet Ihre Testbuchungen nach Zeilen dieses Vordrucks zusammen. Sie füllt den Vordruck nicht aus und sendet ihn nicht ab. Ihre Steuerberatung sagt Ihnen, ob Sie die Voranmeldung abgeben müssen und ob monatlich oder vierteljährlich.
+Die meisten Unternehmen, die Umsatzsteuer berechnen, melden sie während des Jahres dem Finanzamt. Diese Meldung heißt Umsatzsteuer-Voranmeldung (UStVA). Die App rechnet Ihre Buchungen nach Zeilen dieses Vordrucks zusammen. Sie füllt den Vordruck nicht aus und sendet ihn nicht ab. Ihre Steuerberatung sagt Ihnen, ob Sie die Voranmeldung abgeben müssen und ob monatlich oder vierteljährlich.
 
 Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
 

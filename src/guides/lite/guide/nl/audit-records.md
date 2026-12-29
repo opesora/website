@@ -105,7 +105,7 @@ De controle zegt niet of uw boekingen juist of volledig zijn.
 
 ## De bestanden aan uw adviseur geven
 
-Zeg erbij dat alle bestanden niet-beoordeelde concepten zijn uit een pilotversie met testgegevens. Vraag de adviseur om te controleren:
+Zeg erbij dat alle bestanden niet-beoordeelde concepten zijn. Vraag de adviseur om te controleren:
 
 - of de export in IDEA kan worden gelezen en of de tabellen voldoende zijn
 - of er offertes, orders of gegevens van de salarisadministratie bij moeten

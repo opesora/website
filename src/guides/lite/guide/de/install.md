@@ -1,6 +1,6 @@
 # Die App installieren und starten
 
-Desktop Lite ist eine kostenlose Pilotversion. Verwenden Sie nur Testdaten. Laden Sie die App auf der Desktop-Lite-Seite von opesora.com herunter.
+Desktop Lite ist kostenlos. Es ist eine frühe Version, und keine Steuerberatung hat sie geprüft. Lesen Sie, [was die App ist und was nicht](what-this-is.md), bevor Sie sie für Ihr Unternehmen verwenden. Laden Sie die App auf der Desktop-Lite-Seite von opesora.com herunter.
 
 ## Prüfen Sie Ihren Computer
 
@@ -15,7 +15,7 @@ Eine Version für macOS gibt es noch nicht.
 
 1. Schließen Sie Desktop Lite, falls eine ältere Version geöffnet ist.
 2. Starten Sie das heruntergeladene Installationsprogramm.
-3. Windows meldet möglicherweise, dass es den Herausgeber nicht kennt. Das ist zu erwarten, denn die Pilotversion hat nur eine Testsignatur. Machen Sie nur weiter, wenn die Datei von opesora.com stammt.
+3. Windows meldet möglicherweise, dass es den Herausgeber nicht kennt. Das ist zu erwarten, denn die App hat nur eine Testsignatur. Machen Sie nur weiter, wenn die Datei von opesora.com stammt.
 4. Lesen Sie die Lizenz und folgen Sie den Schritten des Installationsprogramms. Administratorrechte brauchen Sie nicht.
 
 Sie finden die App jetzt im Startmenü als „Opesora Desktop Lite“.

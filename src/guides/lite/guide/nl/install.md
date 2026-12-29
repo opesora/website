@@ -1,6 +1,6 @@
 # De app installeren en starten
 
-Desktop Lite is een gratis pilotversie. Gebruik de app alleen met testgegevens. U downloadt de app op de pagina van Desktop Lite op opesora.com.
+Desktop Lite is gratis. Het is een vroege versie en geen belastingadviseur heeft de app gecontroleerd. Lees [wat de app is en wat niet](what-this-is.md) voordat u de app voor uw bedrijf gebruikt. U downloadt de app op de pagina van Desktop Lite op opesora.com.
 
 ## Uw computer controleren
 
@@ -15,7 +15,7 @@ Er is nog geen versie voor macOS.
 
 1. Sluit Desktop Lite als er een oudere versie openstaat.
 2. Start het installatieprogramma dat u hebt gedownload.
-3. Windows meldt misschien dat de uitgever onbekend is. Dat klopt, want de pilot heeft alleen een testhandtekening. Ga alleen verder als het bestand van opesora.com komt.
+3. Windows meldt misschien dat de uitgever onbekend is. Dat klopt, want de app heeft alleen een testhandtekening. Ga alleen verder als het bestand van opesora.com komt.
 4. Lees de licentie en volg de stappen van het installatieprogramma. U hebt geen beheerdersrechten nodig.
 
 De app staat nu in het menu Start als ‘Opesora Desktop Lite’.

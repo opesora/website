@@ -2,7 +2,7 @@
 
 Jedes Angebot und jede Rechnung braucht einen Kunden, jede Eingangsrechnung einen Lieferanten. Geben Sie jeden nur einmal ein. Danach trägt die App Anschrift, Sprache und Zahlungsziel für Sie ein.
 
-Die Beispiele in diesem Teil stammen von Studio Atlas, einem Unternehmen, das mit [Beispieldaten](create-business.md#schritt-2-wählen-sie-wie-sie-beginnen) angelegt wurde. Es hat die Kunden Lindenhof Bakery, Northlight Studio und Atlas Cycles sowie die Lieferanten Cloudhaus Hosting und Paper & Co. Verwenden Sie erfundene Namen wie diese, nicht Ihre echten Kunden.
+Die Beispiele in diesem Teil stammen von Studio Atlas, einem Unternehmen, das mit [Beispieldaten](create-business.md#schritt-2-wählen-sie-wie-sie-beginnen) angelegt wurde. Es hat die Kunden Lindenhof Bakery, Northlight Studio und Atlas Cycles sowie die Lieferanten Cloudhaus Hosting und Paper & Co.
 
 ## Einen Kunden anlegen
 

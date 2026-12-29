@@ -2,7 +2,7 @@
 
 Every quote and invoice needs a customer, and every bill needs a supplier. Enter each of them once. The app then fills in the address, the language and the payment days for you.
 
-The examples in this part come from Studio Atlas, a business created with [sample data](create-business.md#step-2-choose-how-to-begin). It has the customers Lindenhof Bakery, Northlight Studio and Atlas Cycles, and the suppliers Cloudhaus Hosting and Paper & Co. Use invented names like these, not your real customers.
+The examples in this part come from Studio Atlas, a business created with [sample data](create-business.md#step-2-choose-how-to-begin). It has the customers Lindenhof Bakery, Northlight Studio and Atlas Cycles, and the suppliers Cloudhaus Hosting and Paper & Co.
 
 ## Add a customer
 

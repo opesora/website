@@ -2,7 +2,7 @@
 
 Eine Lieferantenrechnung ist eine Rechnung, die Ihnen jemand schickt. In der App heißt sie Eingangsrechnung. Wenn Sie sie eingeben, kennt die App Ihre Kosten, was Sie noch schulden und wann Sie zahlen müssen. Die App bezahlt nichts. Sie zahlen bei Ihrer Bank und erfassen die Zahlung danach hier.
 
-Ihre Einträge sind Testbuchungen. Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
+Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
 
 Es gibt zwei Formulare:
 
@@ -29,7 +29,7 @@ Cloudhaus Hosting berechnet für Dezember 100 € plus 19 % Steuer.
 
 12. Vergleichen Sie die Summe mit der Summe auf der Rechnung, hier 119,00 €. Klicken Sie dann auf **Testbuchung bestätigen**. Wenn sie abweicht, klicken Sie auf **Bearbeiten** und prüfen Sie Nettobetrag und Steuer.
 
-Die Rechnung bekommt eine eigene Nummer, zum Beispiel `TEST-BILL-00001`, und erscheint in der Liste. Von dort können Sie das Original jederzeit öffnen.
+Die Rechnung bekommt eine eigene Nummer, zum Beispiel `BILL-00001`, oder `TEST-BILL-00001` in einem Übungsunternehmen. Sie erscheint in der Liste. Von dort können Sie das Original jederzeit öffnen.
 
 Das Formular hat Platz für einen Betrag mit einem Steuersatz. Eine Rechnung mit zwei Steuersätzen passt nicht hinein. Öffnen Sie **Einfuhrumsatzsteuer und gemischte Nutzung** nur, wenn Sie Waren importieren oder etwas teilweise privat nutzen. Fragen Sie zu beidem Ihre Steuerberatung.
 

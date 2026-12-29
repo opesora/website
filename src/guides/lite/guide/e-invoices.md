@@ -2,7 +2,7 @@
 
 An e-invoice (E-Rechnung) holds the data of an invoice in a form that a program can read. In Germany there are two common kinds. *XRechnung* is a data file in the format XML. *ZUGFeRD* is a PDF that you can read, with the same data inside. An ordinary PDF is not an e-invoice.
 
-The app can check an e-invoice from a supplier. It can also write one for your own test invoice. Ask your adviser when you must send or accept e-invoices.
+The app can check an e-invoice from a supplier. It can also write one for your own invoice. Ask your adviser when you must send or accept e-invoices.
 
 No tax adviser has reviewed this function. The app sends nothing to an authority. It does not send invoices to customers either.
 
@@ -21,7 +21,7 @@ Add the supplier to the [directory](customers-suppliers.md) first, with the VAT 
 
 In **VAT breakdown**, the last column shows the tax. `S` means a sale with normal or reduced tax. `C62` is the code for *piece*.
 
-The app keeps the file exactly as you received it. Find it with the [bill](bills.md). A pilot must not hold your only copy, so keep the original outside the app as well.
+The app keeps the file exactly as you received it. Find it with the [bill](bills.md). Keep the original outside the app as well, so that you never depend on one copy.
 
 If there is an error, do not type the bill in by hand to get around it. Ask the supplier for a corrected file.
 
@@ -41,12 +41,12 @@ The app checks required details, sums and tax. The screen says *core rules check
 The business must be in Germany. The app writes an e-invoice only if all details are there when you issue the test invoice.
 
 1. Open **Settings → Country readiness** and press **Set number series**.
-2. Enter a **Prefix** for **Invoices** and another one for **Credit notes and cancellations**, for example `RE-2026-` and `GS-2026-`. Press **Save**. Test invoices still get `TEST-` numbers.
+2. Your own business already has its number series. For a practice business, enter a **Prefix** for **Invoices** and another one for **Credit notes and cancellations**, for example `RE-2026-` and `GS-2026-`, and press **Save**. Its invoices still get `TEST-` numbers.
 3. Open **Settings → Corporate design**. Enter address and tax number or VAT ID. Under **Details for e-invoices**, enter contact, phone, email and IBAN. Press **Save**.
 4. Go back to **Country readiness**. Complete everything under **Still missing**.
 5. In the [directory](customers-suppliers.md), give the customer an address, a country and a contact with an email address. Under **Form of invoice**, choose what the customer wants.
 
-After this, the app checks each invoice before it issues it. If a required detail such as an address is missing, it names the detail and does not issue the invoice. If only a detail for the e-invoice is missing, such as the phone number or the IBAN, it issues the invoice without an e-invoice.
+After this, the app checks each invoice before it issues it. If a required detail such as an address is missing, it names the detail and does not issue the invoice. If only a detail for the e-invoice is missing, such as the phone number or the IBAN, it issues the invoice without an e-invoice. In your own business it then refuses the invoice instead and names the detail, because the file cannot be added later. No number is used. For a customer marked as private, the app does not ask for these e-invoice details.
 
 A public customer can have an **E-invoice routing ID (Leitweg-ID)**. Enter it with the customer.
 
@@ -81,7 +81,7 @@ For your adviser.
 Both hold the same data:
 
 - number, date, due date, and the type: 380 for an invoice, 381 for a credit note or cancellation
-- the note `TEST ONLY. Keine echte Rechnung. Keine Zahlung.` (no real invoice, no payment)
+- only in a practice business: the note `TEST ONLY. Keine echte Rechnung. Keine Zahlung.` (no real invoice, no payment)
 - the reference that you entered when you issued the invoice, or the routing ID
 - name, address, tax ID and contact of the seller, and name, address and email of the buyer
 - lines with quantity, unit, price and tax rate
@@ -97,7 +97,7 @@ Under **Import e-invoice**, choose your own XML file. The app shows its content.
 
 ## Hand the files to your adviser
 
-Say that these are test files from a pilot. Ask the adviser to check the tax notes on sales without tax, the type of credit notes, and how you have to keep received e-invoices.
+Say that nobody has reviewed these files. Ask the adviser to check the tax notes on sales without tax, the type of credit notes, and how you have to keep received e-invoices.
 
 ## Known limits
 

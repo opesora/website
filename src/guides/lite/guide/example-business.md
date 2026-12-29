@@ -11,7 +11,7 @@ The example is smaller than a business that you create yourself. It has no invoi
 
 The example always opens in English. You can change that under **Settings → Language and formats**, in the field **UI**.
 
-A yellow line at the top says that this is demo data. Leave the button **Use for real business** alone. You cannot undo it.
+A yellow line at the top says that this is demo data. The button **Set up your own business** there opens the [guided setup](create-business.md). The example business stays as it is.
 
 ## Take parts out of stock
 

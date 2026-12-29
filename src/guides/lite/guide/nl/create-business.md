@@ -1,12 +1,12 @@
 # Uw bedrijf aanmaken
 
-De installatiehulp heeft drie stappen en duurt een paar minuten. Gebruik verzonnen gegevens, want de app is [een pilotversie](what-this-is.md).
+De installatiehulp heeft drie stappen en duurt een paar minuten. Lees eerst [wat de app is en wat niet](what-this-is.md).
 
 Ziet u het startscherm, dan staat de installatiehulp al open. Hebt u al een bedrijf, doe dan dit:
 
 1. Klik linksboven op de naam van uw bedrijf.
 2. Klik op **Nieuw bedrijf**.
-3. Klik op **Installatiehulp starten**. Vul het formulier daaronder niet in. Dat formulier maakt een kleine voorbeeldwerkplaats met één werkorder.
+3. Klik op **Installatiehulp starten**. Het formulier daaronder, **Oefenbedrijf**, is alleen om te oefenen.
 
 ## Stap 1: Beschrijf uw bedrijf
 
@@ -16,8 +16,10 @@ Ziet u het startscherm, dan staat de installatiehulp al open. Hebt u al een bedr
 2. Kies de **Taal**.
 3. Kies het **Vestigingsland**. U mag dit leeg laten. Kiest u Duitsland, dan voegt de app de gebruikelijke Duitse btw-codes toe. Geen belastingadviseur heeft deze codes gecontroleerd.
 4. Alleen voor Duitsland: kies het **Rekeningschema**. Dat is de lijst met rekeningen achter uw boekhouding. Weet u niet welk schema u nodig hebt, laat dan **Later beslissen** staan.
-5. Vink onder **Modules** aan wat u in het menu wilt zien. U kunt dit [later wijzigen](find-your-way.md#alleen-tonen-wat-u-nodig-hebt).
-6. Klik op **Doorgaan**.
+5. Laat onder **Waarvoor gaat u het gebruiken?** voor echt werk **Mijn eigen bedrijf, met mijn eigen factuurnummers** staan. Kies **Om te oefenen. Documenten krijgen TEST-nummers.** als u alleen iets wilt uitproberen. Na de eerste boeking kunt u een bedrijf niet meer omzetten.
+6. Vul voor uw eigen bedrijf een **Voorvoegsel** en het volgende nummer in voor facturen en voor creditnota’s. Schrijft u al facturen, ga dan verder met uw volgende nummer, bijvoorbeeld `RE-` en `41`. De nummers volgen elkaar daarna zonder gaten op.
+7. Vink onder **Modules** aan wat u in het menu wilt zien. U kunt dit [later wijzigen](find-your-way.md#alleen-tonen-wat-u-nodig-hebt).
+8. Klik op **Doorgaan**.
 
 U kunt de **AI-werkbank** uit laten staan. Die werkt niet in een bedrijf dat u zelf aanmaakt, alleen in het voorbeeldbedrijf.
 
@@ -29,7 +31,7 @@ U kunt de **AI-werkbank** uit laten staan. Die werkt niet in een bedrijf dat u z
 | --- | --- |
 | **Eén Excel-bestand invullen** | U een lijst met klanten, leveranciers, diensten en saldi wilt invoeren. |
 | **Eerste gegevens invoeren** | U met één klant en één dienst wilt beginnen. |
-| **Proberen met voorbeeldgegevens** | U eerst wilt rondkijken. Dit raden wij aan. |
+| **Proberen met voorbeeldgegevens** | U eerst wilt rondkijken. De app maakt dan altijd een oefenbedrijf met `TEST-`-nummers. |
 | **Leeg beginnen** | U alles zelf wilt toevoegen. |
 | **Instellingen van een ander bedrijf kopiëren** | U al een bedrijf in de app hebt en er nog zo een wilt. U ziet deze keuze alleen als u al een ander bedrijf hebt. |
 

@@ -36,7 +36,7 @@ export default {
     lead: 'Stap voor stap, met afbeeldingen van de echte schermen. U hoeft niet te kunnen programmeren.',
     cta: 'Alle hoofdstukken bekijken',
     press: 'Van de installatie van Press tot uw eerste bericht, thema’s, nieuwsbrief en back-ups. Beschikbaar in het Engels, Duits, Oekraïens en Nederlands.',
-    lite: 'Van de installatie van de pilot tot offertes, facturen, bank, boekhouding en de Duitse rapporten.',
+    lite: 'Van de installatie van het programma tot offertes, facturen, bank, boekhouding en de Duitse rapporten.',
   },
 
   home: {
@@ -67,8 +67,8 @@ export default {
     statusLead: 'Geen van beide heeft versie 1.0 bereikt. Dit kunt u er vandaag van verwachten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Versie', 'Bèta 0.11', 'Pilot 0.1.16'],
-      ['Geschikt voor', 'Blogs en bedrijfssites', 'Uitproberen met testgegevens'],
+      ['Versie', 'Bèta 0.11', 'Vroege versie 0.1.17'],
+      ['Geschikt voor', 'Blogs en bedrijfssites', 'Offertes, facturen en boekhouding van een klein bedrijf'],
       ['Draait op', 'Windows en Linux, 64-bits', 'Windows en Linux, 64-bits'],
       ['Programmatalen', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
       ['Handleiding', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
@@ -168,11 +168,11 @@ export default {
 
   lite: {
     title: 'Opesora Desktop Lite | Offertes, facturen en boekhouding op uw eigen pc',
-    description: 'Gratis software voor kleine bedrijven, voor Windows en Linux. Offertes, facturen, inkoop, projecten, voorraad en boekhouding, offline en zonder account. Nu nog een pilot voor testgegevens.',
+    description: 'Gratis software voor kleine bedrijven, voor Windows en Linux. Offertes, facturen, inkoop, projecten, voorraad en boekhouding, offline en zonder account. Een vroege versie die geen belastingadviseur heeft beoordeeld.',
     h1: 'Offertes, facturen en boekhouding op uw eigen pc.',
     lead: 'Desktop Lite is gratis software voor dienstverleners, werkplaatsen en kleine handelaren. Het werkt offline en u hebt geen account nodig.',
     cta: 'Bekijk de rondleiding',
-    facts: 'Pilot 0.1.16 · Windows en Linux, 64-bits · Freeware · Engels, Duits, Oekraïens, Nederlands',
+    facts: 'Vroege versie 0.1.17 · Windows en Linux, 64-bits · Freeware · Engels, Duits, Oekraïens, Nederlands',
     heroAlt: 'Startpagina van Desktop Lite voor het voorbeeldbedrijf ‘Studio Lindenhof’ met saldo, achterstallige facturen en winst',
 
     tourTitle: 'Eén werkdag, één programma',
@@ -192,13 +192,13 @@ export default {
       ['Rekeningschema', 'SKR03 of SKR04, balans en winst-en-verliesrekening in de Duitse indeling'],
       ['Btw', 'Cijfers voor de periodieke btw-aangifte, opgaaf van EU-leveringen (ICP), éénloketsysteem (OSS), vrijstelling voor kleine ondernemingen, btw volgens het kasstelsel'],
       ['Jaarafsluiting', 'Vaste activa, overlopende posten, winstbepaling op kasbasis (EÜR) en een E-Bilanz-bestand'],
-      ['E-facturen', 'XRechnung en ZUGFeRD inlezen, en beide aanmaken in de testprocedure'],
+      ['E-facturen', 'XRechnung en ZUGFeRD inlezen, en beide aanmaken'],
       ['Overdracht', 'DATEV-boekingsbestand en een zipbestand voor de accountant'],
       ['Belastingcontrole', 'Gegevensexport met index.xml, procedurebeschrijving en integriteitscontrole'],
     ],
 
     countriesTitle: 'Concepten voor nog drie landen',
-    countriesText: 'Als u een bedrijf aanmaakt, kunt u ook een van deze landen kiezen. Het zijn niet-beoordeelde concepten voor testgegevens. De Duitse rapporten hierboven horen er niet bij.',
+    countriesText: 'Als u een bedrijf aanmaakt, kunt u ook een van deze landen kiezen. Het zijn concepten die niemand heeft beoordeeld. Facturen zijn daar alleen pdf-bestanden, geen e-facturen. De Duitse rapporten hierboven horen er niet bij.',
     countries: [
       ['Verenigd Koninkrijk', 'Eenmanszaak (sole trader), in ponden, met een boekjaar dat op 5 april eindigt'],
       ['Nederland', 'Eenmanszaak, in euro’s'],
@@ -206,8 +206,8 @@ export default {
       ['Ramingen voor 2027', 'Concepten voor salarisadministratie en btw, voor bepaalde gevallen in alle vier de landen. Voor Duitsland omvat de salarisberekening alleen de pensioenpremie.'],
     ],
 
-    downloadTitle: 'De pilot downloaden',
-    downloadText: 'Gebruik de pilot alleen met testgegevens. Geen belastingadviseur heeft het programma beoordeeld, en echte factuurnummers zijn geblokkeerd.',
+    downloadTitle: 'Desktop Lite downloaden',
+    downloadText: 'U kunt het voor uw eigen bedrijf gebruiken, met uw eigen gegevens en factuurnummers. Geen belastingadviseur heeft het programma beoordeeld. U bent zelf verantwoordelijk voor uw facturen, administratie en belastingaangiften. Laat uw eerste facturen controleren en maak vaak een back-up.',
     systems: {
       windows: ['Windows', 'Windows 10 of 11, 64-bits', 'Het programma heeft alleen een testhandtekening. Windows waarschuwt daarom dat de uitgever onbekend is. Kies ‘Meer informatie’ en ‘Toch uitvoeren’ als het bestand van deze pagina komt.'],
       linux: ['Linux', '64-bits pc, bijvoorbeeld met Ubuntu 22.04, Debian 12, Fedora 42 of nieuwer', 'Desktop Lite beschermt sleutels en herstelpunten met de sleutelbos van uw bureaubladomgeving, zoals GNOME Keyring of KWallet. Deelnemen aan een Team kan op Linux nog niet.'],
@@ -222,7 +222,7 @@ export default {
     data: [
       ['Op uw pc', 'Elk bedrijf heeft een eigen database. Het programma werkt zonder internetverbinding en stuurt ons geen bedrijfsgegevens.'],
       ['In uw back-up', 'Lokale herstelpunten worden automatisch gemaakt. Voor een tweede kopie exporteert u een versleutelde back-up naar een andere schijf.'],
-      ['Op kantoor, als u dat wilt', 'Met de Team Host werken meerdere mensen via het kantoornetwerk in hetzelfde bedrijf. Eén pc of Linux-computer is de host. De anderen hebben de Windows-versie nodig. Ook dit onderdeel is nog een proef.'],
+      ['Op kantoor, als u dat wilt', 'Met de Team Host werken meerdere mensen via het kantoornetwerk in hetzelfde bedrijf. Eén pc of Linux-computer is de host. De anderen hebben de Windows-versie nodig. Dit onderdeel is nog een proef.'],
     ],
     dataNote: 'De database op de pc zelf is niet versleuteld. Beveilig uw gebruikersaccount en zet schijfversleuteling aan.',
 
@@ -230,21 +230,22 @@ export default {
     aiText: 'Alle taken werken zonder AI. In het demobedrijf kunt u een lokaal model via Ollama, uw eigen API-sleutel of een MCP-assistent verbinden. Die stelt bijvoorbeeld een offerte op, en u beslist of u die opslaat. Met echte bedrijfsgegevens blijft de verbinding voorlopig geblokkeerd.',
 
     guideTitle: 'Lees de handleiding',
-    guideText: 'Stap voor stap: de pilot installeren, een offerte en een factuur schrijven, bankbetalingen afstemmen en de maand afsluiten.',
+    guideText: 'Stap voor stap: het programma installeren, een offerte en een factuur schrijven, bankbetalingen afstemmen en de maand afsluiten.',
     guideCta: 'Handleiding Desktop Lite openen',
-    guideNote: 'Desktop Lite is een pilot. Gebruik alleen testgegevens. Geen belastingadviseur heeft het programma gecontroleerd.',
+    guideNote: 'Desktop Lite is een vroege versie. Geen belastingadviseur heeft het programma beoordeeld. U bent zelf verantwoordelijk voor uw facturen, administratie en belastingaangiften.',
     guideMore: 'Aan meer hoofdstukken wordt gewerkt.',
     // Names of the English chapters that these pages link to.
     chapters: {
       'what-this-is': 'Wat Desktop Lite wel en niet is', install: 'Installeren en starten', 'create-business': 'Een bedrijf aanmaken', 'example-business': 'Het voorbeeldbedrijf uitproberen',
-      quotes: 'Offertes en orders', invoices: 'Een testfactuur schrijven en corrigeren', reminders: 'Openstaande facturen en herinneringen', projects: 'Projecten, taken en uren',
+      quotes: 'Offertes en orders', invoices: 'Een factuur schrijven en corrigeren', reminders: 'Openstaande facturen en herinneringen', projects: 'Projecten, taken en uren',
       bills: 'Inkoopfacturen en kosten', 'e-invoices': 'E-facturen', bank: 'Bankafschriften en betalingen afstemmen', 'month-end': 'De maand afsluiten', reports: 'Rapporten lezen',
-      stock: 'Voorraad en bestellingen', 'job-cards': 'Werkbonnen', people: 'Personeel', 'germany-status': 'Wat voor Duitsland is vrijgegeven', 'vat-return': 'Cijfers voor de btw-aangifte',
+      stock: 'Voorraad en bestellingen', 'job-cards': 'Werkbonnen', people: 'Personeel', 'germany-status': 'Zien wat voor Duitsland is beoordeeld', 'vat-return': 'Cijfers voor de btw-aangifte',
       datev: 'DATEV-export', 'e-bilanz': 'E-Bilanz', 'where-data-lives': 'Waar uw gegevens staan', 'backup-restore': 'Back-ups maken en herstellen', 'ai-workbench': 'De AI-werkbank',
     },
     faqTitle: 'Vragen',
     faq: [
-      ['Kan ik er echte facturen mee versturen?', 'Nog niet. De hele procedure is aanwezig en u kunt ermee oefenen met TEST-nummers. Echte nummers zijn geblokkeerd totdat de beoordeling is afgerond.'],
+      ['Kan ik er echte facturen mee versturen?', 'Ja. Maak uw eigen bedrijf aan en ga verder met uw volgende factuurnummer. Geen belastingadviseur heeft het programma beoordeeld, dus laat uw eerste facturen controleren. Een oefenbedrijf gebruikt TEST-nummers en raakt nooit vermengd met echte gegevens.'],
+      ['Kan ik mijn gegevens invoeren en weer meenemen?', 'Ja. Klanten, leveranciers, diensten, openstaande posten en beginsaldi haalt u uit Excel, met een voorbeeld vooraf. U kunt altijd alles opslaan als tabellen en originele bestanden, een versleutelde back-up maken of een bedrijf van de computer verwijderen. Eerdere facturen uit andere programma’s kunt u niet importeren.'],
       ['Is het echt gratis?', 'Ja. Desktop Lite is freeware, ook voor zakelijk gebruik. Het is geen open source. Als u met uw eigen sleutel een AI-aanbieder verbindt, kan die aanbieder u kosten in rekening brengen.'],
       ['Dient het programma mijn btw-aangifte in?', 'Nee. Het berekent de cijfers. U of uw belastingadviseur dient ze in.'],
       ['Maakt het verbinding met internet?', 'Met ons alleen als u dat wilt: om ons te schrijven of naar updates te zoeken. Automatische probleemrapporten en de dagelijkse updatecontrole staan uit totdat u ze aanzet. Wisselkoersen haalt het programma op bij de Europese Centrale Bank als u op de knop drukt.'],

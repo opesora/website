@@ -4,7 +4,7 @@ Uw bank laat zien wat er echt met uw geld is gebeurd. Uw boekhouding laat zien w
 
 De app maakt geen verbinding met uw bank. U slaat bij uw bank een bestand op en importeert het hier.
 
-Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie. Gebruik een verzonnen afschrift, niet uw echte.
+Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
 
 ## Zo werkt het
 

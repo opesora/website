@@ -1,10 +1,10 @@
 # Handleiding voor Desktop Lite
 
-Desktop Lite is een pilotversie. Gebruik alleen testgegevens. Geen belastingadviseur heeft de app gecontroleerd en de app verstuurt niets naar een instantie. Begin met [Wat Desktop Lite is en wat niet](what-this-is.md).
+Geen belastingadviseur heeft Desktop Lite gecontroleerd en de app verstuurt niets naar een instantie. U bent verantwoordelijk voor uw facturen, administratie en belastingaangiften. Begin met [Wat Desktop Lite is en wat niet](what-this-is.md).
 
 ## Aan de slag
 
-- [Wat Desktop Lite is en wat niet](what-this-is.md): Wat de app nu kan, waarvoor u de app niet mag gebruiken en wie uw gegevens kan zien.
+- [Wat Desktop Lite is en wat niet](what-this-is.md): Wat de app nu kan, wat u moet weten voordat u erop vertrouwt en wie uw gegevens kan zien.
 - [De app installeren en starten](install.md): Wat uw computer nodig heeft, hoe u de app installeert en wat u als eerste ziet.
 - [Uw bedrijf aanmaken](create-business.md): De installatiehulp, stap voor stap.
 - [Het voorbeeldbedrijf uitproberen](example-business.md): Een kleine werkplaats met verzonnen gegevens, waarin u niets kapot kunt maken.
@@ -17,7 +17,7 @@ Desktop Lite is een pilotversie. Gebruik alleen testgegevens. Geen belastingadvi
 - [Diensten en producten bijhouden](items.md): Toevoegen wat u verkoopt, met eenheid, prijs, categorie en btw.
 - [Uw documenten instellen](document-setup.md): Uw logo en bedrijfsgegevens, extra velden en de stappen die een document moet doorlopen.
 - [Een offerte schrijven en er een order van maken](quotes.md): Van de eerste prijs tot een geaccepteerde order.
-- [Een testfactuur schrijven en corrigeren](invoices.md): Een testfactuur uitreiken, de pdf maken en de factuur crediteren of annuleren.
+- [Een factuur schrijven en corrigeren](invoices.md): Een factuur uitreiken, de pdf maken en de factuur crediteren of annuleren.
 - [Zien wie u geld schuldig is en een herinnering sturen](reminders.md): Klantsaldi, achterstallige facturen en betalingsherinneringen.
 - [Inkoopfacturen en uitgaven vastleggen](bills.md): Facturen van leveranciers en betaalde uitgaven invoeren, het origineel bijvoegen en zien wat u moet betalen.
 - [Een bankafschrift importeren en betalingen koppelen](bank.md): Bankregels inlezen en elke regel verbinden met een factuur of een uitgave.
@@ -43,7 +43,7 @@ Desktop Lite is een pilotversie. Gebruik alleen testgegevens. Geen belastingadvi
 
 ## Duitsland
 
-- [Zien wat voor Duitsland is vrijgegeven](germany-status.md): Wat de vrijgavecontrole zegt en waarom echte facturen, boeken en aangiften geblokkeerd zijn.
+- [Zien wat voor Duitsland is beoordeeld](germany-status.md): Wat nog niemand heeft beoordeeld en wat de Duitse functies kunnen.
 - [De cijfers voor de btw-aangifte lezen](vat-return.md): Cijfers per regel van het Duitse formulier. De app verstuurt ze niet.
 - [De opgaaf van EU-leveringen voorbereiden](eu-sales-list.md): Verkopen aan bedrijven in andere EU-landen.
 - [De OSS-aangifte voorbereiden](one-stop-shop.md): Verkopen aan consumenten in andere EU-landen.

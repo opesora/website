@@ -51,15 +51,14 @@ Jedes Unternehmen steht für sich und hat eigene Kunden, Dokumente und Bücher. 
 
 ## Ein Unternehmen löschen
 
-Sie können ein Unternehmen löschen, das gerade nicht geöffnet ist. *Das lässt sich nicht rückgängig machen*, und auch die Wiederherstellungspunkte dieses Unternehmens werden gelöscht.
+Sie können jedes Unternehmen löschen, auch das geöffnete. Die App entfernt seine Bücher, Entwürfe, gespeicherten Originale, Wiederherstellungspunkte und gespeicherten Assistentenschlüssel von diesem Computer. *Das lässt sich nicht rückgängig machen.*
 
-1. [Speichern Sie eine Sicherung](backup-restore.md), wenn Sie die Daten vielleicht noch brauchen.
-2. Öffnen Sie ein anderes Unternehmen, damit das zu löschende nicht **Aktiv** ist.
-3. Klicken Sie daneben auf **Unternehmen löschen**.
-4. Wenn die App meldet, dass die Bücher noch in der Aufbewahrungsfrist liegen, geben Sie einen Grund ein. Die Aufbewahrungsfrist ist die Zahl der Jahre, für die ein Unternehmen seine Bücher aufheben muss.
-5. Geben Sie den Namen des Unternehmens ein und klicken Sie auf die Schaltfläche ganz unten.
+1. Klicken Sie neben dem Unternehmen auf **Unternehmen löschen**.
+2. Klicken Sie zuerst auf **Alles als Dateien speichern** und auf **Unternehmen sichern**. Öffnen Sie das Unternehmen dafür, falls es nicht geöffnet ist. Lesen Sie [Ihre Daten mitnehmen](backup-restore.md#ihre-daten-mitnehmen).
+3. Wenn die App meldet, dass die Bücher noch in der Aufbewahrungsfrist liegen, geben Sie einen Grund ein. Die Aufbewahrungsfrist ist die Zahl der Jahre, für die ein Unternehmen seine Bücher aufheben muss. Das Löschen beendet diese Pflicht nicht.
+4. Geben Sie den Namen des Unternehmens ein und klicken Sie auf die Schaltfläche ganz unten.
 
-**Gelöschte Unternehmen** zeigt später den Namen, das Datum und Ihren Grund. Sicherungsdateien, die Sie an einem anderen Ort gespeichert haben, werden nicht gelöscht.
+**Gelöschte Unternehmen** zeigt später den Namen, das Datum und Ihren Grund. Dateien und Sicherungen, die Sie an einem anderen Ort gespeichert haben, bleiben. Wenn Sie Ihr letztes Unternehmen löschen, erscheint wieder der Startbildschirm, und Sie können mit einem leeren neu beginnen.
 
 ## Wenn Sie die App entfernen
 

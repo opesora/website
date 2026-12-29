@@ -71,7 +71,7 @@ There is no proposal, and the tax is 0%, if the customer or supplier is in anoth
 
 Here are two entries that you can try in a German business:
 
-1. Issue a test invoice of €1,000 with UST19, dated 10 November 2026. The app adds €190. The customer owes €1,190. See [Write and correct a test invoice](invoices.md).
+1. Issue a test invoice of €1,000 with UST19, dated 10 November 2026. The app adds €190. The customer owes €1,190. See [Write and correct an invoice](invoices.md).
 2. Record a supplier bill of €100 with UST19, dated 12 November 2026. The tax is €19, and you owe €119. See [Record supplier bills and expenses](bills.md).
 
 ## Read the VAT report

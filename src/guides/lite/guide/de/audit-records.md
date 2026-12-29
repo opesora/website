@@ -105,7 +105,7 @@ Die Prüfung sagt nicht, ob Ihre Buchungen richtig oder vollständig sind.
 
 ## Die Dateien Ihrer Steuerberatung übergeben
 
-Sagen Sie, dass alle Dateien ungeprüfte Entwürfe aus einer Pilotversion mit Testdaten sind. Bitten Sie die Steuerberatung zu prüfen:
+Sagen Sie, dass alle Dateien ungeprüfte Entwürfe sind. Bitten Sie die Steuerberatung zu prüfen:
 
 - ob sich der Export in IDEA lesen lässt und ob die Tabellen genügen
 - ob Angebote, Aufträge oder Lohnunterlagen hinzugefügt werden müssen

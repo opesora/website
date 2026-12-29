@@ -71,7 +71,7 @@ In twee gevallen is er geen voorstel en is de btw 0%. Het eerste: de klant of le
 
 Deze twee boekingen kunt u uitproberen in een Duits bedrijf:
 
-1. Reik een testfactuur van € 1.000 uit met UST19 en datum 10 november 2026. De app telt er € 190 bij op. De klant is u € 1.190 schuldig. Zie [Een testfactuur schrijven en corrigeren](invoices.md).
+1. Reik een testfactuur van € 1.000 uit met UST19 en datum 10 november 2026. De app telt er € 190 bij op. De klant is u € 1.190 schuldig. Zie [Een factuur schrijven en corrigeren](invoices.md).
 2. Leg een inkoopfactuur van € 100 vast met UST19 en datum 12 november 2026. De btw is € 19 en u moet € 119 betalen. Zie [Inkoopfacturen en uitgaven vastleggen](bills.md).
 
 ## Het btw-rapport lezen

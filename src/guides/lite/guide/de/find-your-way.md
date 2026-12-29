@@ -34,7 +34,7 @@ In einem kleinen Fenster ist das Menü ausgeblendet. Klicken Sie oben links auf 
 - **Erlöse**, **Aufwendungen** und **Gewinn** im laufenden Jahr bis heute. Aufwendungen sind Ihre Kosten.
 - **Umsatzsteuer laut Buchhaltung**: der heutige Saldo Ihrer Umsatzsteuerkonten. Das ist keine Steuererklärung.
 
-Die Zeile **Testbuch · Keine echte Abrechnung** erinnert Sie daran, dass das Unternehmen zum Testen da ist.
+Die Zeile **Testbuch · Nummern mit TEST** erinnert Sie daran, dass ein Unternehmen nur zum Üben da ist. Bei Ihrem eigenen Unternehmen steht dort **Nicht steuerlich geprüft**.
 
 ## Ein Dokument finden
 

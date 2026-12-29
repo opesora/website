@@ -2,7 +2,7 @@
 
 A bill is an invoice that somebody sends to you. When you enter it, the app knows your costs, what you still owe, and when you must pay. The app does not pay anything. You pay at your bank and then record the payment here.
 
-Your records are test entries. No tax adviser has reviewed this function. The app sends nothing to an authority.
+No tax adviser has reviewed this function. The app sends nothing to an authority.
 
 There are two forms:
 
@@ -29,7 +29,7 @@ Cloudhaus Hosting charges €100 plus 19% tax for December.
 
 12. Compare the total with the total on the bill, here €119.00. Then press **Confirm test entry**. If it is different, press **Edit** and check the net amount and the tax.
 
-The bill gets a number of its own, such as `TEST-BILL-00001`, and appears in the list. You can open the original from the bill at any time.
+The bill gets a number of its own, such as `BILL-00001`, or `TEST-BILL-00001` in a practice business. It appears in the list. You can open the original from the bill at any time.
 
 The form holds one amount with one tax rate. A bill with two rates does not fit into it. Open **Import VAT and mixed use** only if you import goods or use something partly in private. Ask your adviser about both.
 

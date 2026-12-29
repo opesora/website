@@ -36,7 +36,7 @@ export default {
     lead: 'Step by step, with pictures of the real screens. You do not need to know how to program.',
     cta: 'See all chapters',
     press: 'From installing Press to your first post, themes, newsletter and backups. Available in English, German, Ukrainian and Dutch.',
-    lite: 'From installing the pilot to quotes, invoices, bank, books and the German reports.',
+    lite: 'From installing the program to quotes, invoices, bank, books and the German reports.',
   },
 
   home: {
@@ -67,8 +67,8 @@ export default {
     statusLead: 'Neither has reached version 1.0. This is what you can expect from each today.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
-      ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
+      ['Version', 'Beta 0.11', 'Early version 0.1.17'],
+      ['Use it for', 'Blogs and company sites', 'Quotes, invoices and books of a small business'],
       ['Runs on', 'Windows and Linux, 64 bit', 'Windows and Linux, 64 bit'],
       ['Program languages', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
       ['User guide', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
@@ -168,11 +168,11 @@ export default {
 
   lite: {
     title: 'Opesora Desktop Lite | Quotes, invoices and books on your own PC',
-    description: 'Free software for small businesses, for Windows and Linux. Quotes, invoices, purchases, projects, stock and accounting, offline and without an account. Currently a pilot for test data.',
+    description: 'Free software for small businesses, for Windows and Linux. Quotes, invoices, purchases, projects, stock and accounting, offline and without an account. An early version that no tax adviser has reviewed.',
     h1: 'Quotes, invoices and books on your own PC.',
     lead: 'Desktop Lite is free software for service businesses, workshops and small traders. It works offline and needs no account.',
     cta: 'Take the tour',
-    facts: 'Pilot 0.1.16 · Windows and Linux, 64 bit · Freeware · English, German, Ukrainian, Dutch',
+    facts: 'Early version 0.1.17 · Windows and Linux, 64 bit · Freeware · English, German, Ukrainian, Dutch',
     heroAlt: 'Desktop Lite start page of the sample business “Studio Lindenhof” with cash, overdue invoices and profit',
 
     tourTitle: 'One working day, one program',
@@ -192,13 +192,13 @@ export default {
       ['Chart of accounts', 'SKR03 or SKR04, balance sheet and profit and loss in the German layout'],
       ['VAT', 'Figures for the advance return, EU sales list, one-stop shop, small-business exemption, tax due on payment'],
       ['Year-end', 'Fixed assets, accruals, cash-basis statement (EÜR) and an E-Bilanz file'],
-      ['E-invoices', 'Read XRechnung and ZUGFeRD, and create both in the test flow'],
+      ['E-invoices', 'Read XRechnung and ZUGFeRD, and create both'],
       ['Handover', 'DATEV posting batch and a ZIP for the accountant'],
       ['Tax audit', 'Data export with index.xml, procedure documentation and integrity check'],
     ],
 
     countriesTitle: 'Drafts for three more countries',
-    countriesText: 'When you create a business, you can also choose one of these. They are unreviewed drafts for test data. The German reports above are not part of them.',
+    countriesText: 'When you create a business, you can also choose one of these. They are drafts that nobody has reviewed. Their invoices are PDF files only, without an e-invoice. The German reports above are not part of them.',
     countries: [
       ['United Kingdom', 'Sole trader, in pounds, with the year ending on 5 April'],
       ['Netherlands', 'Eenmanszaak, in euros'],
@@ -206,8 +206,8 @@ export default {
       ['Estimates for 2027', 'Payroll and VAT drafts for selected cases in all four countries. For Germany, payroll covers only the pension contribution.'],
     ],
 
-    downloadTitle: 'Download the pilot',
-    downloadText: 'Use it with test data only. No tax adviser has reviewed it, and real invoice numbers are locked.',
+    downloadTitle: 'Download Desktop Lite',
+    downloadText: 'You can use it for your own business, with your own data and invoice numbers. No tax adviser has reviewed it, so you are responsible for your invoices, books and tax returns. Show your first invoices to an adviser and save backups often.',
     systems: {
       windows: ['Windows', '64-bit Windows 10 or 11', 'The program has only a test signature, so Windows warns that it does not know the publisher. Choose “More info” and “Run anyway” if the file came from this page.'],
       linux: ['Linux', '64-bit PC, for example Ubuntu 22.04, Debian 12, Fedora 42 or newer', 'Desktop Lite protects keys and restore points with the keyring of your desktop, such as GNOME Keyring or KWallet. Joining a Team is not possible on Linux yet.'],
@@ -222,7 +222,7 @@ export default {
     data: [
       ['On your PC', 'Each business has its own database. The program runs without an internet connection and sends us no business data.'],
       ['In your backup', 'Local restore points are made automatically. For a second copy, export an encrypted backup to another drive.'],
-      ['In your office, if you want', 'With the Team Host, several people share a business over the office network. One PC or Linux machine acts as the host. The others need the Windows version. This part is a trial, too.'],
+      ['In your office, if you want', 'With the Team Host, several people share a business over the office network. One PC or Linux machine acts as the host. The others need the Windows version. This part is still a trial.'],
     ],
     dataNote: 'The database on the PC itself is not encrypted. Protect your user account and turn on drive encryption.',
 
@@ -230,13 +230,14 @@ export default {
     aiText: 'Every task works without it. In the demo business you can connect a local model through Ollama, your own API key or an MCP assistant. It drafts a quote, for example, and you decide whether to save it. With real business data the connection stays blocked for now.',
 
     guideTitle: 'Read the user guide',
-    guideText: 'How to install the pilot, write a quote and an invoice, match the bank and close the month, step by step.',
+    guideText: 'How to install the program, write a quote and an invoice, match the bank and close the month, step by step.',
     guideCta: 'Open the Desktop Lite guide',
-    guideNote: 'Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed it.',
+    guideNote: 'Desktop Lite is an early version. No tax adviser has reviewed it. You are responsible for your invoices, books and tax returns.',
     guideMore: 'More chapters are being written.',
     faqTitle: 'Questions',
     faq: [
-      ['Can I send real invoices with it?', 'Not yet. The complete flow is there and you can practise it with TEST numbers. Real numbers are locked until the review is finished.'],
+      ['Can I send real invoices with it?', 'Yes. Create your own business and continue with your next invoice number. No tax adviser has reviewed the program, so have your first invoices checked. A practice business uses TEST numbers and never mixes with real ones.'],
+      ['Can I bring my data, and take it out again?', 'Yes. Customers, suppliers, services, open items and opening balances come in from Excel, with a preview. You can save everything as tables and original files at any time, make an encrypted backup, or delete a business from the computer. Past invoices from other programs cannot be imported.'],
       ['Is it really free?', 'Yes. Desktop Lite is freeware, also for commercial use. It is not open source. If you connect an AI provider with your own key, that provider may charge you.'],
       ['Does it file my VAT return?', 'No. It works out the figures. You or your tax adviser submit them.'],
       ['Does it connect to the internet?', 'To us only when you want it to: to write to us or to look for updates. Automatic problem reports and the daily update check are off until you turn them on. It fetches exchange rates from the European Central Bank when you press the button.'],

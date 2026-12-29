@@ -1,16 +1,16 @@
 # Was Desktop Lite ist und was nicht
 
-Desktop Lite ist ein Programm für sehr kleine Unternehmen. Es läuft auf Ihrem eigenen Computer und braucht kein Internet. Sie können damit Angebote und Testrechnungen schreiben, Lieferantenrechnungen erfassen, Zahlungen zuordnen und sehen, was Sie verdient haben und was Sie schulden.
+Desktop Lite ist ein Programm für sehr kleine Unternehmen. Es läuft auf Ihrem eigenen Computer und braucht kein Internet. Sie können damit Angebote und Rechnungen schreiben, Lieferantenrechnungen erfassen, Zahlungen zuordnen und sehen, was Sie verdient haben und was Sie schulden.
 
-## Eine Pilotversion für Testdaten
+## Sie sind verantwortlich
 
-**Verwenden Sie in dieser Pilotversion Testdaten.** Dieser Satz steht auf dem Startbildschirm der App. Er ist wichtiger als alles andere in diesem Handbuch.
+**Keine Steuerberatung hat dieses Programm geprüft.** Sie können es für Ihr eigenes Unternehmen verwenden, mit eigenen Daten und eigenen Rechnungsnummern. Ob Ihre Rechnungen, Bücher und Steuererklärungen stimmen, liegt in Ihrer Verantwortung, nicht in der der App.
 
-- Führen Sie Ihr echtes Unternehmen nicht mit der App. Behalten Sie das Programm, das Sie heute verwenden.
-- Schicken Sie die Rechnungen der App nicht an Kunden. Jede Rechnung bekommt eine Nummer, die mit `TEST-` beginnt.
-- Geben Sie keine echten Kunden, Beschäftigten oder Bankdaten ein. Verwenden Sie erfundene Namen oder die Beispieldaten der App.
+- Zeigen Sie Ihre ersten Rechnungen einer Steuerberatung, bevor Sie sich darauf verlassen.
+- [Speichern Sie oft eine Sicherungsdatei](backup-restore.md). Es gibt sonst nirgends eine Kopie Ihrer Daten.
+- Bewahren Sie die Unterlagen auf, die das Gesetz verlangt, auch wenn Sie die App nicht mehr verwenden.
 
-An manchen Stellen spricht die App von einem echten Unternehmen, zum Beispiel bei **Auf Echtbetrieb umstellen**. Auch dann ist die Pilotversion nur für Testdaten gedacht. Echte Rechnungen, Bücher, die für das Finanzamt zählen, und die Abgabe von Steuererklärungen sind in der App gesperrt. Keine Einstellung schaltet sie frei.
+Sie können auch erst üben. Ein Übungsunternehmen und das Beispielunternehmen geben jedem Dokument eine Nummer, die mit `TEST-` beginnt. Schicken Sie eine solche Rechnung nicht an Kunden. Testnummern und echte Nummern stehen nie im selben Unternehmen.
 
 ## Niemand hat die App geprüft
 
@@ -46,5 +46,5 @@ Mehr dazu lesen Sie in [Wo Ihre Daten gespeichert sind](where-data-lives.md).
 ## Was Sie jetzt tun können
 
 1. [Installieren und starten Sie die App](install.md).
-2. [Probieren Sie zehn Minuten lang das Beispielunternehmen aus](example-business.md).
+3. [Legen Sie Ihr eigenes Unternehmen an](create-business.md).
 3. [Legen Sie Ihr eigenes Unternehmen](create-business.md) mit Beispieldaten an.

@@ -1,10 +1,21 @@
-# Een testfactuur schrijven en corrigeren
+# Een factuur schrijven en corrigeren
 
-De app maakt alleen testfacturen. Ze hebben een nummer dat begint met `TEST-INV`, en op het scherm staat altijd **Testadministratie · Geen echte facturering**. *Stuur ze niet naar een echte klant.* Echt factureren is geblokkeerd.
+In uw eigen bedrijf krijgt een factuur het volgende nummer uit uw eigen reeks, bijvoorbeeld `F-0001`, en kunt u de factuur naar uw klant sturen. In een oefenbedrijf en in het voorbeeldbedrijf begint het nummer met `TEST-INV` en staat op het scherm **Testadministratie · Nummers met TEST**. *Stuur geen factuur met een `TEST-`-nummer naar een klant.*
+
+De afbeeldingen en stappen komen uit een oefenbedrijf. In uw eigen bedrijf heten twee knoppen anders: **Factuur uitreiken** en **Boeking bevestigen**.
 
 Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
 
 Een factuur maakt u in twee stappen. Een *concept* is vrijblijvend: u kunt het wijzigen of laten liggen. Als u de factuur *uitreikt*, krijgt die een nummer en komt die in uw boekhouding. Daarna kunt u de factuur niet meer wijzigen, alleen nog corrigeren met een ander document. Een boekhouding werkt zo, zodat niemand ongemerkt iets kan veranderen.
+
+## Uw eerste echte factuur voorbereiden
+
+1. Vul onder **Instellingen → Huisstijl** uw naam, uw adres en uw belastingnummer of btw-id in. Vul daar in Duitsland ook contactpersoon, telefoon, e-mail en IBAN in, want de [e-factuur](e-invoices.md) heeft die nodig.
+2. Open **Instellingen → Beschikbaarheid per land**. Bij **Volgend nummer** staat het nummer dat de volgende factuur krijgt. Tot de eerste factuur kunt u de reeksen wijzigen.
+3. Vul bij de klant het volledige adres in.
+4. Reik één factuur uit, sla de pdf op en lees elke regel. Vraag uw adviseur of er iets ontbreekt voordat u de factuur verstuurt.
+
+Vindt u na het uitreiken een fout, [annuleer dan de factuur](#de-hele-factuur-annuleren). De app verwijdert geen nummer en gebruikt geen nummer twee keer.
 
 ## Een conceptfactuur maken
 

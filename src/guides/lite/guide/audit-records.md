@@ -105,7 +105,7 @@ The check does not say whether your entries are right or complete.
 
 ## Hand the files to your adviser
 
-Say that all files are unreviewed drafts from a pilot with test data. Ask the adviser to check:
+Say that all files are unreviewed drafts. Ask the adviser to check:
 
 - whether the export can be read in IDEA, and whether the tables are enough
 - whether quotes, orders or payroll records must be added

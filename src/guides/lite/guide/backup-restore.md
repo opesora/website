@@ -75,6 +75,21 @@ Use this on a new computer, or if the restore points are gone.
 5. Press **Confirm restore**.
 
 If the business is not on this computer, the app adds it. If it is already there, the backup replaces it, and you can [undo this](#undo-a-restore).
+## Take your data with you
+
+You can also save a business as ordinary files that other programs can read, for example for your adviser or for a new start.
+
+1. Press the name of your business at the top left.
+2. Press **Save everything as files** and choose a place.
+
+You get one ZIP file with:
+
+- tables of customers, suppliers, services, documents, bills, bookings, balances and open amounts (CSV),
+- your original PDFs, e-invoices, bills and receipts,
+- the Excel file `start-again.xlsx`. The guided setup of a new business [reads it](import-formats.md). It brings customers, suppliers, services, open amounts, bank and cash. All other balances become one amount.
+
+*The files are not encrypted, and this is not a backup.* Only a backup file brings back the same books with their history and numbers.
+
 
 ## Test your backup
 

@@ -1,10 +1,10 @@
 # Desktop Lite user guide
 
-Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed it, and it sends nothing to an authority. Start with [What Desktop Lite is and what it is not](what-this-is.md).
+No tax adviser has reviewed Desktop Lite, and it sends nothing to an authority. You are responsible for your invoices, books and tax returns. Start with [What Desktop Lite is and what it is not](what-this-is.md).
 
 ## Getting started
 
-- [What Desktop Lite is and what it is not](what-this-is.md): What the app can do today, what it must not be used for, and who can see your data.
+- [What Desktop Lite is and what it is not](what-this-is.md): What the app can do today, what you should know before you rely on it, and who can see your data.
 - [Install and start the app](install.md): What your computer needs, how to install the app and what you see first.
 - [Create your business](create-business.md): The guided setup, step by step.
 - [Try the example business](example-business.md): A small workshop with made-up data where you cannot break anything.
@@ -17,7 +17,7 @@ Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed
 - [Keep services and products](items.md): Add what you sell, with unit, price, category and tax.
 - [Set up your documents](document-setup.md): Your logo and company details, extra fields, and the steps a document must go through.
 - [Write a quote and turn it into an order](quotes.md): From the first price to an accepted order.
-- [Write and correct a test invoice](invoices.md): Issue a test invoice, create its PDF, and credit or cancel it.
+- [Write and correct an invoice](invoices.md): Issue an invoice, create its PDF, and credit or cancel it.
 - [See who owes you money and send a reminder](reminders.md): Customer balances, overdue invoices and payment reminders.
 - [Record supplier bills and expenses](bills.md): Enter bills and paid expenses, attach the original and see what you owe.
 - [Import a bank statement and match payments](bank.md): Bring in bank rows and connect each one to an invoice, a bill or an expense.
@@ -43,7 +43,7 @@ Desktop Lite is a pilot. Use it with test data only. No tax adviser has reviewed
 
 ## Germany
 
-- [See what is released for Germany](germany-status.md): What the release check says, and why real invoicing, books and filing are closed.
+- [See what is reviewed for Germany](germany-status.md): What nobody has reviewed yet, and what the German functions can do.
 - [Read the figures for the VAT return](vat-return.md): Figures by line of the German form. The app does not send them.
 - [Prepare the EU sales list](eu-sales-list.md): Sales to businesses in other EU countries.
 - [Prepare the one-stop-shop return](one-stop-shop.md): Sales to consumers in other EU countries.

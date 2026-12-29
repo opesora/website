@@ -68,7 +68,7 @@ If the customer accepted an older version, the app tells you: *This version has 
 1. Open the accepted quote and press **Create order**. The order has the same lines and shows which quote it comes from.
 2. When the work is done, open the order and press **Draft invoice**.
 
-You find all orders under **Sales → Orders**. Continue with [Write and correct a test invoice](invoices.md).
+You find all orders under **Sales → Orders**. Continue with [Write and correct an invoice](invoices.md).
 
 ## Use a quote again
 

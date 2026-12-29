@@ -1,6 +1,6 @@
 # Read the figures for the VAT return
 
-Most businesses that charge VAT report it to the tax office during the year. The German form is called advance VAT return (Umsatzsteuer-Voranmeldung, UStVA). The app adds up your test entries by line of that form. It does not fill in or send the form. Your adviser can say whether you need the return, and whether monthly or quarterly.
+Most businesses that charge VAT report it to the tax office during the year. The German form is called advance VAT return (Umsatzsteuer-Voranmeldung, UStVA). The app adds up your entries by line of that form. It does not fill in or send the form. Your adviser can say whether you need the return, and whether monthly or quarterly.
 
 No tax adviser has reviewed this function. The app sends nothing to an authority.
 

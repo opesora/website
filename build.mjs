@@ -297,7 +297,10 @@ const hidden = Object.keys(guidesOnline).filter((key) => !guidesOnline[key]).map
 await cp(new URL('./public/', import.meta.url), root, { recursive: true, filter: (from) => !hidden.some((path) => from.endsWith(path)) });
 await mkdir(new URL('download/', root), { recursive: true });
 // Desktop Lite was once downloaded from this website. Its old addresses lead to the same file.
-await writeFile(new URL('_redirects', root), downloads.lite.files.map((file) => `/download/${file.name} ${fileUrl('lite', file)} 302\n`).join(''));
+// Links to 0.1.16 were on this website before the programs moved to GitHub.
+const earlier = ['Setup.exe', 'Linux-x64.deb', 'Linux-x64.rpm'].map((end) => `Desktop-Lite-0.1.16-${end}`)
+  .map((name) => `/download/${name} https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.16/${name} 302\n`);
+await writeFile(new URL('_redirects', root), downloads.lite.files.map((file) => `/download/${file.name} ${fileUrl('lite', file)} 302\n`).concat(earlier).join(''));
 await cp(new URL('./src/legal/LICENSE.txt', import.meta.url), new URL('download/LICENSE.txt', root));
 for (const c of languages) {
   for (const [key, render] of Object.entries({ home, press, lite, guides: guidesPage, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {

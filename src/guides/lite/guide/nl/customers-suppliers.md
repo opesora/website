@@ -2,7 +2,7 @@
 
 Voor elke offerte en factuur hebt u een klant nodig, en voor elke inkoopfactuur een leverancier. Voer ze allemaal één keer in. De app vult daarna het adres, de taal en de betalingstermijn voor u in.
 
-De voorbeelden in dit deel komen van Studio Atlas, een bedrijf dat met [voorbeeldgegevens](create-business.md#stap-2-kies-hoe-u-begint) is aangemaakt. Het heeft de klanten Lindenhof Bakery, Northlight Studio en Atlas Cycles en de leveranciers Cloudhaus Hosting en Paper & Co. Gebruik verzonnen namen zoals deze, niet uw echte klanten.
+De voorbeelden in dit deel komen van Studio Atlas, een bedrijf dat met [voorbeeldgegevens](create-business.md#stap-2-kies-hoe-u-begint) is aangemaakt. Het heeft de klanten Lindenhof Bakery, Northlight Studio en Atlas Cycles en de leveranciers Cloudhaus Hosting en Paper & Co.
 
 ## Een klant toevoegen
 

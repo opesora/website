@@ -67,8 +67,8 @@ export default {
     statusLead: 'Beide haben Version 1.0 noch nicht erreicht. Das können Sie heute erwarten.',
     statusCols: ['', 'Press', 'Desktop Lite'],
     status: [
-      ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
-      ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
+      ['Version', 'Beta 0.11', 'Frühe Version 0.1.17'],
+      ['Geeignet für', 'Blogs und Firmenseiten', 'Angebote, Rechnungen und Buchhaltung kleiner Betriebe'],
       ['Läuft auf', 'Windows und Linux, 64 Bit', 'Windows und Linux, 64 Bit'],
       ['Programmsprachen', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
       ['Handbuch', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
@@ -168,11 +168,11 @@ export default {
 
   lite: {
     title: 'Opesora Desktop Lite | Angebote, Rechnungen und Buchhaltung auf dem eigenen PC',
-    description: 'Kostenlose Software für kleine Betriebe, für Windows und Linux. Angebote, Rechnungen, Einkauf, Projekte, Lager und Buchhaltung, offline und ohne Konto. Derzeit als Pilot für Testdaten.',
+    description: 'Kostenlose Software für kleine Betriebe, für Windows und Linux. Angebote, Rechnungen, Einkauf, Projekte, Lager und Buchhaltung, offline und ohne Konto. Eine frühe Version, die keine Steuerberatung geprüft hat.',
     h1: 'Angebote, Rechnungen und Buchhaltung auf dem eigenen PC.',
     lead: 'Desktop Lite ist kostenlose Software für Dienstleister, Werkstätten und kleine Händler. Sie arbeitet offline und braucht kein Konto.',
     cta: 'Rundgang starten',
-    facts: 'Pilot 0.1.16 · Windows und Linux, 64 Bit · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
+    facts: 'Frühe Version 0.1.17 · Windows und Linux, 64 Bit · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
     heroAlt: 'Startseite von Desktop Lite für den Beispielbetrieb „Studio Lindenhof“ mit Kontostand, überfälligen Rechnungen und Gewinn',
 
     tourTitle: 'Ein Arbeitstag, ein Programm',
@@ -192,13 +192,13 @@ export default {
       ['Kontenrahmen', 'SKR03 oder SKR04, Bilanz und GuV in der Gliederung nach HGB'],
       ['Umsatzsteuer', 'Werte für die Voranmeldung, Zusammenfassende Meldung, One-Stop-Shop, Kleinunternehmerregelung, Ist-Versteuerung'],
       ['Jahresabschluss', 'Anlagen, Abgrenzungen, Einnahmenüberschussrechnung (EÜR) und eine Datei für die E-Bilanz'],
-      ['E-Rechnung', 'XRechnung und ZUGFeRD einlesen und im Testablauf erstellen'],
+      ['E-Rechnung', 'XRechnung und ZUGFeRD einlesen und erstellen'],
       ['Übergabe', 'DATEV-Buchungsstapel und ZIP-Paket für die Steuerberatung'],
       ['Betriebsprüfung', 'Datenexport mit index.xml, Verfahrensdokumentation und Integritätsprüfung'],
     ],
 
     countriesTitle: 'Entwürfe für drei weitere Länder',
-    countriesText: 'Beim Anlegen eines Betriebs können Sie auch diese Länder wählen. Es sind ungeprüfte Entwürfe für Testdaten. Die deutschen Auswertungen von oben gehören nicht dazu.',
+    countriesText: 'Beim Anlegen eines Betriebs können Sie auch diese Länder wählen. Es sind Entwürfe, die niemand geprüft hat. Rechnungen gibt es dort nur als PDF, nicht als E-Rechnung. Die deutschen Auswertungen von oben gehören nicht dazu.',
     countries: [
       ['Vereinigtes Königreich', 'Einzelunternehmen, in Pfund, mit Jahresende am 5. April'],
       ['Niederlande', 'Eenmanszaak (Einzelunternehmen), in Euro'],
@@ -206,8 +206,8 @@ export default {
       ['Schätzungen für 2027', 'Entwürfe für Lohn und Umsatzsteuer in ausgewählten Fällen, für alle vier Länder. Beim deutschen Lohn wird nur der Rentenbeitrag berechnet.'],
     ],
 
-    downloadTitle: 'Den Piloten herunterladen',
-    downloadText: 'Bitte nur mit Testdaten verwenden. Noch hat keine Steuerberatung das Programm geprüft, und echte Rechnungsnummern sind gesperrt.',
+    downloadTitle: 'Desktop Lite herunterladen',
+    downloadText: 'Sie können es für Ihren eigenen Betrieb verwenden, mit eigenen Daten und Rechnungsnummern. Keine Steuerberatung hat das Programm geprüft. Für Rechnungen, Bücher und Steuererklärungen sind Sie selbst verantwortlich. Lassen Sie Ihre ersten Rechnungen prüfen und sichern Sie Ihre Daten oft.',
     systems: {
       windows: ['Windows', 'Windows 10 oder 11, 64 Bit', 'Das Programm hat nur eine Testsignatur. Windows warnt deshalb vor einem unbekannten Herausgeber. Wählen Sie „Weitere Informationen“ und „Trotzdem ausführen“, wenn die Datei von dieser Seite stammt.'],
       linux: ['Linux', 'PC mit 64 Bit, zum Beispiel Ubuntu 22.04, Debian 12, Fedora 42 oder neuer', 'Desktop Lite schützt Schlüssel und Wiederherstellungspunkte mit dem Schlüsselbund Ihrer Arbeitsumgebung, etwa GNOME Keyring oder KWallet. Einem Team können Sie unter Linux noch nicht beitreten.'],
@@ -222,7 +222,7 @@ export default {
     data: [
       ['Auf Ihrem PC', 'Jeder Betrieb hat eine eigene Datenbank. Das Programm läuft ohne Internetverbindung und sendet uns keine Geschäftsdaten.'],
       ['In Ihrer Sicherung', 'Lokale Wiederherstellungspunkte entstehen automatisch. Für eine zweite Kopie exportieren Sie eine verschlüsselte Sicherung auf ein anderes Laufwerk.'],
-      ['Auf Wunsch in Ihrem Büro', 'Mit dem Team Host arbeiten mehrere Personen über das Büronetz im selben Betrieb. Ein PC oder Linux-Rechner dient als Host. Die anderen brauchen die Windows-Version. Auch dieser Teil ist noch im Test.'],
+      ['Auf Wunsch in Ihrem Büro', 'Mit dem Team Host arbeiten mehrere Personen über das Büronetz im selben Betrieb. Ein PC oder Linux-Rechner dient als Host. Die anderen brauchen die Windows-Version. Dieser Teil ist noch im Test.'],
     ],
     dataNote: 'Die Datenbank auf dem PC selbst ist nicht verschlüsselt. Schützen Sie Ihr Benutzerkonto und schalten Sie die Laufwerksverschlüsselung ein.',
 
@@ -230,21 +230,22 @@ export default {
     aiText: 'Alle Aufgaben funktionieren ohne sie. Im Demobetrieb können Sie ein lokales Modell über Ollama, einen eigenen API-Schlüssel oder einen MCP-Assistenten verbinden. Er entwirft zum Beispiel ein Angebot, und Sie entscheiden, ob es gespeichert wird. Mit echten Geschäftsdaten bleibt die Verbindung vorerst gesperrt.',
 
     guideTitle: 'Zum Nachlesen: das Handbuch',
-    guideText: 'Schritt für Schritt: den Piloten installieren, Angebote und Rechnungen schreiben, Bankbuchungen zuordnen und den Monat abschließen.',
+    guideText: 'Schritt für Schritt: das Programm installieren, Angebote und Rechnungen schreiben, Bankbuchungen zuordnen und den Monat abschließen.',
     guideCta: 'Desktop-Lite-Handbuch öffnen',
-    guideNote: 'Desktop Lite ist eine Pilotversion. Verwenden Sie nur Testdaten. Keine Steuerberatung hat sie geprüft.',
+    guideNote: 'Desktop Lite ist eine frühe Version. Keine Steuerberatung hat sie geprüft. Für Rechnungen, Bücher und Steuererklärungen sind Sie selbst verantwortlich.',
     guideMore: 'Weitere Kapitel sind in Arbeit.',
     // Names of the English chapters that these pages link to.
     chapters: {
       'what-this-is': 'Was Desktop Lite ist und was nicht', install: 'Installieren und starten', 'create-business': 'Einen Betrieb anlegen', 'example-business': 'Den Beispielbetrieb ausprobieren',
-      quotes: 'Angebote und Aufträge', invoices: 'Eine Testrechnung schreiben und korrigieren', reminders: 'Offene Posten und Mahnungen', projects: 'Projekte, Aufgaben und Zeiten',
+      quotes: 'Angebote und Aufträge', invoices: 'Eine Rechnung schreiben und korrigieren', reminders: 'Offene Posten und Mahnungen', projects: 'Projekte, Aufgaben und Zeiten',
       bills: 'Eingangsrechnungen und Ausgaben', 'e-invoices': 'E-Rechnungen', bank: 'Kontoauszug abgleichen', 'month-end': 'Den Monat abschließen', reports: 'Auswertungen lesen',
-      stock: 'Lager und Bestellungen', 'job-cards': 'Werkstattaufträge', people: 'Personal', 'germany-status': 'Was für Deutschland freigegeben ist', 'vat-return': 'Werte für die Voranmeldung',
+      stock: 'Lager und Bestellungen', 'job-cards': 'Werkstattaufträge', people: 'Personal', 'germany-status': 'Sehen, was für Deutschland geprüft ist', 'vat-return': 'Werte für die Voranmeldung',
       datev: 'DATEV-Export', 'e-bilanz': 'E-Bilanz', 'where-data-lives': 'Wo Ihre Daten liegen', 'backup-restore': 'Sichern und wiederherstellen', 'ai-workbench': 'KI-Assistent',
     },
     faqTitle: 'Fragen und Antworten',
     faq: [
-      ['Kann ich damit echte Rechnungen schreiben?', 'Noch nicht. Der ganze Ablauf ist vorhanden und lässt sich mit TEST-Nummern üben. Echte Nummern sind gesperrt, bis die Prüfung abgeschlossen ist.'],
+      ['Kann ich damit echte Rechnungen schreiben?', 'Ja. Legen Sie Ihren eigenen Betrieb an und fahren Sie mit Ihrer nächsten Rechnungsnummer fort. Keine Steuerberatung hat das Programm geprüft, lassen Sie deshalb Ihre ersten Rechnungen ansehen. Ein Übungsbetrieb verwendet TEST-Nummern und vermischt sich nie mit echten Daten.'],
+      ['Kann ich meine Daten übernehmen und wieder mitnehmen?', 'Ja. Kunden, Lieferanten, Leistungen, offene Posten und Anfangsbestände übernehmen Sie aus Excel und sehen vorher eine Vorschau. Sie können jederzeit alles als Tabellen und Originaldateien speichern, eine verschlüsselte Sicherung anlegen oder einen Betrieb vom Computer löschen. Frühere Rechnungen aus anderen Programmen lassen sich nicht importieren.'],
       ['Ist das wirklich kostenlos?', 'Ja. Desktop Lite ist Freeware, auch für gewerbliche Nutzung. Open Source ist es nicht. Verbinden Sie einen KI-Anbieter mit Ihrem eigenen Schlüssel, können dort Kosten entstehen.'],
       ['Gibt das Programm meine Voranmeldung ab?', 'Nein. Es ermittelt die Werte. Die Abgabe übernehmen Sie oder Ihre Steuerberatung.'],
       ['Verbindet sich das Programm mit dem Internet?', 'Zu uns nur, wenn Sie es wollen: um uns zu schreiben oder nach Updates zu suchen. Automatische Fehlerberichte und die tägliche Updateprüfung sind aus, bis Sie sie einschalten. Wechselkurse holt das Programm auf Knopfdruck bei der Europäischen Zentralbank.'],

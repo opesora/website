@@ -1,16 +1,16 @@
 # Wat Desktop Lite is en wat niet
 
-Desktop Lite is een programma voor heel kleine bedrijven. Het draait op uw eigen computer en werkt zonder internet. U kunt er offertes en testfacturen mee schrijven, inkoopfacturen vastleggen, betalingen koppelen en zien wat u hebt verdiend en wat u nog moet betalen.
+Desktop Lite is een programma voor heel kleine bedrijven. Het draait op uw eigen computer en werkt zonder internet. U kunt er offertes en facturen mee schrijven, inkoopfacturen vastleggen, betalingen koppelen en zien wat u hebt verdiend en wat u nog moet betalen.
 
-## Een pilotversie voor testgegevens
+## U bent verantwoordelijk
 
-**Gebruik in deze pilot testgegevens.** Die zin staat op het startscherm van de app en is belangrijker dan al het andere in deze handleiding.
+**Geen belastingadviseur heeft dit programma beoordeeld.** U kunt het voor uw eigen bedrijf gebruiken, met uw eigen gegevens en uw eigen factuurnummers. Of uw facturen, administratie en belastingaangiften kloppen, is uw verantwoordelijkheid en niet die van de app.
 
-- Beheer uw echte bedrijf niet met de app. Blijf het programma gebruiken dat u nu hebt.
-- Stuur de facturen van de app niet naar klanten. De app geeft elke factuur een nummer dat begint met `TEST-`.
-- Voer geen echte klanten, werknemers of bankgegevens in. Gebruik verzonnen namen of de voorbeeldgegevens in de app.
+- Laat uw eerste facturen aan een belastingadviseur zien voordat u erop vertrouwt.
+- [Maak vaak een back-upbestand](backup-restore.md). Er is nergens anders een kopie van uw gegevens.
+- Bewaar de gegevens die u volgens de wet moet bewaren, ook als u met de app stopt.
 
-Op sommige schermen gaat het over een echt bedrijf, bijvoorbeeld bij **Voor een echt bedrijf gebruiken**. Ook dan blijft de pilot bedoeld voor testgegevens. Echt factureren, een boekhouding die telt voor de belastingdienst en belastingaangifte doen zijn in de app geblokkeerd. Er is geen instelling die dit vrijgeeft.
+U kunt ook eerst oefenen. Een oefenbedrijf en het voorbeeldbedrijf geven elk document een nummer dat begint met `TEST-`. Stuur zo’n factuur niet naar een klant. Testnummers en echte nummers staan nooit in hetzelfde bedrijf.
 
 ## Niemand heeft de app gecontroleerd
 
@@ -46,5 +46,5 @@ Lees meer in [Waar uw gegevens staan](where-data-lives.md).
 ## Wat u nu kunt doen
 
 1. [Installeer en start de app](install.md).
-2. [Probeer het voorbeeldbedrijf uit](example-business.md), tien minuten is genoeg.
+3. [Maak uw eigen bedrijf aan](create-business.md).
 3. [Maak uw eigen bedrijf aan](create-business.md) met voorbeeldgegevens.

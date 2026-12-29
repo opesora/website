@@ -75,6 +75,21 @@ Dit is handig op een nieuwe computer, of als de herstelpunten weg zijn.
 5. Klik op **Herstellen bevestigen**.
 
 Staat het bedrijf nog niet op deze computer, dan voegt de app het toe. Staat het er al, dan vervangt de back-up het, en dat kunt u [ongedaan maken](#een-herstel-ongedaan-maken).
+## Uw gegevens meenemen
+
+U kunt een bedrijf ook opslaan als gewone bestanden die andere programma’s kunnen lezen, bijvoorbeeld voor uw adviseur of voor een nieuwe start.
+
+1. Klik linksboven op de naam van uw bedrijf.
+2. Klik op **Alles als bestanden opslaan** en kies een plek.
+
+U krijgt één ZIP-bestand met:
+
+- tabellen met klanten, leveranciers, diensten, documenten, inkoopfacturen, boekingen, saldi en openstaande bedragen (CSV),
+- uw originele pdf’s, e-facturen, inkoopfacturen en bonnen,
+- het Excel-bestand `start-again.xlsx`. De installatiehulp van een nieuw bedrijf [kan het lezen](import-formats.md). Het brengt klanten, leveranciers, diensten, openstaande bedragen, bank en kas mee. Alle andere saldi worden één bedrag.
+
+*De bestanden zijn niet versleuteld en dit is geen back-up.* Alleen een back-upbestand brengt dezelfde boekhouding met geschiedenis en nummers terug.
+
 
 ## Uw back-up testen
 

@@ -10,7 +10,7 @@ Diese Einstellungen kann nur der Inhaber des Unternehmens ändern.
 2. Wählen Sie unter **Logo** eine PNG- oder JPEG-Datei. Es geht auch ohne Logo.
 3. Prüfen Sie das Feld **Name** und geben Sie die **Anschrift** ein.
 4. Tragen Sie unter **Kontakt** ein, wie Kunden Sie erreichen.
-5. Geben Sie unter **Registrierung** Ihre Steuernummer oder USt-IdNr. ein und unter **Bankverbindung** Ihr erfundenes Konto.
+5. Geben Sie unter **Registrierung** Ihre Steuernummer oder USt-IdNr. ein und unter **Bankverbindung** Ihr Bankkonto.
 6. Schreiben Sie unter **Bedingungen** den Satz, mit dem jedes neue Angebot und jede neue Rechnung beginnt, zum Beispiel `Payable within 14 days.`
 7. Klicken Sie auf **Vorschau** PDF und prüfen Sie das Ergebnis.
 8. Klicken Sie auf **Speichern**.

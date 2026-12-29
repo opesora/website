@@ -4,7 +4,7 @@ Hier sammeln Sie, was Sie für die Löhne brauchen: wer für Sie arbeitet, die S
 
 *Die App berechnet keine Löhne, Steuern oder Sozialabgaben.* Sie bezahlt niemanden und schreibt keine Lohnabrechnungen. Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
 
-Nur der Inhaber sieht diese Seiten. Geben Sie keine echten Beschäftigten ein. Verwenden Sie einen erfundenen Namen, wie `Ada Test` in diesem Kapitel.
+Nur der Inhaber sieht diese Seiten. Was Sie hier eingeben, sind personenbezogene Daten Ihrer Beschäftigten, und [die Dateien auf Ihrem Computer sind nicht verschlüsselt](where-data-lives.md#ihren-computer-schützen). Geben Sie nur ein, was Sie brauchen. Das Beispiel verwendet den erfundenen Namen `Ada Test`.
 
 Wenn Sie **Personal** nicht im Menü sehen, [blenden Sie das Modul ein](find-your-way.md#nur-anzeigen-was-sie-brauchen).
 

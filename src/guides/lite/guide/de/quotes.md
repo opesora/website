@@ -68,7 +68,7 @@ Wenn der Kunde eine ältere Version angenommen hat, meldet die App: *Diese Versi
 1. Öffnen Sie das angenommene Angebot und klicken Sie auf **Auftrag anlegen**. Der Auftrag hat dieselben Positionen und zeigt, aus welchem Angebot er stammt.
 2. Wenn die Arbeit erledigt ist, öffnen Sie den Auftrag und klicken Sie auf **Rechnung entwerfen**.
 
-Alle Aufträge finden Sie unter **Umsatz → Aufträge**. Weiter geht es mit [Eine Testrechnung schreiben und korrigieren](invoices.md).
+Alle Aufträge finden Sie unter **Umsatz → Aufträge**. Weiter geht es mit [Eine Rechnung schreiben und korrigieren](invoices.md).
 
 ## Ein Angebot wiederverwenden
 

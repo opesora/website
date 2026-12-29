@@ -51,15 +51,14 @@ Elk bedrijf staat op zichzelf, met eigen klanten, documenten en boekhouding. Kli
 
 ## Een bedrijf verwijderen
 
-U kunt een bedrijf verwijderen dat op dat moment niet openstaat. *Dit kunt u niet ongedaan maken*, en ook de herstelpunten van dat bedrijf worden verwijderd.
+U kunt elk bedrijf verwijderen, ook het bedrijf dat openstaat. De app verwijdert de boekhouding, concepten, opgeslagen originelen, herstelpunten en opgeslagen assistentsleutels van deze computer. *Dit kunt u niet ongedaan maken.*
 
-1. [Maak een back-up](backup-restore.md) als u de gegevens misschien nog nodig hebt.
-2. Open een ander bedrijf, zodat het bedrijf dat u wilt verwijderen niet **Actief** is.
-3. Klik ernaast op **Bedrijf verwijderen**.
-4. Meldt de app dat de bewaartermijn nog niet voorbij is, vul dan een reden in. De bewaartermijn is het aantal jaren dat een bedrijf zijn boekhouding moet bewaren.
-5. Typ de naam van het bedrijf en klik op de knop onderaan.
+1. Klik naast het bedrijf op **Bedrijf verwijderen**.
+2. Klik eerst op **Alles als bestanden opslaan** en op **Back-up van bedrijf maken**. Staat het bedrijf niet open, open het dan eerst. Lees [Uw gegevens meenemen](backup-restore.md#uw-gegevens-meenemen).
+3. Meldt de app dat de bewaartermijn nog niet voorbij is, vul dan een reden in. De bewaartermijn is het aantal jaren dat een bedrijf zijn boekhouding moet bewaren. Verwijderen maakt geen einde aan die plicht.
+4. Typ de naam van het bedrijf en klik op de knop onderaan.
 
-Onder **Verwijderde bedrijven** ziet u later de naam, de datum en uw reden. Back-upbestanden die u ergens anders hebt opgeslagen, worden niet verwijderd.
+Onder **Verwijderde bedrijven** ziet u later de naam, de datum en uw reden. Bestanden en back-ups die u ergens anders hebt opgeslagen, blijven bestaan. Verwijdert u uw laatste bedrijf, dan verschijnt het startscherm weer en kunt u met een leeg bedrijf beginnen.
 
 ## Als u de app verwijdert
 

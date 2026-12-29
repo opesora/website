@@ -34,7 +34,7 @@ In een klein venster is het menu verborgen. Klik linksboven op **Taken** om het 
 - **Omzet**, **Kosten** en **Winst** van dit jaar tot nu toe.
 - **Btw volgens de boekhouding**: het saldo van uw btw-rekeningen op dit moment. Het is geen btw-aangifte.
 
-De regel **Testadministratie · Geen echte facturering** herinnert u eraan dat het bedrijf bedoeld is om te testen.
+De regel **Testadministratie · Nummers met TEST** herinnert u eraan dat een bedrijf alleen bedoeld is om te oefenen. Bij uw eigen bedrijf staat daar **Niet door een belastingadviseur beoordeeld**.
 
 ## Een document vinden
 

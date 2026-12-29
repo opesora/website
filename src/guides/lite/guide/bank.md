@@ -4,7 +4,7 @@ Your bank says what really happened with your money. Your books say what you rec
 
 The app does not connect to your bank. You save a file at your bank and import it here.
 
-No tax adviser has reviewed this function. The app sends nothing to an authority. Use an invented statement, not your real one.
+No tax adviser has reviewed this function. The app sends nothing to an authority.
 
 ## How it works
 

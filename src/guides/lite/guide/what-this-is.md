@@ -1,16 +1,16 @@
 # What Desktop Lite is and what it is not
 
-Desktop Lite is a program for very small companies. It runs on your own computer and works without the internet. You can use it to write quotes and test invoices, record supplier bills, match payments, and see what you earned and what you owe.
+Desktop Lite is a program for very small companies. It runs on your own computer and works without the internet. You can use it to write quotes and invoices, record supplier bills, match payments, and see what you earned and what you owe.
 
-## It is a pilot for test data
+## You are responsible
 
-**Use test data in this pilot.** That sentence is on the start screen of the app, and it matters more than anything else in this guide.
+**No tax adviser has reviewed this program.** You can use it for your own business, with your own data and your own invoice numbers. Whether your invoices, books and tax returns are right is your responsibility, not that of the app.
 
-- Do not run your real company with it. Keep the program that you use today.
-- Do not send its invoices to customers. The app gives every invoice a number that starts with `TEST-`.
-- Do not enter real customers, employees or bank details. Use invented names, or the example data in the app.
+- Show your first invoices to a tax adviser before you rely on them.
+- [Save a backup file](backup-restore.md) often. There is no copy of your data anywhere else.
+- Keep the records that the law asks for, also if you stop using the app.
 
-Some screens speak of a real business, for example **Use for real business**. The pilot is still for test data. Real invoicing, books that count for the tax office, and tax filing are closed inside the app, and no setting opens them.
+You can also practise first. A practice business and the example business give every document a number that starts with `TEST-`. Do not send such an invoice to a customer. Test and real numbers never share a business.
 
 ## Nobody has reviewed it
 
@@ -46,5 +46,5 @@ Read more in [Where your data is stored](where-data-lives.md).
 ## What you can do now
 
 1. [Install and start the app](install.md).
-2. [Try the example business](example-business.md) for ten minutes.
+3. [Create your own business](create-business.md).
 3. [Create your own business](create-business.md) with sample data.

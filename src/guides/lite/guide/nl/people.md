@@ -4,7 +4,7 @@ Hier houdt u bij wat u nodig hebt om de lonen voor te bereiden: wie er voor u we
 
 *De app berekent geen lonen, belastingen of sociale premies.* De app betaalt niemand en maakt geen loonstroken. Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
 
-Alleen de eigenaar ziet deze pagina’s. Voer geen echte werknemers in. Gebruik een verzonnen naam, zoals `Ada Test` in dit hoofdstuk.
+Alleen de eigenaar ziet deze pagina’s. Wat u hier invoert, zijn persoonsgegevens van uw werknemers, en [de bestanden op uw computer zijn niet versleuteld](where-data-lives.md#uw-computer-beveiligen). Voer alleen in wat u nodig hebt. Het voorbeeld gebruikt de verzonnen naam `Ada Test`.
 
 Ziet u **Personeel** niet in het menu, [laat de module dan tonen](find-your-way.md#alleen-tonen-wat-u-nodig-hebt).
 

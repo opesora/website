@@ -11,7 +11,7 @@ Das Beispiel ist kleiner als ein Unternehmen, das Sie selbst anlegen. Es gibt do
 
 Das Beispiel öffnet sich immer auf Englisch. Das können Sie unter **Einstellungen → Sprache und Formate** im Feld **Oberfläche** ändern. Auf Englisch heißt der Weg „Settings → Language and formats“ und das Feld „UI“.
 
-Eine gelbe Zeile oben sagt, dass dies Demodaten sind. Klicken Sie nicht auf **Auf Echtbetrieb umstellen**. Das lässt sich nicht rückgängig machen.
+Eine gelbe Zeile oben sagt, dass dies Demodaten sind. Die Schaltfläche **Eigenes Unternehmen einrichten** öffnet dort die [geführte Einrichtung](create-business.md). Das Beispielunternehmen bleibt, wie es ist.
 
 ## Teile aus dem Lager nehmen
 

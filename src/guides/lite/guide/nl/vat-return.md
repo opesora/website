@@ -1,6 +1,6 @@
 # De cijfers voor de btw-aangifte lezen
 
-De meeste bedrijven die btw berekenen, geven die in de loop van het jaar op aan de belastingdienst. Het Duitse formulier is een voorlopige btw-aangifte en heet Umsatzsteuer-Voranmeldung (UStVA). De app telt uw testboekingen op per regel van dat formulier. De app vult het formulier niet in en verstuurt het niet. Uw adviseur kan zeggen of u aangifte moet doen, en of dat per maand of per kwartaal is.
+De meeste bedrijven die btw berekenen, geven die in de loop van het jaar op aan de belastingdienst. Het Duitse formulier is een voorlopige btw-aangifte en heet Umsatzsteuer-Voranmeldung (UStVA). De app telt uw boekingen op per regel van dat formulier. De app vult het formulier niet in en verstuurt het niet. Uw adviseur kan zeggen of u aangifte moet doen, en of dat per maand of per kwartaal is.
 
 Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
 

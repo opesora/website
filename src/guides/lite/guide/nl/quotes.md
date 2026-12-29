@@ -68,7 +68,7 @@ Is de klant akkoord gegaan met een oudere versie, dan meldt de app: *Deze versie
 1. Open de geaccepteerde offerte en klik op **Order aanmaken**. De order heeft dezelfde regels en toont van welke offerte die komt.
 2. Is het werk klaar, open dan de order en klik op **Conceptfactuur maken**.
 
-Alle orders staan onder **Verkoop → Orders**. Ga verder met [Een testfactuur schrijven en corrigeren](invoices.md).
+Alle orders staan onder **Verkoop → Orders**. Ga verder met [Een factuur schrijven en corrigeren](invoices.md).
 
 ## Een offerte opnieuw gebruiken
 

@@ -11,7 +11,7 @@ Het voorbeeld is kleiner dan een bedrijf dat u zelf aanmaakt. Er zijn geen factu
 
 Het voorbeeld opent altijd in het Engels. U wijzigt dat onder **Instellingen → Taal en notatie**, in het veld **Interface**. In het Engels heet dat ‘Settings → Language and formats’ en het veld ‘UI’.
 
-Een gele regel bovenaan meldt dat dit demogegevens zijn. Klik niet op de knop **Voor een echt bedrijf gebruiken**. U kunt dat niet ongedaan maken.
+Een gele regel bovenaan meldt dat dit demogegevens zijn. De knop **Uw eigen bedrijf instellen** daar opent de [installatiehulp](create-business.md). Het voorbeeldbedrijf blijft zoals het is.
 
 ## Onderdelen uit de voorraad halen
 

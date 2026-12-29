@@ -34,7 +34,7 @@ In a small window the menu is hidden. Press **Tasks** at the top left to open it
 - **Revenue**, **Expenses** and **Profit** of this year so far.
 - **VAT in the books**: the balance of your VAT accounts today. It is not a tax return.
 
-The line **Test book · No live billing** reminds you that the business is for testing.
+The line **Test book · Numbers marked TEST** reminds you that a business is only for practising. Your own business shows **Not reviewed by a tax adviser** instead.
 
 ## Find a document
 

@@ -4,7 +4,7 @@ Here you keep what you need to prepare the wages: who works for you, the hours, 
 
 *The app does not calculate wages, taxes or social insurance.* It does not pay anybody and does not write payslips. No tax adviser has reviewed this function. The app sends nothing to an authority.
 
-Only the owner sees these pages. Do not enter real employees. Use an invented name, like `Ada Test` in this chapter.
+Only the owner sees these pages. What you enter here is personal data of your employees, and [the files on your computer are not encrypted](where-data-lives.md#protect-your-computer). Enter only what you need. The example uses the invented name `Ada Test`.
 
 If you do not see **People** in the menu, [show the module](find-your-way.md#show-only-what-you-need).
 

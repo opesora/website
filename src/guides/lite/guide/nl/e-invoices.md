@@ -2,7 +2,7 @@
 
 Een e-factuur (E-Rechnung) bevat de gegevens van een factuur in een vorm die een programma kan lezen. In Duitsland zijn er twee gangbare soorten. *XRechnung* is een gegevensbestand in XML. *ZUGFeRD* is een pdf die u gewoon kunt lezen, met dezelfde gegevens erin. Een gewone pdf is geen e-factuur.
 
-De app kan een e-factuur van een leverancier controleren. De app kan er ook een maken voor uw eigen testfactuur. Vraag uw adviseur wanneer u e-facturen moet versturen of accepteren.
+De app kan een e-factuur van een leverancier controleren. De app kan er ook een maken voor uw eigen factuur. Vraag uw adviseur wanneer u e-facturen moet versturen of accepteren.
 
 Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie. De app stuurt ook geen facturen naar klanten.
 
@@ -21,7 +21,7 @@ Voeg de leverancier eerst toe aan de [stamgegevens](customers-suppliers.md), met
 
 In **Btw-specificatie** toont de laatste kolom de btw. `S` betekent een verkoop met het normale of verlaagde tarief. `C62` is de code voor *stuk*.
 
-De app bewaart het bestand precies zoals u het hebt ontvangen. U vindt het bij de [inkoopfactuur](bills.md). Een pilotversie mag niet uw enige exemplaar bevatten. Bewaar het origineel dus ook buiten de app.
+De app bewaart het bestand precies zoals u het hebt ontvangen. U vindt het bij de [inkoopfactuur](bills.md). Bewaar het origineel ook buiten de app, zodat u nooit van één exemplaar afhankelijk bent.
 
 Is er een fout, voer de factuur dan niet met de hand in om de fout te omzeilen. Vraag de leverancier om een gecorrigeerd bestand.
 
@@ -41,12 +41,12 @@ De app controleert verplichte gegevens, totalen en btw. Op het scherm staat *ker
 Het bedrijf moet in Duitsland zijn gevestigd. De app maakt alleen een e-factuur als alle gegevens er zijn op het moment dat u de testfactuur uitreikt.
 
 1. Open **Instellingen → Beschikbaarheid per land** en klik op **Nummerreeksen instellen**.
-2. Vul een **Voorvoegsel** in voor **Facturen** en een ander voor **Creditnota’s en annuleringen**, bijvoorbeeld `RE-2026-` en `GS-2026-`. Klik op **Opslaan**. Testfacturen krijgen nog steeds een `TEST-`-nummer.
+2. Uw eigen bedrijf heeft al nummerreeksen. Vul bij een oefenbedrijf een **Voorvoegsel** in voor **Facturen** en een ander voor **Creditnota’s en annuleringen**, bijvoorbeeld `RE-2026-` en `GS-2026-`, en klik op **Opslaan**. De facturen daarvan krijgen nog steeds een `TEST-`-nummer.
 3. Open **Instellingen → Huisstijl**. Vul het adres en het belastingnummer of btw-id in. Vul bij **Gegevens voor e-facturen** de contactpersoon, telefoon, e-mail en IBAN in. Klik op **Opslaan**.
 4. Ga terug naar **Beschikbaarheid per land**. Vul alles aan wat onder **Ontbreekt nog** staat.
 5. Geef de klant in de [stamgegevens](customers-suppliers.md) een adres, een land en een contactpersoon met e-mailadres. Kies bij **Factuurvorm** wat de klant wil ontvangen.
 
-Daarna controleert de app elke factuur voordat die wordt uitgereikt. Ontbreekt een verplicht gegeven, zoals een adres, dan noemt de app het en wordt de factuur niet uitgereikt. Ontbreekt alleen een gegeven voor de e-factuur, zoals het telefoonnummer of het IBAN, dan reikt de app de factuur uit zonder e-factuur.
+Daarna controleert de app elke factuur voordat die wordt uitgereikt. Ontbreekt een verplicht gegeven, zoals een adres, dan noemt de app het en wordt de factuur niet uitgereikt. Ontbreekt alleen een gegeven voor de e-factuur, zoals het telefoonnummer of het IBAN, dan reikt de app de factuur uit zonder e-factuur. In uw eigen bedrijf weigert de app de factuur dan en noemt het ontbrekende gegeven, omdat het bestand later niet kan worden toegevoegd. Er wordt geen nummer gebruikt. Bij een klant die als particulier is gemarkeerd, vraagt de app deze gegevens voor de e-factuur niet.
 
 Een klant bij de overheid kan een **Routing-ID voor e-facturen (Leitweg-ID)** hebben. Vul die in bij de klant.
 
@@ -81,7 +81,7 @@ Voor uw adviseur.
 Beide bevatten dezelfde gegevens:
 
 - nummer, datum, vervaldatum en het type: 380 voor een factuur, 381 voor een creditnota of annulering
-- de vermelding `TEST ONLY. Keine echte Rechnung. Keine Zahlung.` (geen echte factuur, geen betaling)
+- alleen in een oefenbedrijf: de vermelding `TEST ONLY. Keine echte Rechnung. Keine Zahlung.` (geen echte factuur, geen betaling)
 - de referentie die u bij het uitreiken hebt ingevuld, of de routing-ID
 - naam, adres, belastingnummer of btw-id en contactpersoon van de verkoper, en naam, adres en e-mail van de koper
 - regels met aantal, eenheid, prijs en btw-tarief
@@ -97,7 +97,7 @@ Kies uw eigen XML-bestand onder **E-factuur importeren**. De app toont de inhoud
 
 ## De bestanden aan uw adviseur geven
 
-Zeg erbij dat dit testbestanden uit een pilotversie zijn. Vraag de adviseur om de btw-vermeldingen bij verkopen zonder btw te controleren, en ook het type van creditnota’s en de manier waarop u ontvangen e-facturen moet bewaren.
+Zeg erbij dat niemand deze bestanden heeft beoordeeld. Vraag de adviseur om de btw-vermeldingen bij verkopen zonder btw te controleren, en ook het type van creditnota’s en de manier waarop u ontvangen e-facturen moet bewaren.
 
 ## Bekende beperkingen
 

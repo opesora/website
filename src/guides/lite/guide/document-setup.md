@@ -10,7 +10,7 @@ You need to be the owner of the business to change these settings.
 2. Under **Logo**, choose a PNG or JPEG file. You can work without one.
 3. Check the **Name** and enter the **Address**.
 4. Enter how customers reach you under **Contact**.
-5. Enter your tax number or VAT ID under **Registration**, and your invented account under **Bank details**.
+5. Enter your tax number or VAT ID under **Registration**, and your bank account under **Bank details**.
 6. Under **Terms**, write the sentence that every new quote and invoice starts with, for example `Payable within 14 days.`
 7. Press **Preview** PDF and check the result.
 8. Press **Save**.

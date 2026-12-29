@@ -71,7 +71,7 @@ In zwei Fällen gibt es keinen Vorschlag, und die Steuer beträgt 0 %: Der Kunde
 
 Diese beiden Buchungen können Sie in einem deutschen Unternehmen ausprobieren:
 
-1. Stellen Sie eine Testrechnung über 1.000 € mit UST19 und dem Datum 10.11.2026 aus. Die App schlägt 190 € auf. Der Kunde schuldet 1.190 €. Siehe [Eine Testrechnung schreiben und korrigieren](invoices.md).
+1. Stellen Sie eine Testrechnung über 1.000 € mit UST19 und dem Datum 10.11.2026 aus. Die App schlägt 190 € auf. Der Kunde schuldet 1.190 €. Siehe [Eine Rechnung schreiben und korrigieren](invoices.md).
 2. Erfassen Sie eine Lieferantenrechnung über 100 € mit UST19 und dem Datum 12.11.2026. Die Steuer beträgt 19 €, und Sie schulden 119 €. Siehe [Lieferantenrechnungen und Ausgaben erfassen](bills.md).
 
 ## Die Umsatzsteuerübersicht lesen

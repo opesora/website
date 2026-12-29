@@ -1,10 +1,10 @@
 # Handbuch für Desktop Lite
 
-Desktop Lite ist eine Pilotversion. Verwenden Sie nur Testdaten. Keine Steuerberatung hat die App geprüft, und sie sendet nichts an eine Behörde. Beginnen Sie mit [Was Desktop Lite ist und was nicht](what-this-is.md).
+Keine Steuerberatung hat Desktop Lite geprüft, und die App sendet nichts an eine Behörde. Sie sind für Ihre Rechnungen, Bücher und Steuererklärungen verantwortlich. Beginnen Sie mit [Was Desktop Lite ist und was nicht](what-this-is.md).
 
 ## Erste Schritte
 
-- [Was Desktop Lite ist und was nicht](what-this-is.md): Was die App heute kann, wofür Sie sie nicht verwenden dürfen und wer Ihre Daten sehen kann.
+- [Was Desktop Lite ist und was nicht](what-this-is.md): Was die App heute kann, was Sie wissen sollten, bevor Sie sich auf sie verlassen, und wer Ihre Daten sehen kann.
 - [Die App installieren und starten](install.md): Was Ihr Computer braucht, wie Sie die App installieren und was Sie zuerst sehen.
 - [Ihr Unternehmen anlegen](create-business.md): Die geführte Einrichtung, Schritt für Schritt.
 - [Das Beispielunternehmen ausprobieren](example-business.md): Eine kleine Werkstatt mit erfundenen Daten, in der Sie nichts kaputt machen können.
@@ -17,7 +17,7 @@ Desktop Lite ist eine Pilotversion. Verwenden Sie nur Testdaten. Keine Steuerber
 - [Leistungen und Produkte verwalten](items.md): Anlegen, was Sie verkaufen, mit Einheit, Preis, Kategorie und Steuer.
 - [Ihre Dokumente einrichten](document-setup.md): Ihr Logo und Ihre Firmendaten, eigene Felder und die Schritte, die ein Dokument durchlaufen muss.
 - [Ein Angebot schreiben und zum Auftrag machen](quotes.md): Vom ersten Preis bis zum angenommenen Auftrag.
-- [Eine Testrechnung schreiben und korrigieren](invoices.md): Eine Testrechnung ausstellen, ihr PDF erzeugen und sie gutschreiben oder stornieren.
+- [Eine Rechnung schreiben und korrigieren](invoices.md): Eine Rechnung ausstellen, ihr PDF erzeugen und sie gutschreiben oder stornieren.
 - [Sehen, wer Ihnen Geld schuldet, und mahnen](reminders.md): Kundensalden, überfällige Rechnungen und Zahlungserinnerungen.
 - [Lieferantenrechnungen und Ausgaben erfassen](bills.md): Rechnungen und bezahlte Ausgaben eingeben, den Originalbeleg anhängen und sehen, was Sie schulden.
 - [Einen Kontoauszug importieren und Zahlungen abgleichen](bank.md): Bankzeilen einlesen und jede mit einer Rechnung, einem Beleg oder einer Ausgabe verbinden.
@@ -43,7 +43,7 @@ Desktop Lite ist eine Pilotversion. Verwenden Sie nur Testdaten. Keine Steuerber
 
 ## Deutschland
 
-- [Sehen, was für Deutschland freigegeben ist](germany-status.md): Was die Freigabeprüfung sagt und warum echte Rechnungen, Bücher und Meldungen gesperrt sind.
+- [Sehen, was für Deutschland geprüft ist](germany-status.md): Was noch niemand geprüft hat und was die deutschen Funktionen können.
 - [Die Werte für die Umsatzsteuer-Voranmeldung lesen](vat-return.md): Werte nach den Zeilen des Formulars. Die App sendet sie nicht.
 - [Die Zusammenfassende Meldung vorbereiten](eu-sales-list.md): Verkäufe an Unternehmen in anderen EU-Ländern.
 - [Die OSS-Meldung vorbereiten](one-stop-shop.md): Verkäufe an Verbraucher in anderen EU-Ländern.

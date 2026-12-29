@@ -24,26 +24,26 @@
     ]
   },
   "lite": {
-    "version": "0.1.16",
-    "tag": "desktop-lite-v0.1.16",
+    "version": "0.1.17",
+    "tag": "desktop-lite-v0.1.17",
     "files": [
       {
         "system": "windows",
-        "name": "Desktop-Lite-0.1.16-Setup.exe",
-        "size": 12180208,
-        "sha256": "5cd273bf45febc70943fff8dee0c932d086af48d0c6cfe2a86ba015568ac5ef8"
+        "name": "Desktop-Lite-0.1.17-Setup.exe",
+        "size": 12266144,
+        "sha256": "ecbba5c1fc8547fc8a76bc00e99d730fefc7a46e5bcefcba9e95e5be5d322b52"
       },
       {
         "system": "linux",
-        "name": "Desktop-Lite-0.1.16-Linux-x64.deb",
-        "size": 19927754,
-        "sha256": "586360c2ff9f6a828d3a8c43d4330268409a4ee324f642092bdbbe5beda33396"
+        "name": "Desktop-Lite-0.1.17-Linux-x64.deb",
+        "size": 20118040,
+        "sha256": "980d2f1f8f220bf74bf2fbb5370dcd3f8a4cbdf04a3dfb474039a1204902ff1d"
       },
       {
         "system": "linux",
-        "name": "Desktop-Lite-0.1.16-Linux-x64.rpm",
-        "size": 19932902,
-        "sha256": "8ffaf9d7aafb4de95204fde818a687a70b05b6fa390fedeaff706495974d4314"
+        "name": "Desktop-Lite-0.1.17-Linux-x64.rpm",
+        "size": 20122823,
+        "sha256": "659c323baeade63145668411f2de5aef0fa578647aeb6638045005d14e89f08e"
       }
     ]
   }

@@ -1,10 +1,21 @@
-# Eine Testrechnung schreiben und korrigieren
+# Eine Rechnung schreiben und korrigieren
 
-Die App schreibt nur Testrechnungen. Ihre Nummer beginnt mit `TEST-INV`, und auf dem Bildschirm steht immer **Testbuch · Keine echte Abrechnung**. *Schicken Sie sie nicht an einen echten Kunden.* Echte Rechnungen sind gesperrt.
+In Ihrem eigenen Unternehmen bekommt eine Rechnung die nächste Nummer aus Ihrem eigenen Nummernkreis, zum Beispiel `RE-0001`, und Sie können sie Ihrem Kunden schicken. In einem Übungsunternehmen und im Beispielunternehmen beginnt die Nummer mit `TEST-INV`, und auf dem Bildschirm steht **Testbuch · Nummern mit TEST**. *Schicken Sie keine Rechnung mit `TEST-`Nummer an einen Kunden.*
+
+Bilder und Schritte stammen aus einem Übungsunternehmen. In Ihrem eigenen Unternehmen heißen zwei Schaltflächen anders: **Rechnung ausstellen** und **Buchung bestätigen**.
 
 Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
 
 Eine Rechnung entsteht in zwei Schritten. Ein *Entwurf* ist noch frei: Sie können ihn ändern oder liegen lassen. Beim *Ausstellen* bekommt die Rechnung ihre Nummer und kommt in Ihre Bücher. Danach können Sie sie nicht mehr ändern, sondern nur mit einem weiteren Dokument korrigieren. Bücher werden so geführt, damit niemand sie unbemerkt ändern kann.
+
+## Ihre erste echte Rechnung vorbereiten
+
+1. Geben Sie unter **Einstellungen → Firmendesign** Ihren Namen, Ihre Adresse und Ihre Steuernummer oder USt-IdNr. ein. In Deutschland geben Sie dort auch Ansprechperson, Telefon, E-Mail und IBAN ein, weil die [E-Rechnung](e-invoices.md) sie braucht.
+2. Öffnen Sie **Einstellungen → Länderstand**. Unter **Nächste Nummer** steht die Nummer, die die nächste Rechnung bekommt. Bis zur ersten Rechnung können Sie die Nummernkreise ändern.
+3. Geben Sie beim Kunden die vollständige Adresse ein.
+4. Stellen Sie eine Rechnung aus, speichern Sie das PDF und lesen Sie jede Zeile. Fragen Sie Ihre Steuerberatung, ob etwas fehlt, bevor Sie die Rechnung verschicken.
+
+Wenn Sie nach dem Ausstellen einen Fehler finden, [stornieren Sie die Rechnung](#die-ganze-rechnung-stornieren). Die App löscht keine Nummer und vergibt keine zweimal.
 
 ## Einen Rechnungsentwurf anlegen
 

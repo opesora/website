@@ -4,7 +4,7 @@ Ihre Bank sagt, was mit Ihrem Geld wirklich passiert ist. Ihre Bücher sagen, wa
 
 Die App verbindet sich nicht mit Ihrer Bank. Sie speichern bei Ihrer Bank eine Datei und importieren sie hier.
 
-Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde. Verwenden Sie einen erfundenen Kontoauszug, nicht Ihren echten.
+Keine Steuerberatung hat diese Funktion geprüft. Die App sendet nichts an eine Behörde.
 
 ## So funktioniert es
 

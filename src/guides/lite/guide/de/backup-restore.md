@@ -75,6 +75,21 @@ Das hilft auf einem neuen Computer oder wenn die Wiederherstellungspunkte weg si
 5. Klicken Sie auf **Wiederherstellung bestätigen**.
 
 Wenn das Unternehmen auf diesem Computer noch nicht vorhanden ist, fügt die App es hinzu. Wenn es schon da ist, ersetzt die Sicherung es, und Sie können [das rückgängig machen](#eine-wiederherstellung-rückgängig-machen).
+## Ihre Daten mitnehmen
+
+Sie können ein Unternehmen auch als gewöhnliche Dateien speichern, die andere Programme lesen können, zum Beispiel für Ihre Steuerberatung oder für einen Neuanfang.
+
+1. Klicken Sie oben links auf den Namen Ihres Unternehmens.
+2. Klicken Sie auf **Alles als Dateien speichern** und wählen Sie einen Ort.
+
+Sie bekommen eine ZIP-Datei mit:
+
+- Tabellen mit Kunden, Lieferanten, Leistungen, Dokumenten, Eingangsrechnungen, Buchungen, Salden und offenen Beträgen (CSV),
+- Ihren originalen PDFs, E-Rechnungen, Eingangsrechnungen und Belegen,
+- der Excel-Datei `start-again.xlsx`. Die geführte Einrichtung eines neuen Unternehmens [kann sie lesen](import-formats.md). Sie enthält Kunden, Lieferanten, Leistungen, offene Beträge, Bank und Kasse. Alle anderen Salden werden zu einem Betrag.
+
+*Die Dateien sind nicht verschlüsselt, und das ist keine Sicherung.* Nur eine Sicherungsdatei bringt dieselben Bücher mit Verlauf und Nummern zurück.
+
 
 ## Ihre Sicherung testen
 

@@ -2,7 +2,7 @@
 
 Een leveranciersfactuur is een factuur die iemand aan u stuurt. In de app heet die inkoopfactuur. Als u de factuur invoert, kent de app uw kosten, wat u nog moet betalen en wanneer. De app betaalt niets. U betaalt bij uw bank en legt de betaling daarna hier vast.
 
-Wat u invoert, zijn testboekingen. Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
+Geen belastingadviseur heeft deze functie gecontroleerd. De app verstuurt niets naar een instantie.
 
 Er zijn twee formulieren:
 
@@ -29,7 +29,7 @@ Cloudhaus Hosting rekent voor december € 100 plus 19% btw.
 
 12. Vergelijk het totaal met het totaal op de factuur, hier € 119,00. Klik daarna op **Testboeking bevestigen**. Is het totaal anders, klik dan op **Bewerken** en controleer het nettobedrag en de btw.
 
-De factuur krijgt een eigen nummer, zoals `TEST-BILL-00001`, en staat in de lijst. U kunt het origineel altijd openen vanuit de factuur.
+De factuur krijgt een eigen nummer, zoals `BILL-00001`, of `TEST-BILL-00001` in een oefenbedrijf. De factuur staat daarna in de lijst. U kunt het origineel altijd openen vanuit de factuur.
 
 Op het formulier past één bedrag met één btw-tarief. Een factuur met twee tarieven past er niet op. Open **Invoer-btw en gemengd gebruik** alleen als u goederen invoert of iets deels privé gebruikt. Vraag uw adviseur om raad over beide.
 
