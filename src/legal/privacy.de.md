@@ -44,7 +44,11 @@ Bei jeder Internetverbindung sieht der Server Ihre Netzwerkadresse (IP-Adresse).
 
 ## Die Website
 
-opesora.com setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt nichts von anderen Anbietern. Downloads zählen und protokollieren wir nicht. Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
+opesora.com setzt keine Cookies. Um zu sehen, ob die Website genutzt wird, zählen wir Seitenaufrufe mit Cloudflare Web Analytics. Dafür lädt Ihr Browser ein kleines Skript von Cloudflare. Es übermittelt die Adresse der Seite, die Seite, von der Sie kommen, und wie schnell die Seite geladen wurde. Mit der Anfrage erhält Cloudflare auch Ihre Netzwerkadresse und die Art des Browsers und leitet daraus das Land ab.
+
+Nach Angaben von Cloudflare speichert das Skript nichts auf Ihrem Gerät und liest dort keine gespeicherten Daten, und die Netzwerkadresse wird im nächstgelegenen Rechenzentrum verworfen. Cloudflare bewahrt die einzelnen Einträge sieben Tage auf und zeigt uns Zusammenfassungen der letzten sechs Monate. Wir sehen nur Summen, keine einzelnen Besucher. Rechtsgrundlage ist unser berechtigtes Interesse zu wissen, ob und wie die Website genutzt wird (Art. 6 Abs. 1 Buchst. f DSGVO). Sie können die Zählung mit einem Werbeblocker oder durch Abschalten von JavaScript verhindern. Die Website funktioniert auch dann.
+
+Downloads zählen und protokollieren wir nicht. Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
 
 ## Wer Daten erhält
 
@@ -91,4 +95,4 @@ Sie müssen uns keine Daten geben. Desktop Lite funktioniert auch ohne Nachricht
 
 ## Änderungen
 
-Wir ändern diese Seite, wenn das Programm oder unsere Server anders mit Daten umgehen. Stand: 28. Dezember 2026.
+Wir ändern diese Seite, wenn das Programm oder unsere Server anders mit Daten umgehen. Stand: 29. Dezember 2026.

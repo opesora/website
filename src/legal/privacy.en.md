@@ -44,7 +44,11 @@ Every internet connection shows your network address (IP address) to the server.
 
 ## The website
 
-opesora.com sets no cookies, uses no analytics and loads nothing from other providers. We do not count or record downloads. Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
+opesora.com sets no cookies. To see whether the site is used, we count page views with Cloudflare Web Analytics. For this your browser loads a small script from Cloudflare. It sends the address of the page, the page you came from and how fast the page loaded. With the request Cloudflare also receives your network address and the type of browser, from which it derives the country.
+
+According to Cloudflare, the script stores nothing on your device and reads no stored data, and the network address is discarded at the nearest data centre. Cloudflare keeps the single entries for seven days and shows us summaries of the last six months. We see only totals, not individual visitors. The legal basis is our legitimate interest in knowing whether and how the site is used (Art. 6(1)(f) GDPR). You can prevent the count with an ad blocker or by switching off JavaScript. The site works without it.
+
+We do not count or record downloads. Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
 
 ## Who receives data
 
@@ -91,4 +95,4 @@ You do not have to give us any data. Desktop Lite works without messages, report
 
 ## Changes
 
-We change this page when the program or our servers handle data differently. Version of 28 December 2026.
+We change this page when the program or our servers handle data differently. Version of 29 December 2026.
