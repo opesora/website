@@ -23,6 +23,7 @@ export default {
     shots: 'Screenshots show real program screens with invented sample data.',
   },
   names: { press: 'Press', lite: 'Desktop Lite' },
+  missing: { title: 'This page does not exist', text: 'The address is misspelled, or the page has moved. Try one of these:' },
   legal: {
     privacy: { path: 'privacy/', name: 'Privacy', title: 'Privacy | Opesora', description: 'Which data Opesora Desktop Lite and opesora.com process, why and for how long.' },
     imprint: { path: 'legal-notice/', name: 'Legal notice', title: 'Legal notice | Opesora', description: 'Who provides opesora.com and how to get in touch.' },

@@ -23,6 +23,7 @@ export default {
     shots: 'На знімках справжні екрани програм із вигаданими даними.',
   },
   names: { press: 'Press', lite: 'Desktop Lite' },
+  missing: { title: 'Такої сторінки немає', text: 'Адресу введено з помилкою або сторінку перенесено. Перейдіть сюди:' },
   legal: {
     privacy: { path: 'pryvatnist/', name: 'Приватність', title: 'Приватність | Opesora', description: 'Які дані обробляють Opesora Desktop Lite та opesora.com, навіщо і як довго.' },
     imprint: { path: 'pravova-informatsiia/', name: 'Правова інформація', title: 'Правова інформація | Opesora', description: 'Хто підтримує opesora.com і як із нами зв’язатися.' },

@@ -13,6 +13,7 @@ const root = new URL('./dist/', import.meta.url);
 const languages = [de, en, nl, uk];
 // The programs are not in the repository. stage-downloads.mjs puts them into downloads/ and lists them here.
 const downloads = JSON.parse(readFileSync(new URL('./src/downloads.json', import.meta.url), 'utf8'));
+const product = { press: 'Opesora Press', lite: 'Opesora Desktop Lite' };
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
 const url = (c, page) => c.base + (paths[page] ?? (page === 'guides' ? c.guides.path : c.legal[page].path));
 // Every guide in every language it has. A page links to its own language, and to English where that is missing.
@@ -210,6 +211,23 @@ function markdown(source) {
 }
 const legalPage = (page) => (c) => `<article class="wrap legal">${markdown(text(c, page))}</article>`;
 
+// What the page is about, for search engines, see https://schema.org. Only facts that the page states too.
+const systems = { press: 'Windows, Linux, macOS', lite: 'Windows, Linux' };
+const kinds = { press: 'WebApplication', lite: 'BusinessApplication' };
+function facts(c, key) {
+  if (key === 'home') return { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Opesora', url: domain + c.base, inLanguage: c.lang };
+  if (!systems[key]) return null;
+  return {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product[key], description: c[key].description,
+    url: domain + url(c, key), image: `${domain}/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-social.jpg`,
+    applicationCategory: kinds[key], operatingSystem: systems[key], inLanguage: c.lang,
+    ...(key === 'lite' ? { softwareVersion: downloads.version } : {}),
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  };
+}
+const missing = (c) => `<article class="wrap legal"><h1>${esc(c.missing.title)}</h1><p>${esc(c.missing.text)}</p><ul>${['home', 'press', 'lite', 'guides']
+  .map((k) => `<li><a href="${url(c, k)}">${esc({ home: c.ui.home, guides: c.guides.name }[k] ?? c.names[k])}</a></li>`).join('')}</ul></article>`;
+
 // `at` is set for a page of a guide: { title, description, url, others }. `others` has the address of the same
 // page in every language it exists in. Where it is missing, the language link leads to the page with all guides.
 function layout(c, key, body, at) {
@@ -225,7 +243,12 @@ function layout(c, key, body, at) {
   const versions = languages.filter(same);
   const alternates = versions.length < 2 ? '' : [...versions.map((o) => [o.lang, o]), ['x-default', en]]
     .map(([lang, o]) => `\n  <link rel="alternate" hreflang="${lang}" href="${domain + same(o)}">`).join('');
-  const social = domain + `/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-1600.webp`;
+  // JPEG at 1200 by 630, because not every service that previews a link reads WebP.
+  const social = domain + `/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-social.jpg`;
+  const data = at ? null : facts(c, key);
+  // The page for a wrong address has no address of its own.
+  const address = key === 'missing' ? '\n  <meta name="robots" content="noindex">' : `
+  <link rel="canonical" href="${here}">${alternates}${at ? `\n  <link rel="alternate" type="text/markdown" href="${at.url}index.md">` : ''}`;
   return `<!doctype html>
 <html lang="${c.lang}">
 <head>
@@ -239,11 +262,13 @@ function layout(c, key, body, at) {
   <meta property="og:description" content="${esc(p.description)}">
   <meta property="og:url" content="${here}">
   <meta property="og:image" content="${social}">
-  <link rel="canonical" href="${here}">${alternates}${at ? `\n  <link rel="alternate" type="text/markdown" href="${at.url}index.md">` : ''}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">${address}
   <link rel="preload" href="/assets/fonts/${c === uk ? 'geist-cyrillic' : 'schibsted-grotesk-latin'}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
-  <script defer src="/assets/site.js"></script>
+  <script defer src="/assets/site.js"></script>${data ? `\n  <script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>` : ''}
 </head>
 <body class="page-${key}">
   <a class="skip" href="#main">${c.ui.skip}</a>
@@ -283,7 +308,12 @@ for (const c of languages) {
     await writeFile(new URL('index.html', dir), layout(c, key, render(c)));
   }
 }
-const product = { press: 'Opesora Press', lite: 'Opesora Desktop Lite' };
+// Cloudflare shows the nearest 404.html above a wrong address, so each language has its own.
+const starts = Object.fromEntries(languages.map((c) => [c.lang, c.base]));
+for (const c of languages) {
+  const at = { title: `${c.missing.title} | Opesora`, description: c.missing.text, url: c.base, others: starts };
+  await writeFile(new URL(`.${c.base}404.html`, root), layout(c, 'missing', missing(c), at));
+}
 const short = (s) => (s.length > 160 ? s.slice(0, s.lastIndexOf(' ', 157)).replace(/[,.;:]$/, '') + ' …' : s);
 for (const [key, versions] of Object.entries(manuals)) {
   for (const g of Object.values(versions)) {

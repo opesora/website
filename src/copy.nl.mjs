@@ -23,6 +23,7 @@ export default {
     shots: 'De afbeeldingen tonen echte programmaschermen met verzonnen voorbeeldgegevens.',
   },
   names: { press: 'Press', lite: 'Desktop Lite' },
+  missing: { title: 'Deze pagina bestaat niet', text: 'Het adres is verkeerd gespeld of de pagina is verplaatst. Ga hier verder:' },
   legal: {
     privacy: { path: 'privacy/', name: 'Privacy', title: 'Privacy | Opesora', description: 'Welke gegevens Opesora Desktop Lite en opesora.com verwerken, waarom en hoelang.' },
     imprint: { path: 'colofon/', name: 'Colofon', title: 'Colofon | Opesora', description: 'Wie opesora.com aanbiedt en hoe u contact opneemt.' },

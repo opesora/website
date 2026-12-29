@@ -3,14 +3,17 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { domain } from './src/site.mjs';
 
 const root = new URL('./dist/', import.meta.url);
-const pages = new Map(readdirSync(root, { recursive: true }).filter((f) => f.endsWith('index.html'))
-  .map((f) => ['/' + f.replaceAll('\\', '/').slice(0, -10), readFileSync(new URL(f.replaceAll('\\', '/'), root), 'utf8')]));
+const pages = new Map(readdirSync(root, { recursive: true }).filter((f) => /(index|404)\.html$/.test(f))
+  .map((f) => ['/' + f.replaceAll('\\', '/').replace(/index\.html$/, ''), readFileSync(new URL(f.replaceAll('\\', '/'), root), 'utf8')]));
 const ids = new Map([...pages].map(([path, html]) => [path, [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])]));
 const problems = [];
 let links = 0;
 for (const [path, html] of pages) {
   const repeated = ids.get(path).filter((id, i, all) => all.indexOf(id) !== i);
   if (repeated.length) problems.push(`${path}: repeated id ${repeated}`);
+  for (const [, data] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(data);
+  const picture = html.match(/og:image" content="([^"]+)"/)?.[1];
+  if (!picture || !existsSync(new URL('.' + new URL(picture).pathname, root))) problems.push(`${path}: preview picture is missing`);
   if ((html.match(/<h1/g) ?? []).length !== 1) problems.push(`${path}: needs exactly one h1`);
   for (const [, value] of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     const link = new URL(value.replaceAll('&amp;', '&'), domain + path);

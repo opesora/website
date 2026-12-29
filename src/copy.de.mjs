@@ -23,6 +23,7 @@ export default {
     shots: 'Die Bilder zeigen echte Programmansichten mit erfundenen Beispieldaten.',
   },
   names: { press: 'Press', lite: 'Desktop Lite' },
+  missing: { title: 'Diese Seite gibt es nicht', text: 'Die Adresse ist falsch geschrieben, oder die Seite ist umgezogen. Hier geht es weiter:' },
   legal: {
     privacy: { path: 'datenschutz/', name: 'Datenschutz', title: 'Datenschutz | Opesora', description: 'Welche Daten Opesora Desktop Lite und opesora.com verarbeiten, wozu und wie lange.' },
     imprint: { path: 'impressum/', name: 'Impressum', title: 'Impressum | Opesora', description: 'Anbieter von opesora.com und Kontakt.' },
