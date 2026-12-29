@@ -44,7 +44,11 @@ Bij elke internetverbinding ziet de server uw netwerkadres (IP-adres). Onze supp
 
 ## De website
 
-opesora.com plaatst geen cookies, gebruikt geen analysetools en laadt niets van andere aanbieders. We tellen of registreren geen downloads. Cloudflare levert de pagina’s en verwerkt daarvoor uw netwerkadres en de gebruikelijke gegevens van een paginaverzoek, op dezelfde rechtsgrond.
+opesora.com plaatst geen cookies. Om te zien of de website wordt gebruikt, tellen we paginaweergaven met Cloudflare Web Analytics. Daarvoor laadt uw browser een klein script van Cloudflare. Het verstuurt het adres van de pagina, de pagina waar u vandaan komt en hoe snel de pagina is geladen. Met het verzoek ontvangt Cloudflare ook uw netwerkadres en het type browser en leidt daaruit het land af.
+
+Volgens Cloudflare slaat het script niets op uw apparaat op en leest het daar geen opgeslagen gegevens, en wordt het netwerkadres in het dichtstbijzijnde datacenter verwijderd. Cloudflare bewaart de afzonderlijke gegevens zeven dagen en toont ons samenvattingen van de laatste zes maanden. We zien alleen totalen, geen afzonderlijke bezoekers. De rechtsgrond is ons gerechtvaardigd belang om te weten of en hoe de website wordt gebruikt (art. 6, lid 1, onder f, AVG). U kunt de telling voorkomen met een advertentieblokker of door JavaScript uit te schakelen. De website werkt dan ook.
+
+We tellen of registreren geen downloads. Cloudflare levert de pagina’s en verwerkt daarvoor uw netwerkadres en de gebruikelijke gegevens van een paginaverzoek, op dezelfde rechtsgrond.
 
 ## Wie gegevens ontvangt
 
@@ -91,4 +95,4 @@ U hoeft ons geen gegevens te geven. Desktop Lite werkt zonder berichten, rapport
 
 ## Wijzigingen
 
-We passen deze pagina aan als het programma of onze servers anders met gegevens omgaan. Versie van 28 december 2026.
+We passen deze pagina aan als het programma of onze servers anders met gegevens omgaan. Versie van 29 december 2026.

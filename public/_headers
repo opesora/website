@@ -1,7 +1,7 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Content-Security-Policy: default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'
 
 # For assistants. Search engines should show the page, not its Markdown copy.
 /*.md
