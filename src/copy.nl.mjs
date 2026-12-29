@@ -227,7 +227,7 @@ export default {
       quotes: 'Offertes en orders', invoices: 'Een testfactuur schrijven en corrigeren', reminders: 'Openstaande facturen en herinneringen', projects: 'Projecten, taken en uren',
       bills: 'Inkoopfacturen en kosten', 'e-invoices': 'E-facturen', bank: 'Bankafschriften en betalingen afstemmen', 'month-end': 'De maand afsluiten', reports: 'Rapporten lezen',
       stock: 'Voorraad en bestellingen', 'job-cards': 'Werkbonnen', people: 'Personeel', 'germany-status': 'Wat voor Duitsland is vrijgegeven', 'vat-return': 'Cijfers voor de btw-aangifte',
-      datev: 'DATEV-export', 'e-bilanz': 'E-Bilanz', 'where-data-lives': 'Waar uw gegevens staan', 'backup-restore': 'Back-ups maken en herstellen', 'ai-workbench': 'De AI Werkbank',
+      datev: 'DATEV-export', 'e-bilanz': 'E-Bilanz', 'where-data-lives': 'Waar uw gegevens staan', 'backup-restore': 'Back-ups maken en herstellen', 'ai-workbench': 'De AI-werkbank',
     },
     faqTitle: 'Vragen',
     faq: [
