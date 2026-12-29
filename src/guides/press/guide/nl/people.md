@@ -4,7 +4,7 @@ Geef iedereen een eigen account met de rechten die nodig zijn voor het werk.
 
 ## 1. Een rol kiezen
 
-Abonnees kunnen inloggen, bijdragers kunnen eigen concepten schrijven en auteurs kunnen eigen berichten publiceren. Redacteuren kunnen ook andermans berichten bewerken en reacties modereren. Beheerders beheren ook gebruikers en instellingen. [Aangepaste rollen](../../accounts.md#roles).
+Abonnees kunnen inloggen, bijdragers kunnen eigen concepten schrijven en auteurs kunnen eigen berichten publiceren. Redacteuren kunnen ook andermans berichten bewerken en reacties modereren. Beheerders beheren ook gebruikers en instellingen. [Aangepaste rollen](../../nl/accounts.md#rollen).
 
 ## 2. Een account voor Sam maken
 

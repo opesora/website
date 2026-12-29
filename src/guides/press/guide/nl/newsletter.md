@@ -16,6 +16,6 @@ Maak een pagina met het blok **Aanmelden voor de nieuwsbrief**. Publiceer de pag
 
 1. Open in het beheer **Nieuwsbrief** → **Nieuwsbrief schrijven**. Vul **Onderwerp** en **Bericht** in. Controleer via **Voorbeeld** het postadres en de afmeldlink.
 2. Kies **Test naar mij sturen** en lees de mail in de inbox van uw account.
-3. Kies **Verzenden…**. Controleer vóór **Nu verzenden** of alleen het testadres de editie ontvangt. Controleer de tweede mailbox. [Meer verzendopties](../../plugins/newsletter.md).
+3. Kies **Verzenden…**. Controleer vóór **Nu verzenden** of alleen het testadres de editie ontvangt. Controleer de tweede mailbox. [Meer verzendopties](../../nl/plugins/newsletter.md).
 
 ![Voorbeeld van de nieuwsbrief met postadres en afmeldlink](images/newsletter-preview.png)

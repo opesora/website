@@ -46,13 +46,13 @@ Die Namen auf dem Bildschirm sind **fett** gedruckt. [Sprachen einrichten](langu
 
 ## Technische Anleitungen
 
-Die folgenden technischen Anleitungen sind auf Englisch verfügbar.
+Diese Seiten gehen stärker ins Detail. Einige richten sich an die Person, die den Server betreibt.
 
-- [Server-Setup, Linux-Dienste und PostgreSQL](../../install.md)
-- [Konten, Rollen und Zwei-Faktor-Anmeldung](../../accounts.md)
-- [Listen, Begriffe, Medien und Menüs](../../admin.md)
-- [WordPress-Import-Referenz](../../import.md)
-- [Mehrere Seiten auf einem Server](../../multisite.md)
-- [Newsletter](../../plugins/newsletter.md)
-- [Google Analytics und Search Console](../../plugins/google.md)
-- [Einstellungen für den Schreibassistentendienst](../../plugins/assistant.md)
+- [Server-Setup, Linux-Dienste und PostgreSQL](../../de/install.md)
+- [Konten, Rollen und Zwei-Faktor-Anmeldung](../../de/accounts.md)
+- [Listen, Begriffe, Medien und Menüs](../../de/admin.md)
+- [WordPress-Import-Referenz](../../de/import.md)
+- [Mehrere Seiten auf einem Server](../../de/multisite.md)
+- [Newsletter](../../de/plugins/newsletter.md)
+- [Google Analytics und Search Console](../../de/plugins/google.md)
+- [Einstellungen für den Schreibassistentendienst](../../de/plugins/assistant.md)

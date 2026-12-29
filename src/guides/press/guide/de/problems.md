@@ -8,7 +8,7 @@ Wählen Sie das Problem, das Sie gerade sehen.
 
 ## Authenticator verloren
 
-Melden Sie sich mit dem Passwort und einem unbenutzten Wiederherstellungscode an. Streichen Sie den Code von Ihrer Liste. Fehlen auch die Codes, bitten Sie den Eigentümer um [Zurücksetzung](../../accounts.md#profile-and-two-factor-sign-in). Dadurch werden andere Sitzungen beendet. [Richten Sie die App neu ein](people.md#3-zwei-faktor-anmeldung-einrichten).
+Melden Sie sich mit dem Passwort und einem unbenutzten Wiederherstellungscode an. Streichen Sie den Code von Ihrer Liste. Fehlen auch die Codes, bitten Sie den Eigentümer um [Zurücksetzung](../../de/accounts.md#profil-und-zwei-faktor-anmeldung). Dadurch werden andere Sitzungen beendet. [Richten Sie die App neu ein](people.md#3-zwei-faktor-anmeldung-einrichten).
 
 ## Website prüfen
 
@@ -18,7 +18,7 @@ Melden Sie sich mit dem Passwort und einem unbenutzten Wiederherstellungscode an
 
 ## E-Mail kommt nicht an
 
-Prüfen Sie unter **Einstellungen** → **E-Mail-Versand** den SMTP-Server, Port, TLS, Absender und Benutzernamen. Lassen Sie das [Passwort sicher einrichten](../../install.md#mail-and-readers). Speichern Sie die Einstellungen und senden Sie eine Testnachricht an sich selbst. Wählen Sie **Werkzeuge** → **Postausgang** → **Postausgang aktualisieren**. Eine Versandbestätigung bedeutet, dass der Maildienst die Nachricht angenommen hat. Prüfen Sie Adresse und Spamordner. Halten Sie Links zum Zurücksetzen geheim.
+Prüfen Sie unter **Einstellungen** → **E-Mail-Versand** den SMTP-Server, Port, TLS, Absender und Benutzernamen. Lassen Sie das [Passwort sicher einrichten](../../de/install.md#e-mail-und-leser). Speichern Sie die Einstellungen und senden Sie eine Testnachricht an sich selbst. Wählen Sie **Werkzeuge** → **Postausgang** → **Postausgang aktualisieren**. Eine Versandbestätigung bedeutet, dass der Maildienst die Nachricht angenommen hat. Prüfen Sie Adresse und Spamordner. Halten Sie Links zum Zurücksetzen geheim.
 
 ## Upload fehlgeschlagen
 
@@ -26,4 +26,4 @@ Prüfen Sie unter **Medien** die maximale Dateigröße. Öffnen Sie die Datei lo
 
 ## Probleme nach der Aktivierung
 
-[Stellen Sie das vorherige Design wieder her](themes.md#1-anderes-design-ausprobieren) oder wählen Sie unter **Plugins** beim zuletzt aktivierten Plugin **Deaktivieren**. Prüfen Sie die Seite in einem privaten Fenster. Notieren Sie Name, Adresse und Zeitpunkt für den Betreiber. Bei eingefügtem Code hilft der [abgesicherte Modus](../../install.md#safe-mode). [Glossar](glossary.md).
+[Stellen Sie das vorherige Design wieder her](themes.md#1-anderes-design-ausprobieren) oder wählen Sie unter **Plugins** beim zuletzt aktivierten Plugin **Deaktivieren**. Prüfen Sie die Seite in einem privaten Fenster. Notieren Sie Name, Adresse und Zeitpunkt für den Betreiber. Bei eingefügtem Code hilft der [abgesicherte Modus](../../de/install.md#abgesicherter-modus). [Glossar](glossary.md).

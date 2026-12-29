@@ -11,16 +11,19 @@ const anchor = (s) => plain(s).trim().toLowerCase().replaceAll(' ', '-').replace
 const slug = (file) => (file.startsWith('guide/') ? posix.basename(file, '.md') : `reference/${posix.basename(file, '.md')}`);
 const exists = (product, home) => existsSync(new URL(`${home}/README.md`, folder(product)));
 
-// "guide/x.md" is an English chapter and "guide/de/x.md" its translation. Every other file is a reference page.
-// Reference pages exist in English only and belong to the English guide. `english` is its address,
-// `mark` the note behind a link to it, `unwritten` the one for a missing chapter. Returns nothing when the guide has no translation into `lang`.
+const language = (file) => file.match(/^(?:guide\/)?(de|nl|uk)\//)?.[1] ?? 'en';
+
+// "guide/x.md" is an English chapter and "guide/de/x.md" its translation. Every other file is a reference page:
+// "x.md" in English, "de/x.md" in German. A translated guide links to the English page where it has no own one.
+// `english` is the address of the English guide, `mark` the note behind such a link,
+// `unwritten` the note behind a chapter that is not written yet. Returns nothing when the guide has no translation into `lang`.
 export function guide(product, lang, base, english, mark, unwritten) {
   const home = lang === 'en' ? 'guide' : `guide/${lang}`;
   if (!exists(product, home)) return null;
   const reference = (file) => !file.startsWith('guide/');
   const all = readdirSync(folder(product), { recursive: true }).map((f) => f.replaceAll('\\', '/'))
-    .filter((f) => f.endsWith('.md') && (reference(f) || posix.dirname(f) === home));
-  const foreign = (file) => lang !== 'en' && reference(file);
+    .filter((f) => f.endsWith('.md') && (language(f) === lang || (language(f) === 'en' && reference(f))));
+  const foreign = (file) => language(file) !== lang;
   const address = (file) => (file === `${home}/README.md` ? base : `${foreign(file) ? english : base}${slug(file)}/`);
   const [head, ...sections] = read(product, `${home}/README.md`).split(/^## /m);
   const parts = sections.map((section) => {
@@ -28,7 +31,6 @@ export function guide(product, lang, base, english, mark, unwritten) {
     const found = [...section.matchAll(/^(?:-|\d+\.) \[(.+?)\]\((.+?\.md)\)(?:: (.*))?$/gm)]
       .map(([, label, href, purpose]) => ({ file: posix.join(home, href), title: label, purpose }))
       .filter((item) => all.includes(item.file));
-    // A translated guide only links to the English reference pages.
     return { title, items: found.filter((item) => !foreign(item.file)), links: found.filter((item) => foreign(item.file)) };
   }).filter((part) => part.items.length || part.links.length);
 

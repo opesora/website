@@ -36,7 +36,7 @@ node build.mjs
 node check.mjs
 ```
 
-A translated guide is in `src/guides/PRODUCT/guide/LANGUAGE`. It appears by itself once `README.md` is there. Until then the pages link to the English guide and say so. Reference pages exist in English only.
+A translated guide is in `src/guides/PRODUCT/guide/LANGUAGE`. It appears by itself once `README.md` is there. Until then the pages link to the English guide and say so. A translated reference page is in `src/guides/PRODUCT/LANGUAGE`.
 
 The product pages link from a feature to its chapters. The build stops when such a chapter is missing. For a guide without a translation, `chapters` in the copy file gives the names.
 

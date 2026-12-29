@@ -16,6 +16,6 @@ Erstellen Sie eine Seite mit dem Block **Newsletter-Anmeldung**. Veröffentliche
 
 1. Öffnen Sie in der Verwaltung **Newsletter** → **Newsletter schreiben**. Füllen Sie **Betreff** und **Nachricht** aus. Prüfen Sie über **Vorschau** die Anschrift und den Abmeldelink.
 2. Wählen Sie **Test an mich senden** und lesen Sie die Nachricht im Postfach Ihres Kontos.
-3. Wählen Sie **Senden…**. Prüfen Sie vor **Jetzt senden**, dass nur die Testadresse die Ausgabe erhält. Kontrollieren Sie das zweite Postfach. [Weitere Versandoptionen](../../plugins/newsletter.md).
+3. Wählen Sie **Senden…**. Prüfen Sie vor **Jetzt senden**, dass nur die Testadresse die Ausgabe erhält. Kontrollieren Sie das zweite Postfach. [Weitere Versandoptionen](../../de/plugins/newsletter.md).
 
 ![Newsletter-Vorschau mit Postanschrift und Abmeldelink](images/newsletter-preview.png)

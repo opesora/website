@@ -12,7 +12,7 @@ Open als eigenaar **Gereedschap** → **Back-ups** → **Back-upinstellingen**. 
 
 ## 2. Een tweede kopie bewaren
 
-1. Laat een [back-upmap instellen](../../install.md#back-up-a-site) op een andere schijf. Kies bij **Back-ups kopiëren naar** de optie **Back-upmap op server**.
+1. Laat een [back-upmap instellen](../../nl/install.md#een-back-up-van-een-site-maken) op een andere schijf. Kies bij **Back-ups kopiëren naar** de optie **Back-upmap op server**.
 2. Kies **Instellingen opslaan** en **Back-up maken**. Vernieuw de pagina en controleer de tijd van de externe kopie. Controleer bij fouten de [sitestatus](problems.md).
 3. Wijs de rij aan en kies **Downloaden**. Bewaar het zipbestand veilig op een ander apparaat. Dit kan ook zonder servermap.
 
@@ -24,4 +24,4 @@ Bewaar de wachtzin voor versleutelde externe kopieën apart. Zonder deze wachtzi
 2. Kies onder **Back-ups** de eerdere back-up en **Herstellen**. Controleer site en datum. Lees de waarschuwing vóór **Back-up terugzetten**. Press maakt eerst een veiligheidskopie.
 3. Wacht op de bevestiging. Log zo nodig in met het account van toen. Controleer de berichtenlijst en het bewaarde adres. Het testbericht hoort verdwenen te zijn.
 
-Controleer vóór verzending [wijzigingen in nieuwsbriefabonnementen](../../plugins/newsletter.md#restoring-a-backup). [Herstel op een andere server](../../cli.md#restore).
+Controleer vóór verzending [wijzigingen in nieuwsbriefabonnementen](../../nl/plugins/newsletter.md#een-back-up-herstellen). [Herstel op een andere server](../../nl/cli.md#herstellen).
