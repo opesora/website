@@ -69,10 +69,10 @@ export default {
     status: [
       ['Versie', 'Bèta 0.11', 'Pilot 0.1.16'],
       ['Geschikt voor', 'Blogs en bedrijfssites', 'Uitproberen met testgegevens'],
-      ['Draait op', 'Windows, Linux en macOS', 'Windows en Linux, 64-bits'],
+      ['Draait op', 'Windows en Linux, 64-bits', 'Windows en Linux, 64-bits'],
       ['Programmatalen', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
       ['Handleiding', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
-      ['Download', 'In voorbereiding', 'Windows en Linux'],
+      ['Download', 'Windows en Linux', 'Windows en Linux'],
       ['Licentie', 'Freeware', 'Freeware'],
     ],
   },
@@ -83,7 +83,7 @@ export default {
     h1: 'Uw hele website in één programma.',
     lead: 'Opesora Press is een gratis contentmanagementsysteem voor blogs en bedrijfssites. De openbare site, de editor en de API vormen samen één bestand. U hoeft geen aparte databaseserver in te richten.',
     cta: 'Zo begint u',
-    facts: 'Bèta 0.11 · Windows, Linux, macOS · Freeware · Engels, Duits, Oekraïens, Nederlands',
+    facts: 'Bèta 0.11 · Windows, Linux · Freeware · Engels, Duits, Oekraïens, Nederlands',
     heroAlt: 'De editor van Press met het essay ‘Het licht op perron vier’: documentstructuur, de pagina zelf en blokinstellingen',
 
     editorTitle: 'Schrijf op de pagina zelf',
@@ -109,6 +109,15 @@ export default {
     ],
     termNote: 'Op Windows',
     startAfter: 'Probeer het eerst op uw eigen computer. Voor een openbare site draait u hetzelfde programma op een server met uw domein.',
+
+    downloadTitle: 'De bèta downloaden',
+    downloadText: 'Eén archief met het programma en de handleiding. Pak het uit in een nieuwe map en start Press daar. U hebt geen database- of webserver nodig.',
+    systems: {
+      windows: ['Windows', 'Windows 10 of 11, 64-bits', 'Het programma is nog niet ondertekend. Windows waarschuwt daarom dat de uitgever onbekend is. Kies ‘Meer informatie’ en ‘Toch uitvoeren’ als het bestand van deze pagina komt.'],
+      linux: ['Linux', '64-bits pc of server, of ARM, bijvoorbeeld met Ubuntu, Debian of Fedora', 'Uitgeprobeerd op Ubuntu 24.04, Debian 12 en Fedora 42.'],
+      mac: ['macOS', 'In voorbereiding', 'De Mac-versie moet nog op een Mac worden getest.'],
+    },
+    files: { 'windows-amd64': 'Windows', 'linux-amd64': 'Linux, 64-bits', 'linux-arm64': 'Linux op ARM' },
 
     wpTitle: 'Neem uw WordPress-site mee',
     wpText: 'Press leest het standaardexportbestand van WordPress. U ziet wat er gaat gebeuren voordat er iets wordt opgeslagen.',
@@ -148,8 +157,8 @@ export default {
     limitsTitle: 'Wat er nog ontbreekt',
     limits: [
       'Er is nog geen overzicht van beschikbare plug-ins. U installeert plug-ins vanuit een zipbestand.',
-      'De programma’s zijn nog niet ondertekend. Windows en macOS kunnen daarom een waarschuwing tonen.',
-      'De macOS-versie is nog niet op een Mac uitgeprobeerd.',
+      'De programma’s zijn nog niet ondertekend. Windows kan daarom een waarschuwing tonen.',
+      'De Mac-versie is nog in voorbereiding.',
       'Externe opslag voor back-ups en de verzending van nieuwsbrieven zijn getest met vervangende testdiensten, niet met elke echte dienst.',
       'Sommige woorden op openbare pagina’s en in plug-ins zijn nog Engels. Uw site kunt u in elke taal schrijven.',
       'Er worden geen WebP- en AVIF-versies van afbeeldingen gemaakt.',

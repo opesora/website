@@ -4,38 +4,37 @@ For a personal installation, start with [Install Press and sign in](guide/instal
 
 ## Download and verify
 
-Download your platform archive and `SHA256SUMS` from the same trusted source. The local release build writes them to `dist/release/0.11.0/`. The checksum detects changes to the archive. Compare it against a checksum you obtained from a trusted source.
+Download the archive for your system and `SHA256SUMS` from the [Press downloads](https://github.com/opesora/dist/releases) on GitHub. The checksum shows whether your copy is complete and unchanged.
 
 | System | Archive |
 | --- | --- |
-| Windows x64 | `press-0.11.0-windows-amd64.zip` |
-| Linux x64 | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux ARM64 | `press-0.11.0-linux-arm64.tar.gz` |
-| macOS Intel | `press-0.11.0-darwin-amd64.tar.gz` |
-| macOS Apple silicon | `press-0.11.0-darwin-arm64.tar.gz` |
+| Windows x64 | `press-0.11.1-windows-amd64.zip` |
+| Linux x64 | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux ARM64 | `press-0.11.1-linux-arm64.tar.gz` |
+| macOS | In preparation |
 
 On Windows, run PowerShell from the download directory and compare the reported hash to the Windows line in `SHA256SUMS`.
 
 ```powershell
-Get-FileHash .\press-0.11.0-windows-amd64.zip -Algorithm SHA256
-New-Item -ItemType Directory .\press-0.11.0
-tar.exe -xf .\press-0.11.0-windows-amd64.zip -C .\press-0.11.0
-Set-Location .\press-0.11.0
+Get-FileHash .\press-0.11.1-windows-amd64.zip -Algorithm SHA256
+New-Item -ItemType Directory .\press-0.11.1
+tar.exe -xf .\press-0.11.1-windows-amd64.zip -C .\press-0.11.1
+Set-Location .\press-0.11.1
 .\press.exe version
 ```
 
-On Linux or macOS, set `archive` to your file. Use `sha256sum` on Linux or `shasum -a 256` on macOS, and compare the result to the corresponding line in `SHA256SUMS`.
+On Linux, set `archive` to your file and compare the result to the corresponding line in `SHA256SUMS`.
 
 ```sh
-archive=press-0.11.0-linux-amd64.tar.gz
+archive=press-0.11.1-linux-amd64.tar.gz
 sha256sum "$archive"
-mkdir press-0.11.0
-tar -xzf "$archive" -C press-0.11.0
-cd press-0.11.0
+mkdir press-0.11.1
+tar -xzf "$archive" -C press-0.11.1
+cd press-0.11.1
 ./press version
 ```
 
-The macOS archives are unsigned. If Gatekeeper blocks a verified copy, you can review that specific attempt under **System Settings → Privacy & Security** and use **Open Anyway** if you trust the binary. Follow your organisation's rules for unsigned software.
+The programs are not signed yet. If Windows shows “Windows protected your PC” for a verified copy, choose **More info** and **Run anyway** if you trust the program. Follow your organisation’s rules for unsigned software.
 
 ## First start
 
@@ -181,7 +180,7 @@ For a local SQLite installation with default paths see [Update Press](guide/upda
 1. Stop all Press processes that write to the site. Keep a separate copy of the media, installed themes, configuration and setup key. For SQLite, use the currently installed binary's `press backup --output /path/to/new-backup` for a consistent database snapshot plus media and themes. Keep the saved database with those files.
 2. For PostgreSQL, keep a custom-format dump alongside the files. Use the same host, port, user, database and TLS settings as Press. For example, with PostgreSQL client settings and a password file in place, run `pg_dump --host=localhost --port=5432 --username=press --dbname=press --format=custom --no-password --file=press.dump`. Automatic backups require a compatible `pg_dump` on the Press service's PATH and a PostgreSQL connection URI in `PRESS_DATABASE_URL` or `database_url`. Use a client key configuration without an inline `sslpassword`.
 3. Extract the new binary to a new directory and point it at the existing configuration and data directory. Run `press migrate --dry-run` with that configuration to see pending migration numbers.
-4. Start the new binary. Before changing an existing schema, Press writes `backups/<UTC timestamp>-pre-0.11.0.db` in the data directory and keeps the five most recent automatic database backups. SQLite uses `VACUUM INTO`. The PostgreSQL `.db` file is a custom-format dump. Startup refuses to migrate an existing PostgreSQL database if it cannot complete the dump.
+4. Start the new binary. Before changing an existing schema, Press writes `backups/<UTC timestamp>-pre-0.11.1.db` in the data directory and keeps the five most recent automatic database backups. SQLite uses `VACUUM INTO`. The PostgreSQL `.db` file is a custom-format dump. Startup refuses to migrate an existing PostgreSQL database if it cannot complete the dump.
 5. Read the migration log, sign in, and open a published post and its media. A failed migration rolls back the transaction and names the saved backup. To restore after a successful upgrade, stop Press and restore the old binary with the matching database and files. Restore SQLite into a clean data directory so leftover WAL files cannot be applied to the copy. Restore a PostgreSQL dump with `pg_restore --exit-on-error --dbname=press_restore` followed by the dump path, into an empty database configured for the site.
 
 

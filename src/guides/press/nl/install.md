@@ -4,38 +4,37 @@ Begin voor een persoonlijke installatie met [Press installeren en inloggen](../g
 
 ## Downloaden en controleren
 
-Download het archief voor uw platform en `SHA256SUMS` van dezelfde vertrouwde bron. De lokale releasebuild schrijft ze naar `dist/release/0.11.0/`. Met de controlesom ontdekt u wijzigingen in het archief. Vergelijk deze met een controlesom uit een vertrouwde bron.
+Download het archief voor uw systeem en `SHA256SUMS` van de [Press-downloads](https://github.com/opesora/dist/releases) op GitHub. Aan de controlesom ziet u of uw kopie volledig en ongewijzigd is.
 
 | Systeem | Archief |
 | --- | --- |
-| Windows x64 | `press-0.11.0-windows-amd64.zip` |
-| Linux x64 | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux ARM64 | `press-0.11.0-linux-arm64.tar.gz` |
-| macOS Intel | `press-0.11.0-darwin-amd64.tar.gz` |
-| macOS Apple silicon | `press-0.11.0-darwin-arm64.tar.gz` |
+| Windows x64 | `press-0.11.1-windows-amd64.zip` |
+| Linux x64 | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux ARM64 | `press-0.11.1-linux-arm64.tar.gz` |
+| macOS | In voorbereiding |
 
 Voer op Windows PowerShell uit vanuit de downloadmap en vergelijk de getoonde hash met de Windows-regel in `SHA256SUMS`.
 
 ```powershell
-Get-FileHash .\press-0.11.0-windows-amd64.zip -Algorithm SHA256
-New-Item -ItemType Directory .\press-0.11.0
-tar.exe -xf .\press-0.11.0-windows-amd64.zip -C .\press-0.11.0
-Set-Location .\press-0.11.0
+Get-FileHash .\press-0.11.1-windows-amd64.zip -Algorithm SHA256
+New-Item -ItemType Directory .\press-0.11.1
+tar.exe -xf .\press-0.11.1-windows-amd64.zip -C .\press-0.11.1
+Set-Location .\press-0.11.1
 .\press.exe version
 ```
 
-Stel op Linux of macOS `archive` in op uw bestand. Gebruik `sha256sum` op Linux of `shasum -a 256` op macOS en vergelijk het resultaat met de bijbehorende regel in `SHA256SUMS`.
+Stel op Linux `archive` in op uw bestand en vergelijk het resultaat met de bijbehorende regel in `SHA256SUMS`.
 
 ```sh
-archive=press-0.11.0-linux-amd64.tar.gz
+archive=press-0.11.1-linux-amd64.tar.gz
 sha256sum "$archive"
-mkdir press-0.11.0
-tar -xzf "$archive" -C press-0.11.0
-cd press-0.11.0
+mkdir press-0.11.1
+tar -xzf "$archive" -C press-0.11.1
+cd press-0.11.1
 ./press version
 ```
 
-De macOS-archieven zijn niet ondertekend. Als Gatekeeper een gecontroleerde kopie blokkeert, kunt u die specifieke poging bekijken onder **Systeeminstellingen → Privacy en beveiliging** en **Open toch** gebruiken als u het programma vertrouwt. Volg de regels van uw organisatie voor niet-ondertekende software.
+De programma’s zijn nog niet ondertekend. Toont Windows bij een gecontroleerde kopie een blauw waarschuwingsvenster, kies dan **Meer informatie** en **Toch uitvoeren** als u het programma vertrouwt. Volg de regels van uw organisatie voor niet-ondertekende software.
 
 ## Eerste start
 
@@ -181,7 +180,7 @@ Zie [Press bijwerken](../guide/nl/update.md) voor een lokale SQLite-installatie 
 1. Stop alle Press-processen die naar de site schrijven. Bewaar een aparte kopie van de media, geïnstalleerde thema’s, configuratie en installatiesleutel. Gebruik bij SQLite `press backup --output /path/to/new-backup` van het nu geïnstalleerde programma voor een consistente databasesnapshot met media en thema’s. Bewaar de opgeslagen database bij die bestanden.
 2. Bewaar bij PostgreSQL een dump in custom-formaat bij de bestanden. Gebruik dezelfde host, poort, gebruiker, database en TLS-instellingen als Press. Als de PostgreSQL-clientinstellingen en een wachtwoordbestand klaarstaan, voert u bijvoorbeeld `pg_dump --host=localhost --port=5432 --username=press --dbname=press --format=custom --no-password --file=press.dump` uit. Automatische back-ups vereisen een compatibele `pg_dump` in het PATH van de Press-service en een PostgreSQL-verbindings-URI in `PRESS_DATABASE_URL` of `database_url`. Gebruik een configuratie voor de clientsleutel zonder inline `sslpassword`.
 3. Pak het nieuwe programma uit in een nieuwe map en laat het naar de bestaande configuratie en gegevensmap verwijzen. Voer met die configuratie `press migrate --dry-run` uit om de nummers van openstaande migraties te zien.
-4. Start het nieuwe programma. Voordat Press een bestaand schema wijzigt, schrijft het `backups/<UTC timestamp>-pre-0.11.0.db` in de gegevensmap en bewaart het de vijf meest recente automatische databaseback-ups. SQLite gebruikt `VACUUM INTO`. Het `.db`-bestand van PostgreSQL is een dump in custom-formaat. Bij het starten weigert Press een bestaande PostgreSQL-database te migreren als de dump niet kan worden voltooid.
+4. Start het nieuwe programma. Voordat Press een bestaand schema wijzigt, schrijft het `backups/<UTC timestamp>-pre-0.11.1.db` in de gegevensmap en bewaart het de vijf meest recente automatische databaseback-ups. SQLite gebruikt `VACUUM INTO`. Het `.db`-bestand van PostgreSQL is een dump in custom-formaat. Bij het starten weigert Press een bestaande PostgreSQL-database te migreren als de dump niet kan worden voltooid.
 5. Lees het migratielogboek, log in en open een gepubliceerd bericht en de bijbehorende media. Een mislukte migratie draait de transactie terug en vermeldt de opgeslagen back-up. Om na een geslaagde upgrade te herstellen, stopt u Press en zet u het oude programma met de bijbehorende database en bestanden terug. Herstel SQLite in een schone gegevensmap, zodat achtergebleven WAL-bestanden niet op de kopie worden toegepast. Herstel een PostgreSQL-dump met `pg_restore --exit-on-error --dbname=press_restore`, gevolgd door het pad van de dump, in een lege database die voor de site is geconfigureerd.
 
 

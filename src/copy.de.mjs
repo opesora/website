@@ -69,10 +69,10 @@ export default {
     status: [
       ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
-      ['Läuft auf', 'Windows, Linux und macOS', 'Windows und Linux, 64 Bit'],
+      ['Läuft auf', 'Windows und Linux, 64 Bit', 'Windows und Linux, 64 Bit'],
       ['Programmsprachen', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
       ['Handbuch', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
-      ['Download', 'In Vorbereitung', 'Windows und Linux'],
+      ['Download', 'Windows und Linux', 'Windows und Linux'],
       ['Lizenz', 'Freeware', 'Freeware'],
     ],
   },
@@ -83,7 +83,7 @@ export default {
     h1: 'Ihre ganze Website in einem Programm.',
     lead: 'Opesora Press ist ein kostenloses Redaktionssystem für Blogs und Firmenseiten. Öffentliche Seite, Editor und API sind eine einzige Datei. Einen eigenen Datenbankserver brauchen Sie nicht.',
     cta: 'So fangen Sie an',
-    facts: 'Beta 0.11 · Windows, Linux, macOS · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
+    facts: 'Beta 0.11 · Windows, Linux · Freeware · Deutsch, Englisch, Ukrainisch, Niederländisch',
     heroAlt: 'Der Editor von Press mit dem Essay „Das Licht an Gleis vier“: Gliederung, Seite und Einstellungen',
 
     editorTitle: 'Schreiben Sie direkt in der Seite',
@@ -109,6 +109,15 @@ export default {
     ],
     termNote: 'Unter Windows',
     startAfter: 'Probieren Sie es zuerst auf dem eigenen Rechner aus. Für eine öffentliche Website läuft dasselbe Programm auf einem Server mit Ihrer Domain.',
+
+    downloadTitle: 'Die Beta herunterladen',
+    downloadText: 'Ein Archiv mit dem Programm und seinem Handbuch. Entpacken Sie es in einen neuen Ordner und starten Sie Press dort. Einen Datenbank- oder Webserver brauchen Sie nicht.',
+    systems: {
+      windows: ['Windows', 'Windows 10 oder 11, 64 Bit', 'Das Programm ist noch nicht signiert. Windows warnt deshalb vor einem unbekannten Herausgeber. Wählen Sie „Weitere Informationen“ und „Trotzdem ausführen“, wenn die Datei von dieser Seite stammt.'],
+      linux: ['Linux', 'PC oder Server mit 64 Bit oder ARM, zum Beispiel Ubuntu, Debian oder Fedora', 'Ausprobiert unter Ubuntu 24.04, Debian 12 und Fedora 42.'],
+      mac: ['macOS', 'In Vorbereitung', 'Die Mac-Version muss noch auf einem Mac getestet werden.'],
+    },
+    files: { 'windows-amd64': 'Windows', 'linux-amd64': 'Linux, 64 Bit', 'linux-arm64': 'Linux auf ARM' },
 
     wpTitle: 'Nehmen Sie Ihre WordPress-Seite mit',
     wpText: 'Press liest die normale Exportdatei von WordPress. Sie sehen, was passiert, bevor etwas gespeichert wird.',
@@ -148,8 +157,8 @@ export default {
     limitsTitle: 'Was noch fehlt',
     limits: [
       'Es gibt noch kein Plugin-Verzeichnis. Plugins installieren Sie aus einer ZIP-Datei.',
-      'Die Programme sind noch nicht signiert. Windows und macOS können deshalb warnen.',
-      'Die macOS-Version wurde noch nicht auf einem Mac ausprobiert.',
+      'Die Programme sind noch nicht signiert. Windows kann deshalb warnen.',
+      'Die Mac-Version ist noch in Vorbereitung.',
       'Externer Backup-Speicher und Newsletter-Versand wurden mit Testdiensten geprüft, nicht mit jedem echten Anbieter.',
       'Einzelne Wörter auf öffentlichen Seiten und in Plugins sind noch englisch. Ihre Website können Sie in jeder Sprache schreiben.',
       'Bilder werden nicht in WebP oder AVIF umgewandelt.',

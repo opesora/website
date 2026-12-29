@@ -1,23 +1,50 @@
 {
-  "version": "0.1.16",
-  "files": [
-    {
-      "system": "windows",
-      "name": "Desktop-Lite-0.1.16-Setup.exe",
-      "size": 12180208,
-      "sha256": "5cd273bf45febc70943fff8dee0c932d086af48d0c6cfe2a86ba015568ac5ef8"
-    },
-    {
-      "system": "linux",
-      "name": "Desktop-Lite-0.1.16-Linux-x64.deb",
-      "size": 19927754,
-      "sha256": "586360c2ff9f6a828d3a8c43d4330268409a4ee324f642092bdbbe5beda33396"
-    },
-    {
-      "system": "linux",
-      "name": "Desktop-Lite-0.1.16-Linux-x64.rpm",
-      "size": 19932902,
-      "sha256": "8ffaf9d7aafb4de95204fde818a687a70b05b6fa390fedeaff706495974d4314"
-    }
-  ]
+  "press": {
+    "version": "0.11.1",
+    "tag": "press-v0.11.1",
+    "files": [
+      {
+        "system": "windows",
+        "name": "press-0.11.1-windows-amd64.zip",
+        "size": 39652550,
+        "sha256": "555a4cc176fcbbfcb03f1f0862b83afbd2b2c531dc05421838751699bce1d44c"
+      },
+      {
+        "system": "linux",
+        "name": "press-0.11.1-linux-amd64.tar.gz",
+        "size": 39018616,
+        "sha256": "1b12094bc90cdc633a7f8dd9b4e8965abfe87046a4a717304e543c5fd3c066f0"
+      },
+      {
+        "system": "linux",
+        "name": "press-0.11.1-linux-arm64.tar.gz",
+        "size": 37991612,
+        "sha256": "95b6bb892be38c9413cd97de097cfda094223f055a546ec92e2968304ac537ff"
+      }
+    ]
+  },
+  "lite": {
+    "version": "0.1.16",
+    "tag": "desktop-lite-v0.1.16",
+    "files": [
+      {
+        "system": "windows",
+        "name": "Desktop-Lite-0.1.16-Setup.exe",
+        "size": 12180208,
+        "sha256": "5cd273bf45febc70943fff8dee0c932d086af48d0c6cfe2a86ba015568ac5ef8"
+      },
+      {
+        "system": "linux",
+        "name": "Desktop-Lite-0.1.16-Linux-x64.deb",
+        "size": 19927754,
+        "sha256": "586360c2ff9f6a828d3a8c43d4330268409a4ee324f642092bdbbe5beda33396"
+      },
+      {
+        "system": "linux",
+        "name": "Desktop-Lite-0.1.16-Linux-x64.rpm",
+        "size": 19932902,
+        "sha256": "8ffaf9d7aafb4de95204fde818a687a70b05b6fa390fedeaff706495974d4314"
+      }
+    ]
+  }
 }

@@ -48,7 +48,9 @@ opesora.com sets no cookies. To see whether the site is used, we count page view
 
 According to Cloudflare, the script stores nothing on your device and reads no stored data, and the network address is discarded at the nearest data centre. Cloudflare keeps the single entries for seven days and shows us summaries of the last six months. We see only totals, not individual visitors. The legal basis is our legitimate interest in knowing whether and how the site is used (Art. 6(1)(f) GDPR). You can prevent the count with an ad blocker or by switching off JavaScript. The site works without it.
 
-We do not count or record downloads. Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
+The programs are stored on GitHub, a service of GitHub, Inc. in the USA. When you download one, your browser fetches it from there, and GitHub receives your network address and the usual details of a request under its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). GitHub shows us how often each file was downloaded, but not by whom.
+
+Cloudflare delivers the pages and processes your network address and the usual details of a page request for that, on the same legal basis.
 
 ## Who receives data
 

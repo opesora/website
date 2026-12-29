@@ -4,38 +4,37 @@ Für eine persönliche Installation beginnen Sie mit [Press installieren und anm
 
 ## Herunterladen und prüfen
 
-Laden Sie das Archiv für Ihre Plattform und `SHA256SUMS` aus derselben vertrauenswürdigen Quelle herunter. Der lokale Release-Build schreibt beide nach `dist/release/0.11.0/`. Mit der Prüfsumme erkennen Sie Änderungen am Archiv. Vergleichen Sie sie mit einer Prüfsumme aus einer vertrauenswürdigen Quelle.
+Laden Sie das Archiv für Ihr System und `SHA256SUMS` von den [Press-Downloads](https://github.com/opesora/dist/releases) auf GitHub herunter. Mit der Prüfsumme erkennen Sie, ob Ihre Kopie vollständig und unverändert ist.
 
 | System | Archiv |
 | --- | --- |
-| Windows x64 | `press-0.11.0-windows-amd64.zip` |
-| Linux x64 | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux ARM64 | `press-0.11.0-linux-arm64.tar.gz` |
-| macOS Intel | `press-0.11.0-darwin-amd64.tar.gz` |
-| macOS Apple-Chip | `press-0.11.0-darwin-arm64.tar.gz` |
+| Windows x64 | `press-0.11.1-windows-amd64.zip` |
+| Linux x64 | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux ARM64 | `press-0.11.1-linux-arm64.tar.gz` |
+| macOS | In Vorbereitung |
 
 Führen Sie unter Windows PowerShell im Download-Verzeichnis aus und vergleichen Sie den angezeigten Hashwert mit der Windows-Zeile in `SHA256SUMS`.
 
 ```powershell
-Get-FileHash .\press-0.11.0-windows-amd64.zip -Algorithm SHA256
-New-Item -ItemType Directory .\press-0.11.0
-tar.exe -xf .\press-0.11.0-windows-amd64.zip -C .\press-0.11.0
-Set-Location .\press-0.11.0
+Get-FileHash .\press-0.11.1-windows-amd64.zip -Algorithm SHA256
+New-Item -ItemType Directory .\press-0.11.1
+tar.exe -xf .\press-0.11.1-windows-amd64.zip -C .\press-0.11.1
+Set-Location .\press-0.11.1
 .\press.exe version
 ```
 
-Setzen Sie unter Linux oder macOS `archive` auf Ihre Datei. Verwenden Sie `sha256sum` unter Linux oder `shasum -a 256` unter macOS und vergleichen Sie das Ergebnis mit der passenden Zeile in `SHA256SUMS`.
+Setzen Sie unter Linux `archive` auf Ihre Datei und vergleichen Sie das Ergebnis mit der passenden Zeile in `SHA256SUMS`.
 
 ```sh
-archive=press-0.11.0-linux-amd64.tar.gz
+archive=press-0.11.1-linux-amd64.tar.gz
 sha256sum "$archive"
-mkdir press-0.11.0
-tar -xzf "$archive" -C press-0.11.0
-cd press-0.11.0
+mkdir press-0.11.1
+tar -xzf "$archive" -C press-0.11.1
+cd press-0.11.1
 ./press version
 ```
 
-Die macOS-Archive sind nicht signiert. Blockiert Gatekeeper eine geprüfte Kopie, können Sie diesen Startversuch unter **Systemeinstellungen → Datenschutz & Sicherheit** ansehen und **Dennoch öffnen** wählen, wenn Sie dem Programm vertrauen. Beachten Sie die Regeln Ihrer Organisation für unsignierte Software.
+Die Programme sind noch nicht signiert. Zeigt Windows bei einer geprüften Kopie „Der Computer wurde durch Windows geschützt“, wählen Sie **Weitere Informationen** und **Trotzdem ausführen**, wenn Sie dem Programm vertrauen. Beachten Sie die Regeln Ihrer Organisation für unsignierte Software.
 
 ## Erster Start
 
@@ -181,7 +180,7 @@ Für eine lokale SQLite-Installation mit Standardpfaden siehe [Press aktualisier
 1. Halten Sie alle Press-Prozesse an, die in die Website schreiben. Bewahren Sie eine separate Kopie der Medien, der installierten Designs, der Konfiguration und des Einrichtungsschlüssels auf. Bei SQLite erstellen Sie mit `press backup --output /path/to/new-backup` des derzeit installierten Programms einen konsistenten Datenbank-Snapshot samt Medien und Designs. Bewahren Sie die gesicherte Datenbank zusammen mit diesen Dateien auf.
 2. Bei PostgreSQL bewahren Sie neben den Dateien einen Dump im Custom-Format auf. Verwenden Sie Host, Port, Benutzer, Datenbank und TLS-Einstellungen von Press. Sind die PostgreSQL-Clienteinstellungen und eine Passwortdatei eingerichtet, führen Sie zum Beispiel `pg_dump --host=localhost --port=5432 --username=press --dbname=press --format=custom --no-password --file=press.dump` aus. Automatische Sicherungen benötigen ein kompatibles `pg_dump` im PATH des Press-Dienstes und eine PostgreSQL-Verbindungs-URI in `PRESS_DATABASE_URL` oder `database_url`. Verwenden Sie eine Konfiguration des Clientschlüssels ohne direkt eingetragenes `sslpassword`.
 3. Entpacken Sie das neue Programm in ein neues Verzeichnis und verweisen Sie es auf die bestehende Konfiguration und das bestehende Datenverzeichnis. Führen Sie mit dieser Konfiguration `press migrate --dry-run` aus, um die Nummern der ausstehenden Migrationen zu sehen.
-4. Starten Sie das neue Programm. Bevor Press ein bestehendes Schema ändert, schreibt es `backups/<UTC timestamp>-pre-0.11.0.db` in das Datenverzeichnis und behält die fünf neuesten automatischen Datenbanksicherungen. SQLite verwendet `VACUUM INTO`. Bei PostgreSQL ist die `.db`-Datei ein Dump im Custom-Format. Kann Press den Dump nicht vollständig erstellen, verweigert es beim Start die Migration einer bestehenden PostgreSQL-Datenbank.
+4. Starten Sie das neue Programm. Bevor Press ein bestehendes Schema ändert, schreibt es `backups/<UTC timestamp>-pre-0.11.1.db` in das Datenverzeichnis und behält die fünf neuesten automatischen Datenbanksicherungen. SQLite verwendet `VACUUM INTO`. Bei PostgreSQL ist die `.db`-Datei ein Dump im Custom-Format. Kann Press den Dump nicht vollständig erstellen, verweigert es beim Start die Migration einer bestehenden PostgreSQL-Datenbank.
 5. Lesen Sie das Migrationsprotokoll, melden Sie sich an und öffnen Sie einen veröffentlichten Beitrag mit seinen Medien. Eine fehlgeschlagene Migration macht die Transaktion rückgängig und nennt die gespeicherte Sicherung. Um nach einer erfolgreichen Aktualisierung zum alten Stand zurückzukehren, halten Sie Press an und stellen das alte Programm mit der passenden Datenbank und den passenden Dateien wieder her. Stellen Sie SQLite in einem leeren Datenverzeichnis wieder her, damit keine übrig gebliebenen WAL-Dateien auf die Kopie angewendet werden. Einen PostgreSQL-Dump stellen Sie mit `pg_restore --exit-on-error --dbname=press_restore`, gefolgt vom Pfad des Dumps, in einer leeren, für die Website konfigurierten Datenbank wieder her.
 
 

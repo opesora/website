@@ -50,17 +50,18 @@ The text is in `src/legal`. A page with [gaps] or its draft note is left out of 
 
 To finish a page, fill the gaps in every language and delete the line that starts with `>`. Change the privacy page whenever Desktop Lite or its servers handle data differently.
 
-## Turn on a download
+## Downloads
 
-Set `press` or `lite` in `src/site.mjs` to the public download address and build again. Until then the pages say that the download is being prepared.
-
-Desktop Lite is downloaded from this website. The programs are not in the repository, because it is public and they are large. Build the packages in the Desktop Lite repository, then run:
+The programs are in the releases of [opesora/dist](https://github.com/opesora/dist/releases). The pages link to them with sizes and checksums from `src/downloads.json`. To offer a new version, build the packages in the repository of the program, then run:
 
 ```sh
-node stage-downloads.mjs D:/path/to/desktop-lite
+node stage-downloads.mjs --lite D:/path/to/desktop-lite --press D:/path/to/press
+gh release create press-v0.11.1 -R opesora/dist --title "Press 0.11.1 (beta)" --notes-file NOTES.md downloads/press/*
 ```
 
-It copies them to `downloads/` and writes sizes and checksums to `src/downloads.json`. The build stops when a file is missing or differs.
+The first command collects the files and their checksums in `downloads/`, which is not in the repository. For Desktop Lite the release is called `desktop-lite-v` and the version, and its files are in `downloads/lite/`. To replace the files of a release, use `gh release upload TAG FILES --clobber`. Then run `node check-downloads.mjs`, which downloads every file and compares it with the list, update the README of `opesora/dist`, and publish the website.
+
+A product whose address in `src/site.mjs` is `null` is announced as being prepared.
 
 When a version changes, update all four copy files. The version appears in the facts line under each headline and in the status table on the home page.
 

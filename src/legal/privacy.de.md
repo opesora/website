@@ -48,7 +48,9 @@ opesora.com setzt keine Cookies. Um zu sehen, ob die Website genutzt wird, zähl
 
 Nach Angaben von Cloudflare speichert das Skript nichts auf Ihrem Gerät und liest dort keine gespeicherten Daten, und die Netzwerkadresse wird im nächstgelegenen Rechenzentrum verworfen. Cloudflare bewahrt die einzelnen Einträge sieben Tage auf und zeigt uns Zusammenfassungen der letzten sechs Monate. Wir sehen nur Summen, keine einzelnen Besucher. Rechtsgrundlage ist unser berechtigtes Interesse zu wissen, ob und wie die Website genutzt wird (Art. 6 Abs. 1 Buchst. f DSGVO). Sie können die Zählung mit einem Werbeblocker oder durch Abschalten von JavaScript verhindern. Die Website funktioniert auch dann.
 
-Downloads zählen und protokollieren wir nicht. Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
+Die Programme liegen bei GitHub, einem Dienst der GitHub, Inc. in den USA. Beim Herunterladen holt Ihr Browser die Datei von dort. GitHub erhält dabei Ihre Netzwerkadresse und die üblichen Angaben eines Abrufs und verarbeitet sie nach der eigenen [Datenschutzerklärung](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement). GitHub zeigt uns, wie oft eine Datei heruntergeladen wurde, aber nicht von wem.
+
+Cloudflare liefert die Seiten aus und verarbeitet dafür Ihre Netzwerkadresse und die üblichen Angaben eines Seitenabrufs. Die Rechtsgrundlage ist dieselbe.
 
 ## Wer Daten erhält
 

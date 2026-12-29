@@ -6,15 +6,14 @@ Press is one program. You do not need to install a database or a web server firs
 
 ## 1. Unpack the download
 
-Pick the file for your computer.
+Open the [Press downloads](https://github.com/opesora/dist/releases) and pick the file for your computer.
 
 | Computer | File |
 | --- | --- |
-| Windows | `press-0.11.0-windows-amd64.zip` |
-| Mac with an Apple chip | `press-0.11.0-darwin-arm64.tar.gz` |
-| Mac with an Intel chip | `press-0.11.0-darwin-amd64.tar.gz` |
-| Linux | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux on ARM | `press-0.11.0-linux-arm64.tar.gz` |
+| Windows | `press-0.11.1-windows-amd64.zip` |
+| Mac | In preparation |
+| Linux | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux on ARM | `press-0.11.1-linux-arm64.tar.gz` |
 
 Unpack it into a new folder that you want to keep, such as `my-site`. Press stores your site inside this folder. To make sure that the download is complete and unchanged, follow [Download and verify](../install.md#download-and-verify).
 
@@ -34,7 +33,7 @@ On a Mac or Linux:
 ./press serve
 ```
 
-If your Mac refuses to open the program, see the note in [Download and verify](../install.md#download-and-verify).
+If Windows warns about an unknown publisher, see the note in [Download and verify](../install.md#download-and-verify).
 
 After a moment you see a line that starts with `Setup URL:`. Leave this window open. Press runs for as long as the window is open.
 

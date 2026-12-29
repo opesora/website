@@ -69,10 +69,10 @@ export default {
     status: [
       ['Version', 'Beta 0.11', 'Pilot 0.1.16'],
       ['Use it for', 'Blogs and company sites', 'Trying it out with test data'],
-      ['Runs on', 'Windows, Linux and macOS', 'Windows and Linux, 64 bit'],
+      ['Runs on', 'Windows and Linux, 64 bit', 'Windows and Linux, 64 bit'],
       ['Program languages', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
       ['User guide', 'English, German, Ukrainian, Dutch', 'English, German, Ukrainian, Dutch'],
-      ['Download', 'In preparation', 'Windows and Linux'],
+      ['Download', 'Windows and Linux', 'Windows and Linux'],
       ['Licence', 'Freeware', 'Freeware'],
     ],
   },
@@ -83,7 +83,7 @@ export default {
     h1: 'Your whole website in one program.',
     lead: 'Opesora Press is a free content management system for blogs and company sites. The public site, the editor and the API are one file. There is no separate database server to set up.',
     cta: 'How to start',
-    facts: 'Beta 0.11 · Windows, Linux, macOS · Freeware · English, German, Ukrainian, Dutch',
+    facts: 'Beta 0.11 · Windows, Linux · Freeware · English, German, Ukrainian, Dutch',
     heroAlt: 'The Press editor with the essay “The Light at Platform Four”: document outline, live page and block settings',
 
     editorTitle: 'Write in the page itself',
@@ -109,6 +109,15 @@ export default {
     ],
     termNote: 'On Windows',
     startAfter: 'Try it on your own computer first. For a public site, run the same program on a server with your domain.',
+
+    downloadTitle: 'Download the beta',
+    downloadText: 'One archive with the program and its guide. Unpack it into a new folder and start Press there. You do not need a database server or a web server.',
+    systems: {
+      windows: ['Windows', '64-bit Windows 10 or 11', 'The program is not signed yet, so Windows warns that it does not know the publisher. Choose “More info” and “Run anyway” if the file came from this page.'],
+      linux: ['Linux', 'PC or server with 64 bit, or ARM, for example Ubuntu, Debian or Fedora', 'Tried on Ubuntu 24.04, Debian 12 and Fedora 42.'],
+      mac: ['macOS', 'In preparation', 'The Mac version still has to be tested on a Mac.'],
+    },
+    files: { 'windows-amd64': 'Windows', 'linux-amd64': 'Linux, 64 bit', 'linux-arm64': 'Linux on ARM' },
 
     wpTitle: 'Bring your WordPress site along',
     wpText: 'Press reads the standard WordPress export file. You see what will happen before anything is saved.',
@@ -148,8 +157,8 @@ export default {
     limitsTitle: 'What is still missing',
     limits: [
       'There is no plugin directory yet. You install plugins from a ZIP file.',
-      'The programs are not signed yet, so Windows and macOS may show a warning.',
-      'The macOS version has not been tried on a Mac yet.',
+      'The programs are not signed yet, so Windows may show a warning.',
+      'The Mac version is still in preparation.',
       'Outside storage for backups and newsletter delivery were tested with stand-ins, not with every real service.',
       'Some words on public pages and in plugins are still English. You can write your site in any language.',
       'WebP and AVIF versions of images are not created.',

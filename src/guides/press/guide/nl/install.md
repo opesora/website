@@ -4,15 +4,14 @@ Begin op uw eigen computer. Alleen daar is de site bereikbaar. U hoeft geen apar
 
 ## 1. Het bestand uitpakken
 
-Kies het bestand voor uw computer.
+Open de [Press-downloads](https://github.com/opesora/dist/releases) en kies het bestand voor uw computer.
 
 | Computer | Bestand |
 | --- | --- |
-| Windows | `press-0.11.0-windows-amd64.zip` |
-| Mac met een Apple chip | `press-0.11.0-darwin-arm64.tar.gz` |
-| Mac met een Intel chip | `press-0.11.0-darwin-amd64.tar.gz` |
-| Linux | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux op ARM | `press-0.11.0-linux-arm64.tar.gz` |
+| Windows | `press-0.11.1-windows-amd64.zip` |
+| Mac | In voorbereiding |
+| Linux | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux op ARM | `press-0.11.1-linux-arm64.tar.gz` |
 
 [Controleer het bestand](../../nl/install.md#downloaden-en-controleren) en pak het uit in een nieuwe map, bijvoorbeeld `my-site`. Press bewaart hier ook uw gegevens.
 

@@ -4,15 +4,14 @@ Richten Sie Press zuerst auf Ihrem Computer ein. Die Website ist nur lokal errei
 
 ## 1. Download entpacken
 
-Wählen Sie die passende Datei.
+Öffnen Sie die [Press-Downloads](https://github.com/opesora/dist/releases) und wählen Sie die passende Datei.
 
 | Computer | Datei |
 | --- | --- |
-| Windows | `press-0.11.0-windows-amd64.zip` |
-| Mac mit einem Apple-Chip | `press-0.11.0-darwin-arm64.tar.gz` |
-| Mac mit einem Intel Chip | `press-0.11.0-darwin-amd64.tar.gz` |
-| Linux | `press-0.11.0-linux-amd64.tar.gz` |
-| Linux auf ARM | `press-0.11.0-linux-arm64.tar.gz` |
+| Windows | `press-0.11.1-windows-amd64.zip` |
+| Mac | In Vorbereitung |
+| Linux | `press-0.11.1-linux-amd64.tar.gz` |
+| Linux auf ARM | `press-0.11.1-linux-arm64.tar.gz` |
 
 [Prüfen Sie den Download](../../de/install.md#herunterladen-und-prüfen) und entpacken Sie ihn in einen neuen Ordner, etwa `my-site`. Dort speichert Press auch Ihre Daten.
 

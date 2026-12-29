@@ -48,7 +48,9 @@ opesora.com plaatst geen cookies. Om te zien of de website wordt gebruikt, telle
 
 Volgens Cloudflare slaat het script niets op uw apparaat op en leest het daar geen opgeslagen gegevens, en wordt het netwerkadres in het dichtstbijzijnde datacenter verwijderd. Cloudflare bewaart de afzonderlijke gegevens zeven dagen en toont ons samenvattingen van de laatste zes maanden. We zien alleen totalen, geen afzonderlijke bezoekers. De rechtsgrond is ons gerechtvaardigd belang om te weten of en hoe de website wordt gebruikt (art. 6, lid 1, onder f, AVG). U kunt de telling voorkomen met een advertentieblokker of door JavaScript uit te schakelen. De website werkt dan ook.
 
-We tellen of registreren geen downloads. Cloudflare levert de pagina’s en verwerkt daarvoor uw netwerkadres en de gebruikelijke gegevens van een paginaverzoek, op dezelfde rechtsgrond.
+De programma’s staan op GitHub, een dienst van GitHub, Inc. in de VS. Als u er een downloadt, haalt uw browser het bestand daar op. GitHub ontvangt dan uw netwerkadres en de gebruikelijke gegevens van een verzoek en verwerkt die volgens de eigen [privacyverklaring](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) (Engels). GitHub toont ons hoe vaak een bestand is gedownload, maar niet door wie.
+
+Cloudflare levert de pagina’s en verwerkt daarvoor uw netwerkadres en de gebruikelijke gegevens van een paginaverzoek, op dezelfde rechtsgrond.
 
 ## Wie gegevens ontvangt
 

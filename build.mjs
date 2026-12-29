@@ -1,5 +1,4 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
-import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { domain, email, guidesOnline, release } from './src/site.mjs';
@@ -11,8 +10,9 @@ import { guide } from './src/guide.mjs';
 
 const root = new URL('./dist/', import.meta.url);
 const languages = [de, en, nl, uk];
-// The programs are not in the repository. stage-downloads.mjs puts them into downloads/ and lists them here.
+// The programs are in the releases of github.com/opesora/dist. stage-downloads.mjs lists them here.
 const downloads = JSON.parse(readFileSync(new URL('./src/downloads.json', import.meta.url), 'utf8'));
+const fileUrl = (key, file) => `https://github.com/opesora/dist/releases/download/${downloads[key].tag}/${file.name}`;
 const product = { press: 'Opesora Press', lite: 'Opesora Desktop Lite' };
 const paths = { home: '', press: 'press/', lite: 'desktop-lite/' };
 const url = (c, page) => c.base + (paths[page] ?? (page === 'guides' ? c.guides.path : c.legal[page].path));
@@ -143,7 +143,8 @@ function press(c) {
       <div class="sites">${p.sites.map(([n, cap, alt]) => `<figure>${img(n, alt, '(min-width: 900px) 580px, 95vw')}<figcaption>${esc(cap)}</figcaption></figure>`).join('')}</div></div></section>
     <section id="start" class="wrap split"><div><h2>${esc(p.startTitle)}</h2><ol class="steps">${p.start.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ol></div>
       <div><figure class="terminal"><figcaption>${esc(p.termNote)}</figcaption><pre tabindex="0"><code>.\\press.exe serve</code></pre></figure><p class="text">${esc(p.startAfter)}</p>${release.press ? `<p class="actions"><a class="button" href="${release.press}">${c.ui.download}</a></p>` : `<p class="small">${c.ui.pending}</p>`}${read(c, 'press', ['install', 'go-live'])}</div></section>
-    <section class="tint"><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p>${read(c, 'press', ['wordpress'])}</div>${rows(p.wp, 'facts')}</div></section>
+    ${downloadSection(c, 'press')}
+    <section><div class="wrap split"><div><h2>${esc(p.wpTitle)}</h2><p class="text">${esc(p.wpText)}</p><p class="small">${esc(p.wpNote)}</p>${read(c, 'press', ['wordpress'])}</div>${rows(p.wp, 'facts')}</div></section>
     <section class="wrap speed"><p class="figure">${p.speedNumber}</p><div><h2>${esc(p.speedTitle)}</h2><p class="text">${esc(p.speedText)}</p></div></section>
     <section class="tint"><div class="wrap"><h2>${esc(p.listTitle)}</h2><div class="columns">${p.list.map(([t, items]) => `<div><h3>${esc(t)}</h3>${list(items)}</div>`).join('')}</div></div></section>
     <section class="wrap split"><div><h2>${esc(p.nextTitle)}</h2><p class="text">${esc(p.nextText)}</p>${read(c, 'press', ['backups', 'newsletter', 'sharing', 'languages', 'update'])}</div>${rows(p.next, 'facts')}</section>
@@ -152,14 +153,16 @@ function press(c) {
 }
 
 // Every system with its files, sizes and checksums. A system without files says why.
-function downloadSection(c) {
-  const p = c.lite;
+function downloadSection(c, key) {
+  const p = c[key];
+  const kind = (f) => f.name.match(/\.(tar\.gz|\w+)$/)[1];
+  const label = (f) => p.files[kind(f)] ?? p.files[f.name.match(/(\w+-\w+)\.(?:zip|tar\.gz)$/)[1]];
   const mega = (bytes) => `${(bytes / 1e6).toLocaleString(c.lang, { maximumFractionDigits: 1 })} MB`;
   return `<section id="download" class="tint"><div class="wrap"><h2>${esc(p.downloadTitle)}</h2><p class="text">${esc(p.downloadText)}</p>
       <div class="columns three downloads">${Object.entries(p.systems).map(([system, [name, needs, note]]) => `<div><h3>${esc(name)}</h3><p>${esc(needs)}</p>
-        ${downloads.files.filter((f) => f.system === system).map((f) => `<p class="file"><a class="button" href="/download/${f.name}" download>${esc(p.files[f.name.split('.').pop()])}</a><span>${f.name.split('.').pop()}, ${mega(f.size)}</span></p><details><summary>${esc(p.checksum)}</summary><code>${f.sha256}</code></details>`).join('')}
-        <p class="small">${esc(note)}</p></div>`).join('')}</div>${read(c, 'lite', ['install'])}
-      <p class="small">${esc(p.licenceText)} <a href="/download/LICENSE.txt"${english(c)}>${esc(p.licence)}</a>.</p></div></section>`;
+        ${downloads[key].files.filter((f) => f.system === system).map((f) => `<p class="file"><a class="button" href="${fileUrl(key, f)}">${esc(label(f))}</a><span>${kind(f)}, ${mega(f.size)}</span></p><details><summary>${esc(c.lite.checksum)}</summary><code>${f.sha256}</code></details>`).join('')}
+        <p class="small">${esc(note)}</p></div>`).join('')}</div>${read(c, key, ['install'])}
+      <p class="small">${esc(c.lite.licenceText)} <a href="/download/LICENSE.txt"${english(c)}>${esc(c.lite.licence)}</a>.</p></div></section>`;
 }
 
 const topics = {
@@ -173,7 +176,7 @@ function lite(c) {
   return `${hero(c, 'lite', 'lite-home', '#tour')}
     <section id="tour" class="wrap"><h2>${esc(p.tourTitle)}</h2>
       <div class="tour" data-tour data-label="${esc(p.tourLabel)}">${p.tour.map(([n, t, d, alt]) => `<article id="${n}" data-title="${esc(t)}"><h3>${esc(t)}</h3><p class="text">${esc(d)}</p>${read(c, 'lite', topics[n])}${img(shot(c, n), alt, '(min-width: 1240px) 1200px, 95vw')}</article>`).join('')}</div></section>
-    ${downloadSection(c)}
+    ${downloadSection(c, 'lite')}
     <section><div class="wrap split"><h2>${esc(p.moreTitle)}</h2><div><p class="text large">${esc(p.more)}</p>${read(c, 'lite', ['stock', 'job-cards', 'people'])}</div></div></section>
     <section class="wrap split"><div><h2>${esc(p.deTitle)}</h2><p class="text">${esc(p.deText)}</p>${read(c, 'lite', ['germany-status', 'vat-return', 'datev', 'e-bilanz'])}</div>${rows(p.de, 'facts')}</section>
     <section class="tint"><div class="wrap split"><div><h2>${esc(p.countriesTitle)}</h2><p class="text">${esc(p.countriesText)}</p>${read(c, 'lite', ['create-business'])}</div>${rows(p.countries, 'facts')}</div></section>
@@ -212,7 +215,7 @@ function markdown(source) {
 const legalPage = (page) => (c) => `<article class="wrap legal">${markdown(text(c, page))}</article>`;
 
 // What the page is about, for search engines, see https://schema.org. Only facts that the page states too.
-const systems = { press: 'Windows, Linux, macOS', lite: 'Windows, Linux' };
+const systems = { press: 'Windows, Linux', lite: 'Windows, Linux' };
 const kinds = { press: 'WebApplication', lite: 'BusinessApplication' };
 function facts(c, key) {
   if (key === 'home') return { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Opesora', url: domain + c.base, inLanguage: c.lang };
@@ -221,7 +224,7 @@ function facts(c, key) {
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product[key], description: c[key].description,
     url: domain + url(c, key), image: `${domain}/assets/img/${shot(c, key === 'lite' ? 'lite-home' : 'press-editor')}-social.jpg`,
     applicationCategory: kinds[key], operatingSystem: systems[key], inLanguage: c.lang,
-    ...(key === 'lite' ? { softwareVersion: downloads.version } : {}),
+    softwareVersion: downloads[key].version,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
   };
 }
@@ -292,14 +295,9 @@ await rm(root, { recursive: true, force: true });
 await mkdir(root, { recursive: true });
 const hidden = Object.keys(guidesOnline).filter((key) => !guidesOnline[key]).map((key) => join('assets', 'guides', key));
 await cp(new URL('./public/', import.meta.url), root, { recursive: true, filter: (from) => !hidden.some((path) => from.endsWith(path)) });
-// A changed or missing program stops the build, so that a page never names a wrong checksum.
 await mkdir(new URL('download/', root), { recursive: true });
-for (const file of downloads.files) {
-  const from = new URL(`./downloads/${file.name}`, import.meta.url);
-  const bytes = readFileSync(from);
-  if (createHash('sha256').update(bytes).digest('hex') !== file.sha256) throw new Error(`${file.name} differs from src/downloads.json`);
-  await writeFile(new URL(`download/${file.name}`, root), bytes);
-}
+// Desktop Lite was once downloaded from this website. Its old addresses lead to the same file.
+await writeFile(new URL('_redirects', root), downloads.lite.files.map((file) => `/download/${file.name} ${fileUrl('lite', file)} 302\n`).join(''));
 await cp(new URL('./src/legal/LICENSE.txt', import.meta.url), new URL('download/LICENSE.txt', root));
 for (const c of languages) {
   for (const [key, render] of Object.entries({ home, press, lite, guides: guidesPage, ...Object.fromEntries(legal.map((page) => [page, legalPage(page)])) })) {
