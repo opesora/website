@@ -44,7 +44,7 @@ U kunt nu kiezen:
 - Scrol naar beneden en klik op **Demowerkplaats openen** om [het voorbeeldbedrijf uit te proberen](example-business.md).
 - Scrol naar beneden en klik op **Herstellen uit bestand** als u een [back-up](backup-restore.md) van een andere computer hebt.
 
-U ziet het startscherm bij elke start van de app, totdat u een eigen bedrijf hebt. Wilt u het later nog eens zien? Klik dan linksboven op de naam van uw bedrijf en daarna op **Installatiehandleiding**.
+U ziet het startscherm bij elke start van de app, totdat u een eigen bedrijf hebt. Wilt u het later nog eens zien? Klik dan linksboven op de naam van uw bedrijf en daarna op **Installatiehulp**.
 
 ## De taal wijzigen
 

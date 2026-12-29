@@ -9,7 +9,7 @@ Alleen de eigenaar van het bedrijf kan deze instellingen wijzigen.
 1. Open **Instellingen → Huisstijl**.
 2. Kies bij **Logo** een PNG- of JPEG-bestand. Het kan ook zonder logo.
 3. Controleer de **Naam** en vul het **Adres** in.
-4. Vul bij **Contactpersoon** in hoe klanten u kunnen bereiken.
+4. Vul bij **Contact** in hoe klanten u kunnen bereiken.
 5. Vul bij **Registratie** uw belastingnummer of btw-id in en bij **Bankgegevens** uw verzonnen rekening.
 6. Schrijf bij **Voorwaarden** de zin waarmee elke nieuwe offerte en factuur begint, bijvoorbeeld `Payable within 14 days.`
 7. Klik op **Voorbeeld** PDF en controleer het resultaat.

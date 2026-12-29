@@ -47,7 +47,7 @@ Open de offerte, klik op **Bewerken**, wijzig wat nodig is en klik op **Opslaan*
 
 U kunt een offerte zo vaak wijzigen als u wilt, totdat u het akkoord vastlegt.
 
-Is de prijs in uw lijst veranderd, dan staat er bij de regel **Kies een tarief**. Klik op **Handmatig tarief behouden** voor de oude prijs of op **Catalogustarief gebruiken** voor de nieuwe.
+Is de prijs in uw lijst veranderd, dan staat er bij de regel **Kies een prijs**. Klik op **Handmatige prijs behouden** voor de oude prijs of op **Catalogusprijs gebruiken** voor de nieuwe.
 
 ## Vastleggen dat de klant akkoord is
 

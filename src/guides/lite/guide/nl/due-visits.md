@@ -24,7 +24,7 @@ De datum wordt niet op het document afgedrukt.
 1. Open **Start → Geplande bezoeken**.
 2. Kies uw veld bij **Datumveld**.
 3. Kies bij **Documenten** of u offertes, orders of facturen wilt zien. Is de lijst leeg, controleer dit dan als eerste.
-4. Vul bij **Vervalt tot en met** de laatste dag in. De lijst toont alles tot en met deze dag, ook datums die al voorbij zijn.
+4. Vul bij **Gepland tot en met** de laatste dag in. De lijst toont alles tot en met deze dag, ook datums die al voorbij zijn.
 
 ![De lijst met geplande bezoeken, met één factuur van Lindenhof Bakery](images/due-visits.png)
 
