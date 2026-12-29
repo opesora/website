@@ -13,8 +13,8 @@ const exists = (product, home) => existsSync(new URL(`${home}/README.md`, folder
 
 // "guide/x.md" is an English chapter and "guide/de/x.md" its translation. Every other file is a reference page.
 // Reference pages exist in English only and belong to the English guide. `english` is its address,
-// `mark` the note behind a link to it. Returns nothing when the guide has no translation into `lang`.
-export function guide(product, lang, base, english, mark) {
+// `mark` the note behind a link to it, `unwritten` the one for a missing chapter. Returns nothing when the guide has no translation into `lang`.
+export function guide(product, lang, base, english, mark, unwritten) {
   const home = lang === 'en' ? 'guide' : `guide/${lang}`;
   if (!exists(product, home)) return null;
   const reference = (file) => !file.startsWith('guide/');
@@ -58,7 +58,7 @@ export function guide(product, lang, base, english, mark) {
       const target = posix.join(posix.dirname(file), path);
       if (!all.includes(target)) {
         if (product !== 'lite') throw new Error(`${product}/${file} links to ${token.href}, which is not published`);
-        return `${this.parser.parseInline(token.tokens)} (not written yet)`;
+        return `${this.parser.parseInline(token.tokens)} (${unwritten})`;
       }
       const link = Renderer.prototype.link.call(this, { ...token, href: address(target) + (fragment ? `#${fragment}` : '') });
       return foreign(target) ? link.replace('<a ', '<a hreflang="en" ') + ` (${mark})` : link;

@@ -47,7 +47,10 @@ if (process.argv.includes('--press')) {
   ]);
 }
 if (process.argv.includes('--lite')) {
-  const docs = join(from('lite'), 'docs/guide/en');
-  if (!existsSync(docs)) throw new Error(`No guide in ${docs}`);
-  await copy('lite', docs, (await markdown(docs)).map((f) => [f, `guide/${f}`]));
+  const docs = join(from('lite'), 'docs/guide');
+  if (!existsSync(join(docs, 'en'))) throw new Error(`No guide in ${docs}`);
+  // A language without a folder has no translation yet.
+  const languages = ['en', 'de', 'uk', 'nl'].filter((language) => existsSync(join(docs, language)));
+  await copy('lite', docs, (await Promise.all(languages.map(async (language) => (await markdown(join(docs, language)))
+    .map((f) => [`${language}/${f}`, `guide/${language === 'en' ? '' : `${language}/`}${f}`])))).flat());
 }

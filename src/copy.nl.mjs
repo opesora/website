@@ -8,6 +8,7 @@ export default {
     language: 'Taal',
     english: 'Engels',
     englishOnly: 'Deze handleiding is alleen in het Engels beschikbaar.',
+    unwritten: 'nog niet geschreven',
     inGuide: 'In de handleiding',
     footer: 'Voettekst',
     contact: 'Contact en juridische informatie',
@@ -69,7 +70,7 @@ export default {
       ['Geschikt voor', 'Blogs en bedrijfssites', 'Uitproberen met testgegevens'],
       ['Draait op', 'Windows, Linux en macOS', 'Windows en Linux, 64-bits'],
       ['Programmatalen', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
-      ['Handleiding', 'Engels, Duits, Oekraïens, Nederlands', 'Engels'],
+      ['Handleiding', 'Engels, Duits, Oekraïens, Nederlands', 'Engels, Duits, Oekraïens, Nederlands'],
       ['Download', 'In voorbereiding', 'Windows en Linux'],
       ['Licentie', 'Freeware', 'Freeware'],
     ],
@@ -221,6 +222,8 @@ export default {
     guideTitle: 'Lees de handleiding',
     guideText: 'Stap voor stap: de pilot installeren, een offerte en een factuur schrijven, bankbetalingen afstemmen en de maand afsluiten.',
     guideCta: 'Handleiding Desktop Lite openen',
+    guideNote: 'Desktop Lite is een pilot. Gebruik alleen testgegevens. Geen belastingadviseur heeft het programma gecontroleerd.',
+    guideMore: 'Aan meer hoofdstukken wordt gewerkt.',
     // Names of the English chapters that these pages link to.
     chapters: {
       'what-this-is': 'Wat Desktop Lite wel en niet is', install: 'Installeren en starten', 'create-business': 'Een bedrijf aanmaken', 'example-business': 'Het voorbeeldbedrijf uitproberen',

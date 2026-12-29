@@ -18,7 +18,7 @@ const url = (c, page) => c.base + (paths[page] ?? (page === 'guides' ? c.guides.
 // Every guide in every language it has. A page links to its own language, and to English where that is missing.
 const online = ['press', 'lite'].filter((key) => guidesOnline[key]);
 const manuals = Object.fromEntries(online.map((key) => [key, Object.fromEntries(languages
-  .map((c) => [c.lang, guide(key, c.lang, `${url(c, key)}guide/`, `${url(en, key)}guide/`, c.ui.english)]).filter(([, g]) => g))]));
+  .map((c) => [c.lang, guide(key, c.lang, `${url(c, key)}guide/`, `${url(en, key)}guide/`, c.ui.english, c.ui.unwritten)]).filter(([, g]) => g))]));
 const manual = (c, key) => manuals[key]?.[c.lang] ?? manuals[key]?.en;
 const foreign = (c, g) => (g.lang === c.lang ? '' : ` hreflang="${g.lang}"`);
 const note = (c, g) => (g.lang === c.lang ? '' : ` (${c.ui.english})`);

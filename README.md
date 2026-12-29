@@ -9,7 +9,7 @@ Landing pages and user guides for the two free Opesora programs, in German, Engl
 | Opesora Desktop Lite | `/desktop-lite/` | `/en/desktop-lite/` | `/nl/desktop-lite/` | `/uk/desktop-lite/` |
 | All guides | `/handbuecher/` | `/en/guides/` | `/nl/handleidingen/` | `/uk/posibnyky/` |
 | Press user guide | `/press/guide/` | `/en/press/guide/` | `/nl/press/guide/` | `/uk/press/guide/` |
-| Desktop Lite user guide | English only | `/en/desktop-lite/guide/` | English only | English only |
+| Desktop Lite user guide | `/desktop-lite/guide/` | `/en/desktop-lite/guide/` | `/nl/desktop-lite/guide/` | `/uk/desktop-lite/guide/` |
 | Privacy | `/datenschutz/` | `/en/privacy/` | `/nl/privacy/` | `/uk/pryvatnist/` |
 | Legal notice | `/impressum/` | `/en/legal-notice/` | `/nl/colofon/` | `/uk/pravova-informatsiia/` |
 

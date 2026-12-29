@@ -8,6 +8,7 @@ export default {
     language: 'Sprache',
     english: 'Englisch',
     englishOnly: 'Dieses Handbuch gibt es bisher nur auf Englisch.',
+    unwritten: 'noch nicht geschrieben',
     inGuide: 'Im Handbuch',
     footer: 'Fußzeile',
     contact: 'Kontakt und Rechtliches',
@@ -69,7 +70,7 @@ export default {
       ['Geeignet für', 'Blogs und Firmenseiten', 'Ausprobieren mit Testdaten'],
       ['Läuft auf', 'Windows, Linux und macOS', 'Windows und Linux, 64 Bit'],
       ['Programmsprachen', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
-      ['Handbuch', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Englisch'],
+      ['Handbuch', 'Deutsch, Englisch, Ukrainisch, Niederländisch', 'Deutsch, Englisch, Ukrainisch, Niederländisch'],
       ['Download', 'In Vorbereitung', 'Windows und Linux'],
       ['Lizenz', 'Freeware', 'Freeware'],
     ],
@@ -221,6 +222,8 @@ export default {
     guideTitle: 'Zum Nachlesen: das Handbuch',
     guideText: 'Schritt für Schritt: den Piloten installieren, Angebote und Rechnungen schreiben, Bankbuchungen zuordnen und den Monat abschließen.',
     guideCta: 'Desktop-Lite-Handbuch öffnen',
+    guideNote: 'Desktop Lite ist eine Pilotversion. Verwenden Sie nur Testdaten. Keine Steuerberatung hat sie geprüft.',
+    guideMore: 'Weitere Kapitel sind in Arbeit.',
     // Names of the English chapters that these pages link to.
     chapters: {
       'what-this-is': 'Was Desktop Lite ist und was nicht', install: 'Installieren und starten', 'create-business': 'Einen Betrieb anlegen', 'example-business': 'Den Beispielbetrieb ausprobieren',
